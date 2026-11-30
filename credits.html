@@ -36,7 +36,7 @@
     <script src="/assets/ah-init.js"></script>
     <!-- JSONLD (build-jsonld.mjs) -->
     <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/credits","url":"https://divinediscourses.org/credits","name":"Credits and scholarly lineage · Divine Discourses","description":"A one-screen summary of the datasets, scholarly lineage, and build infrastructure behind Divine Discourses.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-10-23"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"},{"@type":"ListItem","position":2,"name":"Credits and scholarly lineage","item":"https://divinediscourses.org/credits"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT"}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/credits","url":"https://divinediscourses.org/credits","name":"Credits and scholarly lineage · Divine Discourses","description":"A one-screen summary of the datasets, scholarly lineage, and build infrastructure behind Divine Discourses.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-11-30"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"},{"@type":"ListItem","position":2,"name":"Credits and scholarly lineage","item":"https://divinediscourses.org/credits"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT"}]}
     </script>
     <!-- /JSONLD -->
   </head>
@@ -158,7 +158,7 @@
             </li>
             <li>
               <strong>English translations.</strong> Served via the same API,
-              each from its own original publisher or rights holder — Saheeh
+              each from its own original publisher or rights holder, Saheeh
               International, Pickthall, Yusuf Ali, and the others listed in
               full on <a href="/sources">Sources</a>. The API states no
               blanket license for these editions; where a translation's own
@@ -178,9 +178,9 @@
               <strong>Recitation audio.</strong> Served per verse by Islamic
               Network's CDN (<code>cdn.islamic.network</code>) and streamed
               directly by the reader's browser; this site stores and
-              redistributes none of it. Five reciters are offered — Mahmoud
-              al-Husary, Mohamed al-Minshawi, Abdul Basit, Sudais, and Shuraim
-              — chosen from the microphone button beside any verse. Islamic
+              redistributes none of it. Five reciters are offered, Mahmoud
+              al-Husary, Mohamed al-Minshawi, Abdul Basit, Sudais, and Shuraim,
+              chosen from the microphone button beside any verse. Islamic
               Network's <a href="https://alquran.cloud/terms-and-conditions" rel="noopener">terms</a> state
               the recitations are licensed to it by the reciters or their
               estates for free, non-commercial redistribution; copyright stays
@@ -206,13 +206,13 @@
               <strong>English translation audio.</strong> The English leg of
               Listen mode on the <a href="/read">Read</a> page. The edition is
               <code>en.walk</code>, which alquran.cloud's registry names
-              “Ibrahim Walk”, read verse by verse — checked against the API on
+              “Ibrahim Walk”, read verse by verse, checked against the API on
               16 September 2026, and served by the CDN from its 192 kbps
               directory. Ibrahim Walk's recording reads Saheeh International:
               the same registry says so of a companion edition that names him,
               and everyayah.com, a separate site that also hosts per-ayah
               recitation audio, files it under a directory named for that
-              translation — both checked the same day. Not yet established is
+              translation, both checked the same day. Not yet established is
               that the CDN's <code>en.walk</code> file is that same recording
               (its clips differ in size from everyayah.com's), so Read does
               not pair it with Saheeh International automatically. Also
@@ -305,7 +305,7 @@
           <p style="font-size: 0.9rem; color: var(--muted)">
             Typefaces are self-hosted rather than loaded from a font CDN, so
             each is redistributed with the site under its own license, with
-            the license text bundled beside the font files — see
+            the license text bundled beside the font files, see
             <a
               href="https://github.com/saebchicago/qurandiscourses/blob/main/NOTICE.md"
               rel="noopener"
@@ -365,7 +365,7 @@
             <li>
               The site makes API calls to alquran.cloud for verse text and
               translations, and streams recitation audio per verse from
-              cdn.islamic.network as it plays — including, in the Read page's
+              cdn.islamic.network as it plays, including, in the Read page's
               Listen mode, one request per verse for as long as the sitting
               runs. Requests contain the selected passage, edition, and
               reciter, not notes or preferences; as with any direct web

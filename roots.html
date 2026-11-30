@@ -240,7 +240,7 @@
     <script src="/assets/ah-init.js"></script>
     <!-- JSONLD (build-jsonld.mjs) -->
     <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/roots","url":"https://divinediscourses.org/roots","name":"Qur'anic roots and where they occur · Divine Discourses","description":"The 1,642 triliteral roots of the Qur'an with frequency, derived forms, surah distribution, Makki/Madani split, and co-occurrence data from the Leeds Corpus.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-10-23"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"},{"@type":"ListItem","position":2,"name":"Qur'anic roots and where they occur","item":"https://divinediscourses.org/roots"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT"}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/roots","url":"https://divinediscourses.org/roots","name":"Qur'anic roots and where they occur · Divine Discourses","description":"The 1,642 triliteral roots of the Qur'an with frequency, derived forms, surah distribution, Makki/Madani split, and co-occurrence data from the Leeds Corpus.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-11-30"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"},{"@type":"ListItem","position":2,"name":"Qur'anic roots and where they occur","item":"https://divinediscourses.org/roots"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT"}]}
     </script>
     <!-- /JSONLD -->
   </head>
@@ -722,7 +722,7 @@
                   "
                 >
                   Between the root and its inflected surface forms sits the
-                  lemma — the dictionary headword. Grouping this root's word-units
+                  lemma, the dictionary headword. Grouping this root's word-units
                   by lemma and part of speech shows its actual derivational
                   family: which nouns, adjectives, and verbs the root produces,
                   and how often each is used. Every root-bearing word-unit in the
@@ -882,7 +882,7 @@
             <div id="detailNetwork" style="margin-top: 0.6rem"></div>
             <p style="font-size: 0.78rem; color: var(--muted); margin: 0.2rem 0 0">
               The same filtered list as a map: closer to the center means
-              nothing — line thickness and node size carry the count. Click a
+              nothing, line thickness and node size carry the count. Click a
               root to re-center on it.
             </p>
           </div>
@@ -911,13 +911,13 @@
                 attestation as the count list above: it asks how much
                 <em>more than chance</em> two roots co-occur, not how often.
                 A very frequent partner can top the count-sorted list while
-                scoring low here — nothing distinguishes co-occurring with
+                scoring low here, nothing distinguishes co-occurring with
                 something that co-occurs with nearly everything. A rare,
                 tightly paired root can do the opposite. This ranks a
                 different question, not a more-correct version of the count
                 list; both are kept side by side on purpose. Same
                 function-word exclusion as the count list; a pair needs at
-                least 3 shared verses before it's ranked at all — below
+                least 3 shared verses before it's ranked at all, below
                 that, a single shared verse between two rare roots produces
                 an enormous but meaningless score.
               </p>
@@ -926,7 +926,7 @@
             <div id="detailPmiNetwork" style="margin-top: 0.6rem"></div>
             <p style="font-size: 0.78rem; color: var(--muted); margin: 0.2rem 0 0">
               The same distinctive partners as a map: node size and edge
-              thickness carry the PMI score this time, not the raw count —
+              thickness carry the PMI score this time, not the raw count,
               a small node here can still be a high-count partner above.
               Click a root to re-center on it.
             </p>
@@ -956,7 +956,7 @@
                 exclusion as "Co-occurring roots" above, computed separately
                 within each of the four traditional revelation periods
                 (Egyptian Standard order, Nöldeke-Bell four-period
-                classification — the same periods used for the timeline
+                classification, the same periods used for the timeline
                 above). Only periods where this root is attested at all are
                 shown, top 6 partners each. A period with a smaller verse
                 pool naturally yields smaller counts; this shows how a
@@ -1220,7 +1220,7 @@
                 total concentration in the smallest surah. Juilland's D runs
                 the other way (1 = perfectly even) and classically assumes
                 comparably-sized parts, which this corpus's 114 surahs (3 to
-                286 verses) are not — reported anyway for comparability with
+                286 verses) are not, reported anyway for comparability with
                 the wider literature, not as the preferred measure.
                 Adjusted frequency discounts the raw count toward zero the
                 more clumped the root is.
@@ -1980,7 +1980,7 @@
           } else {
             tbody.innerHTML = shown
               .map((r, i) => {
-                const meaning = MEANINGS[r.rootBuckwalter] || "—";
+                const meaning = MEANINGS[r.rootBuckwalter] || "n/a";
                 const sel = r.rootBuckwalter === selectedBW;
                 return (
                   `<tr class="root-row" data-bw="${r.rootBuckwalter}"` +
@@ -1991,7 +1991,7 @@
                   `<td style="color:var(--muted);font-size:0.8rem">${i + 1}</td>` +
                   `<td><a href="https://corpus.quran.com/qurandictionary.jsp?q=${encodeURIComponent(r.rootBuckwalter)}" target="_blank" rel="noopener">${r.rootLatin}</a></td>` +
                   `<td><button type="button" class="root-select-btn" aria-pressed="${sel}" aria-label="Select root ${r.rootLatin}"><span class="ar notranslate" translate="no" lang="ar" dir="rtl">${r.rootArabic}</span></button></td>` +
-                  `<td style="color:${meaning === "—" ? "var(--muted)" : "inherit"}">${meaning}</td>` +
+                  `<td style="color:${meaning === "n/a" ? "var(--muted)" : "inherit"}">${meaning}</td>` +
                   `<td class="spark-cell">${sparkline(r.byChronology)}</td>` +
                   `<td class="count">${r.totalCount.toLocaleString()}</td>` +
                   `</tr>`
@@ -2326,7 +2326,7 @@
             summary.textContent = `Group by lemma (${fams.length.toLocaleString()} lemma${fams.length === 1 ? "" : "s"})`;
           list.innerHTML = fams
             .map((f) => {
-              const posLabel = POS_LABELS[f.pos] || f.pos || "—";
+              const posLabel = POS_LABELS[f.pos] || f.pos || "n/a";
               const headForm = f.forms && f.forms[0] ? f.forms[0].form : "";
               const formsHtml = (f.forms || [])
                 .map(
@@ -2370,7 +2370,7 @@
           const shown = forms.slice(0, MAX_FORMS);
           tbody.innerHTML = shown
             .map((f) => {
-              const posLabel = POS_LABELS[f.pos] || f.pos || "—";
+              const posLabel = POS_LABELS[f.pos] || f.pos || "n/a";
               return (
                 `<tr>` +
                 `<td class="ar-cell"><span class="ar notranslate" translate="no" lang="ar" dir="rtl">${f.form}</span></td>` +
@@ -2405,7 +2405,7 @@
                 `<li>` +
                 `<a href="/roots?root=${cr.safeKey}">` +
                 `<span class="ar-inline ar notranslate" translate="no" lang="ar" dir="rtl">${cr.arabic}</span>` +
-                `<span>${cr.rootLatin}${meaning ? " — " + meaning : ""}</span>` +
+                `<span>${cr.rootLatin}${meaning ? ", " + meaning : ""}</span>` +
                 `<span class="co-count">${cr.count.toLocaleString()}×</span>` +
                 `</a>` +
                 `</li>`
@@ -2975,7 +2975,7 @@
           const btn = document.getElementById("showAllVerses");
 
           const shown = verses.slice(0, versesShowing);
-          note.textContent = `${verses.length.toLocaleString()} unique verse${verses.length === 1 ? "" : "s"} — each verse where this root appears at least once.`;
+          note.textContent = `${verses.length.toLocaleString()} unique verse${verses.length === 1 ? "" : "s"}, each verse where this root appears at least once.`;
           grid.innerHTML = shown
             .map((ref) => {
               const [s, v] = ref.split(":");

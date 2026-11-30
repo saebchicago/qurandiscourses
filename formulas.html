@@ -36,7 +36,7 @@
     <script src="/assets/ah-init.js"></script>
     <!-- JSONLD (build-jsonld.mjs) -->
     <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/formulas","url":"https://divinediscourses.org/formulas","name":"Recurring phrases in the Qur'an · Divine Discourses","description":"Every recurring 3-5 word sequence in the Qur'an, counted two ways, by root sequence and by surface form, with every place each phrase occurs.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-10-19"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"},{"@type":"ListItem","position":2,"name":"Recurring phrases in the Qur'an","item":"https://divinediscourses.org/formulas"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT"}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/formulas","url":"https://divinediscourses.org/formulas","name":"Recurring phrases in the Qur'an · Divine Discourses","description":"Every recurring 3-5 word sequence in the Qur'an, counted two ways, by root sequence and by surface form, with every place each phrase occurs.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-11-30"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"},{"@type":"ListItem","position":2,"name":"Recurring phrases in the Qur'an","item":"https://divinediscourses.org/formulas"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT"}]}
     </script>
     <!-- /JSONLD -->
   </head>
@@ -119,21 +119,21 @@
     </nav>
     <main id="main">
       <section>
-        <h2>Formulas — the Qur'an's recurring phrases</h2>
+        <h2>Formulas, the Qur'an's recurring phrases</h2>
         <p class="lede">
           Every sequence of three, four, or five consecutive words that
-          recurs anywhere in the Qur'an, with every place it occurs —
+          recurs anywhere in the Qur'an, with every place it occurs,
           counted mechanically, two ways.
         </p>
         <p>
           The <strong>root view</strong> follows sequences of consonantal
           roots, so a phrase counts as recurring even when its inflection
-          varies — "gardens beneath which rivers flow" appears with
+          varies, "gardens beneath which rivers flow" appears with
           different case endings but one root sequence. The
           <strong>surface view</strong> follows the written words
           themselves (vowel marks set aside), which is the only way to see
           particle-heavy phrases like the address "yā ayyuhā alladhīna
-          āmanū" — its words carry no roots at all.
+          āmanū", its words carry no roots at all.
         </p>
         <p class="caption-note">
           <span
@@ -145,7 +145,7 @@
             >●</span
           >
           Counted from the bundled Leeds Quranic Arabic Corpus v0.4
-          morphology — every figure here is reproducible from the data this
+          morphology, every figure here is reproducible from the data this
           site ships (<code>scripts/build-formulas.mjs</code>). What is
           counted is <em>recurrence</em>, nothing more: whether a recurring
           phrase is a "formula" in the technical, oral-formulaic sense is a
@@ -158,7 +158,7 @@
             title="Verified · confirmed from a primary source"
             >●</span
           >
-          Bannister 2014, on <a href="/sources">Sources</a>) — this
+          Bannister 2014, on <a href="/sources">Sources</a>), this
           page does not make it.
         </p>
       </section>
@@ -238,7 +238,7 @@
           <div id="densityRankings" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 0.9rem"></div>
           <p class="caption-note" style="margin-top: 0.6rem">
             A survivor means this surah's coverage is higher than
-            length-matched chance predicts — not that it is formulaic in
+            length-matched chance predicts, not that it is formulaic in
             the technical oral-formulaic-theory sense, a scholarly
             judgment argued in Bannister 2014, not settled by this
             count. Full per-surah, per-verse table:
@@ -519,7 +519,7 @@
             filtered.length +
             " recurring " +
             (stream === "root" ? "root" : "surface") +
-            " sequences match — showing " +
+            " sequences match, showing " +
             shown +
             ".";
           moreBtn.hidden = shown >= filtered.length;
