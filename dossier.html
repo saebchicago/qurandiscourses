@@ -12,7 +12,7 @@
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Divine Discourses" />
     <meta property="og:title" content="Surah dossier: one profile per surah · Divine Discourses" />
-    <meta property="og:description" content="One synthesized profile per surah: identity, chronology, vocabulary, sound patterns, recurring phrases, references, and structure — every claim badged and traceable." />
+    <meta property="og:description" content="One synthesized profile per surah: identity, chronology, vocabulary, sound patterns, recurring phrases, references, and structure, every claim badged and traceable." />
     <meta property="og:url" content="https://divinediscourses.org/dossier" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta property="og:image" content="https://divinediscourses.org/assets/og/site-og.png" />
@@ -580,7 +580,7 @@
         function fail(id, what) {
           fill(
             id,
-            `<p style="color:var(--muted)">${qdEsc(what)} unavailable — the bundled data file could not be loaded.</p>`,
+            `<p style="color:var(--muted)">${qdEsc(what)} unavailable, the bundled data file could not be loaded.</p>`,
           );
         }
 
@@ -603,7 +603,7 @@
             ? inJuz.length === 1
               ? "Juz " + inJuz[0]
               : "Juz " + inJuz[0] + "–" + inJuz[inJuz.length - 1]
-            : "—";
+            : "n/a";
           const period = c ? PERIOD_LABELS[c.period] || c.period : null;
           fill(
             "secIdentity",
@@ -642,8 +642,8 @@
                       `<a href="/themes#${qdEsc(t.slug)}">${qdEsc(t.title)}</a> <span style="color:var(--muted);font-size:0.82rem">(${t.perThousand} / 1,000 words)</span>`,
                   )
                   .join(" · ")
-              : `<span style="color:var(--muted)">This surah is not among any theme's densest — which says only that, not that thematic vocabulary is absent.</span>`;
-            themesHtml = `<div class="stat-block"><h4>Themes clustering here ${NUANCED("mechanical count of each theme's root family per 1,000 words — root grouping is editorial")}</h4><p style="margin:0.2rem 0 0;font-size:0.92rem;line-height:1.9">${body}</p></div>`;
+              : `<span style="color:var(--muted)">This surah is not among any theme's densest, which says only that, not that thematic vocabulary is absent.</span>`;
+            themesHtml = `<div class="stat-block"><h4>Themes clustering here ${NUANCED("mechanical count of each theme's root family per 1,000 words, root grouping is editorial")}</h4><p style="margin:0.2rem 0 0;font-size:0.92rem;line-height:1.9">${body}</p></div>`;
           }
           // A compact summary, not the full profile: the diversity
           // ratios and grammatical texture stat grid duplicated the
@@ -687,7 +687,7 @@
           if (!e.top.length) {
             fill(
               "secFormulas",
-              `<p style="margin:0;color:var(--muted)">No 3–5 word sequence in this surah recurs anywhere in the Qur'an — none of its phrasing repeats at that length, here or elsewhere. ${OK("leeds-corpus-v0.4", "computed from the cited corpus")}</p>`,
+              `<p style="margin:0;color:var(--muted)">No 3–5 word sequence in this surah recurs anywhere in the Qur'an, none of its phrasing repeats at that length, here or elsewhere. ${OK("leeds-corpus-v0.4", "computed from the cited corpus")}</p>`,
             );
             return;
           }
@@ -772,11 +772,11 @@
             const srcLabel = yearMatch
               ? `Khan ${yearMatch[1]}, transcribed`
               : "Khan, transcribed";
-            outlineHtml = `<p style="margin:0">${OK(qdEsc(srcIds), srcLabel)} Dr. Khan published a sectional outline for this surah — <a href="/exercise?id=${qdEsc(outline.id)}">work through it as an exercise</a>.</p>`;
+            outlineHtml = `<p style="margin:0">${OK(qdEsc(srcIds), srcLabel)} Dr. Khan published a sectional outline for this surah, <a href="/exercise?id=${qdEsc(outline.id)}">work through it as an exercise</a>.</p>`;
           } else if (s >= 85) {
             outlineHtml = `<p style="margin:0">${PENDING("awaiting transcription")} Khan's <em>An Exercise in Understanding the Qur'an</em> (2013) covers surahs 85–114, so a published outline for this surah exists; it is not yet transcribed here.</p>`;
           } else {
-            outlineHtml = `<p style="margin:0">${PENDING("no published outline")} Khan's 2013 outlines cover only surahs 85–114 — no published outline exists here. The site asserts no structure it cannot cite; <a href="/read?s=${s}&a=1-${(window.SURAHS||[]).find((x)=>x.id===s)?.verseCount||1}">read the surah</a> and propose your own divisions in the discovery worksheet (Study depth).</p>`;
+            outlineHtml = `<p style="margin:0">${PENDING("no published outline")} Khan's 2013 outlines cover only surahs 85–114, no published outline exists here. The site asserts no structure it cannot cite; <a href="/read?s=${s}&a=1-${(window.SURAHS||[]).find((x)=>x.id===s)?.verseCount||1}">read the surah</a> and propose your own divisions in the discovery worksheet (Study depth).</p>`;
           }
           const myPivots =
             (pivots && pivots.occurrences
@@ -794,13 +794,13 @@
               })
               .join("");
             pivotHtml =
-              `<p style="margin:0.8rem 0 0.2rem;font-size:0.92rem">Discursive pivots ${NUANCED("verse-initial temporal particles, mechanically detected")} — verses opening with a temporal particle while sharing vocabulary with what precedes:</p>` +
+              `<p style="margin:0.8rem 0 0.2rem;font-size:0.92rem">Discursive pivots ${NUANCED("verse-initial temporal particles, mechanically detected")}, verses opening with a temporal particle while sharing vocabulary with what precedes:</p>` +
               `<ul style="margin:0.2rem 0 0;padding-left:1.2rem;font-size:0.9rem;line-height:1.8">${items}</ul>` +
               (myPivots.length > 6
                 ? `<p style="margin:0.3rem 0 0;font-size:0.85rem;color:var(--muted)">+ ${myPivots.length - 6} more on the <a href="/patterns">Patterns page</a>.</p>`
                 : "");
           } else {
-            pivotHtml = `<p style="margin:0.8rem 0 0;font-size:0.92rem;color:var(--muted)">No verse here opens with the tracked temporal particles (<em>idh</em>/<em>idhā</em>/<em>lammā</em>) — the mechanical pivot detector finds nothing, which is itself a datum, not a judgment.</p>`;
+            pivotHtml = `<p style="margin:0.8rem 0 0;font-size:0.92rem;color:var(--muted)">No verse here opens with the tracked temporal particles (<em>idh</em>/<em>idhā</em>/<em>lammā</em>), the mechanical pivot detector finds nothing, which is itself a datum, not a judgment.</p>`;
           }
           const interp = interpretations && interpretations[String(s)];
           const interpHtml = interp
@@ -829,7 +829,7 @@
             const items = [];
             if (fawatihEntry) {
               items.push(
-                `<li>Opens with the "mysterious letters" (<em>fawātiḥ</em>) <span class="ar notranslate" translate="no" lang="ar" dir="rtl">${qdEsc(fawatihEntry.letters)}</span> — one of ${qdEsc(String(rhetorical.fawatih.surahCount))} surahs that do.</li>`,
+                `<li>Opens with the "mysterious letters" (<em>fawātiḥ</em>) <span class="ar notranslate" translate="no" lang="ar" dir="rtl">${qdEsc(fawatihEntry.letters)}</span>, one of ${qdEsc(String(rhetorical.fawatih.surahCount))} surahs that do.</li>`,
               );
             }
             if (daVerses.length) {
@@ -841,7 +841,7 @@
                 `<li>${daVerses.length} verse${daVerses.length === 1 ? "" : "s"} open${daVerses.length === 1 ? "s" : ""} with the believers' vocative (<em>ya ayyuha al-ladhina amanu</em>, "O you who believe"): ${links}${daVerses.length > 4 ? ` + ${daVerses.length - 4} more` : ""}.</li>`,
               );
             }
-            rhetHtml = `<div style="margin-top:0.8rem;padding-top:0.6rem;border-top:1px solid var(--line)"><p style="margin:0 0 0.3rem;font-size:0.85rem;color:var(--muted)">Rhetorical features ${OK("leeds-corpus-v0.4", "computed from the cited corpus")} — more on the <a href="/patterns">Patterns page</a>:</p><ul style="margin:0.2rem 0 0;padding-left:1.2rem;font-size:0.9rem;line-height:1.7">${items.join("")}</ul></div>`;
+            rhetHtml = `<div style="margin-top:0.8rem;padding-top:0.6rem;border-top:1px solid var(--line)"><p style="margin:0 0 0.3rem;font-size:0.85rem;color:var(--muted)">Rhetorical features ${OK("leeds-corpus-v0.4", "computed from the cited corpus")}, more on the <a href="/patterns">Patterns page</a>:</p><ul style="margin:0.2rem 0 0;padding-left:1.2rem;font-size:0.9rem;line-height:1.7">${items.join("")}</ul></div>`;
           }
 
           let symHtml = "";
@@ -865,7 +865,7 @@
                   `<li>root <em>${qdEsc(c.rootLatin)}</em> at ${s}:${c.verseA} and ${s}:${c.verseB} (p=${qdEsc(String(c.pValue))}, not significant)</li>`,
               )
               .join("");
-            symHtml = `<div style="margin-top:0.8rem;padding-top:0.6rem;border-top:1px solid var(--line)"><p style="margin:0 0 0.3rem;font-size:0.85rem;color:var(--muted)">Ring-composition proxy test ${NUANCED("narrow positional proxy; zero corpus-wide significant pairs")}: this surah's closest — still not significant — candidate${myClosestMisses.length === 1 ? "" : "s"} for a rare root sitting at matching distances from the surah's start and end:</p><ul style="margin:0.2rem 0 0;padding-left:1.2rem;font-size:0.9rem;line-height:1.7">${items}</ul><p style="margin:0.3rem 0 0;font-size:0.82rem;color:var(--muted)">Zero pairs anywhere in the corpus held up statistically after correction — method and full result on the <a href="/patterns">Patterns page</a>.</p></div>`;
+            symHtml = `<div style="margin-top:0.8rem;padding-top:0.6rem;border-top:1px solid var(--line)"><p style="margin:0 0 0.3rem;font-size:0.85rem;color:var(--muted)">Ring-composition proxy test ${NUANCED("narrow positional proxy; zero corpus-wide significant pairs")}: this surah's closest, still not significant, candidate${myClosestMisses.length === 1 ? "" : "s"} for a rare root sitting at matching distances from the surah's start and end:</p><ul style="margin:0.2rem 0 0;padding-left:1.2rem;font-size:0.9rem;line-height:1.7">${items}</ul><p style="margin:0.3rem 0 0;font-size:0.82rem;color:var(--muted)">Zero pairs anywhere in the corpus held up statistically after correction, method and full result on the <a href="/patterns">Patterns page</a>.</p></div>`;
           }
 
           // A third, separate computed layer, never to be confused with

@@ -1,19 +1,19 @@
-# Divine Discourses — qurandiscourses
+# Divine Discourses, qurandiscourses
 
 A Qur'an study platform directed at one goal: **direct, personal,
 evidence-based engagement with the Qur'an**, using a coherence-based reading
-method — read each surah as one discourse, not a string of isolated
+method, read each surah as one discourse, not a string of isolated
 quotations. Maintained in memory of Dr. Irfan Ahmad Khan (1931–2018), whose
 teaching the method follows; see [About](https://divinediscourses.org/about)
 for the fuller story.
 
-It exists so that anyone — an independent student, a teacher, a skeptical
-reader — can test the coherence of a discourse for themselves instead of
+It exists so that anyone, an independent student, a teacher, a skeptical
+reader, can test the coherence of a discourse for themselves instead of
 taking assertions on trust. What the project needs is careful work, not
-money: corrections (via issues — every one is logged publicly), help
+money: corrections (via issues, every one is logged publicly), help
 transcribing Khan's remaining published outlines into exercises, scholarly
-review of the method pages against their sources, and — for the 84 surahs
-Khan never published an outline for — your own structural readings; see
+review of the method pages against their sources, and, for the 84 surahs
+Khan never published an outline for, your own structural readings; see
 [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Live site: https://divinediscourses.org
@@ -28,13 +28,13 @@ Live site: https://divinediscourses.org
    `node scripts/check-claims.mjs`. The reader-facing method is documented on
    [Validation](https://divinediscourses.org/validation).
 2. **The data ships with the site.** Word-by-word morphology for all
-   77,429 tokens (Leeds Quranic Arabic Corpus v0.4, GPL — see
+   77,429 tokens (Leeds Quranic Arabic Corpus v0.4, GPL, see
    [NOTICE.md](NOTICE.md)) is bundled as JSON, so root counts, theme
    passages, and exercises are recomputable by anyone, offline.
 3. **No commentary is generated.** The site orders evidence (roots,
    frequencies, structure, cross-references) and points to published
    scholarship; the reader does the engagement. Where curation is
-   unavoidable — theme groupings and titles, short working glosses — it
+   unavoidable, theme groupings and titles, short working glosses, it
    is labeled as editorial (Nuanced), never presented as computed data.
 
 ## Architecture
@@ -86,7 +86,7 @@ empty. The full pipeline, in dependency order, is documented in
 [docs/maintainer-guide.md](docs/maintainer-guide.md).
 
 Read **[docs/maintainer-guide.md](docs/maintainer-guide.md)** before making
-content changes — it covers the editorial rules (what may be claimed, how
+content changes, it covers the editorial rules (what may be claimed, how
 badges are assigned, Chicago citation format), every build script, and the
 step-by-step recipes for common tasks (adding a source, an exercise, a
 theme). A ready-to-record walkthrough script for a training video is in
@@ -100,14 +100,14 @@ governance, privacy, learning, reach, and operational resilience is in the
 - Site code (HTML/CSS/JS/scripts): [MIT](LICENSE)
 - `data/morphology/` and derivatives (including `data/association/`,
   `data/network/`, `data/centrality/`, `data/coverage/`,
-  `data/exports/`): GPL, per the Leeds corpus — see
+  `data/exports/`): GPL, per the Leeds corpus, see
   [NOTICE.md](NOTICE.md)
 - `data/quran-text/`: Tanzil Uthmani verse text, a verbatim copy under
   Tanzil's terms (CC BY 3.0, no changes allowed, notice retained)
 - Translation editions: fetched at runtime, never bundled; each keeps
-  its own copyright — see NOTICE.md
+  its own copyright, see NOTICE.md
 - `data/gloss/` and `data/khan-interpretations.json`: quoted from
-  Khan (2011), © Association for Qur'anic Understanding — see NOTICE.md
+  Khan (2011), © Association for Qur'anic Understanding, see NOTICE.md
 - `assets/fonts/`: SIL Open Font License 1.1, license texts bundled
   beside the binaries
 - Full source list with citations:

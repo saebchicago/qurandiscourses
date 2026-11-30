@@ -1,9 +1,9 @@
 {
- "_comment": "Video registry rendered by watch.html. Every video on this site is a real screen recording of the live site with a human voice — no generated footage, no stock music, and captions always (scripts/check-videos.mjs refuses to publish an entry without an on-disk WEBVTT file). To publish: record per the entry's scriptPath, encode H.264/AAC at ~1280x800 (<= ~25 MB per clip), commit the mp4 + .vtt captions + poster jpg under assets/video/, set status to 'published', run node scripts/check-videos.mjs. status is 'planned' or 'published'.",
+ "_comment": "Video registry rendered by watch.html. Every video on this site is a real screen recording of the live site with a human voice, no generated footage, no stock music, and captions always (scripts/check-videos.mjs refuses to publish an entry without an on-disk WEBVTT file). To publish: record per the entry's scriptPath, encode H.264/AAC at ~1280x800 (<= ~25 MB per clip), commit the mp4 + .vtt captions + poster jpg under assets/video/, set status to 'published', run node scripts/check-videos.mjs. status is 'planned' or 'published'.",
  "videos": [
   {
    "id": "trust-in-90s",
-   "title": "How to trust this site — in 90 seconds",
+   "title": "How to trust this site, in 90 seconds",
    "durationSec": 90,
    "src": "assets/video/trust-in-90s.mp4",
    "poster": "assets/video/trust-in-90s-poster.jpg",
@@ -14,18 +14,18 @@
   },
   {
    "id": "find-your-theme",
-   "title": "Find your theme — from a life question to the text",
+   "title": "Find your theme, from a life question to the text",
    "durationSec": 75,
    "src": "assets/video/find-your-theme.mp4",
    "poster": "assets/video/find-your-theme-poster.jpg",
    "captions": "assets/video/find-your-theme.vtt",
    "scriptPath": "docs/video-scripts/find-your-theme.md",
-   "summary": "Pick forgiveness, marriage, trade, or peace: each theme maps to its root families and the computed passages where that vocabulary clusters — an honest lexical starting point for your own reading.",
+   "summary": "Pick forgiveness, marriage, trade, or peace: each theme maps to its root families and the computed passages where that vocabulary clusters, an honest lexical starting point for your own reading.",
    "status": "planned"
   },
   {
    "id": "train-your-eye",
-   "title": "Train your eye — the exercises",
+   "title": "Train your eye, the exercises",
    "durationSec": 60,
    "src": "assets/video/train-your-eye.mp4",
    "poster": "assets/video/train-your-eye-poster.jpg",
@@ -53,7 +53,7 @@
    "poster": "assets/video/pin-your-workspace-poster.jpg",
    "captions": "assets/video/pin-your-workspace.vtt",
    "scriptPath": "docs/video-scripts/pin-your-workspace.md",
-   "summary": "Pin verses and roots you want to return to — a client-only bookmark list, saved to your browser, never sent anywhere.",
+   "summary": "Pin verses and roots you want to return to, a client-only bookmark list, saved to your browser, never sent anywhere.",
    "status": "planned"
   },
   {
@@ -64,7 +64,7 @@
    "poster": "assets/video/roots-across-time-poster.jpg",
    "captions": "assets/video/roots-across-time.vtt",
    "scriptPath": "docs/video-scripts/roots-across-time.md",
-   "summary": "Mercy and forgiveness are each other's closest companion in the text — broken out by the traditional revelation periods, the pairing strengthens from Middle Meccan to Medinan.",
+   "summary": "Mercy and forgiveness are each other's closest companion in the text, broken out by the traditional revelation periods, the pairing strengthens from Middle Meccan to Medinan.",
    "status": "planned"
   }
  ]

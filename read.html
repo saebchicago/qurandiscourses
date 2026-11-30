@@ -954,7 +954,7 @@
         // asking for the rest of a surah should not have to know where
         // it stops. The downward clamp below already handles overflow,
         // so Infinity is a safe way to say "as far as it goes".
-        const rangeMatch = rawA.match(/^(\d+)\s*[-–—]\s*(\d+|end)?$/i);
+        const rangeMatch = rawA.match(/^(\d+)\s*[-–, ]\s*(\d+|end)?$/i);
         const singleMatch = rawA.match(/^(\d+)$/);
         let ayahStart, ayahEnd;
         if (rawA === "") {
@@ -991,7 +991,7 @@
         const surahMeta = (window.SURAHS || []).find((x) => x.id === s);
         const verseCount = surahMeta ? surahMeta.verseCount : null;
         if (!juzMode && verseCount && ayahStart > verseCount) {
-          container.innerHTML = `<div class="card"><p>${qdEsc(surahMeta.translit)} (surah ${s}) has ${verseCount} verses — verse ${ayahStart} doesn't exist. <a href="/read?s=${s}&a=${verseCount}">Go to its last verse</a>.</p></div>`;
+          container.innerHTML = `<div class="card"><p>${qdEsc(surahMeta.translit)} (surah ${s}) has ${verseCount} verses, verse ${ayahStart} doesn't exist. <a href="/read?s=${s}&a=${verseCount}">Go to its last verse</a>.</p></div>`;
           return;
         }
         // No surah dataset yet (first paint before surahs.js): an open
@@ -1227,7 +1227,7 @@
               }
               translations.forEach((t) => {
                 if (t._mismatchOf) {
-                  html += `<div class="translation"><div class="label">Translation unavailable</div><div class="text" style="color:var(--muted)">The edition "${qdEsc(t._mismatchOf)}" could not be loaded — the text service (api.alquran.cloud) no longer carries it. See <a href="/sources">Sources</a> for what's actually available.</div></div>`;
+                  html += `<div class="translation"><div class="label">Translation unavailable</div><div class="text" style="color:var(--muted)">The edition "${qdEsc(t._mismatchOf)}" could not be loaded, the text service (api.alquran.cloud) no longer carries it. See <a href="/sources">Sources</a> for what's actually available.</div></div>`;
                   return;
                 }
                 // Direction/language come from the API's own edition object,
@@ -1310,7 +1310,7 @@
                   words.forEach((w, wi) => {
                     const rootLink = w.root
                       ? `<button class="root-detail-btn" data-root="${w.root}" style="background:none;border:none;color:var(--link);text-decoration:underline;cursor:pointer;font-family:inherit;font-size:inherit;padding:0;min-width:44px;min-height:44px">${rootToDisplay(w.root)}</button>`
-                      : "—";
+                      : "n/a";
                     // Meaning falls back through what the site can
                     // actually cite: a published per-word gloss, then
                     // the root's editorial orientation gloss (labeled
@@ -1328,8 +1328,8 @@
                       ? `<td>${qdEsc(gloss)}</td>`
                       : rootGloss
                         ? `<td style="color:var(--muted)" title="Editorial orientation gloss for the root, not a dictionary quotation">~ ${qdEsc(rootGloss)}</td>`
-                        : `<td style="color:var(--muted)">—</td>`;
-                    rows += `<tr><td><span class="ar notranslate" translate="no" lang="ar" dir="rtl">${w.ar}</span></td><td>${rootLink}</td><td>${POS_LABELS[w.pos] || w.pos || "—"}</td>${glossCell}</tr>`;
+                        : `<td style="color:var(--muted)">n/a</td>`;
+                    rows += `<tr><td><span class="ar notranslate" translate="no" lang="ar" dir="rtl">${w.ar}</span></td><td>${rootLink}</td><td>${POS_LABELS[w.pos] || w.pos || "n/a"}</td>${glossCell}</tr>`;
                   });
                   const glossProv =
                     glossCache[s] && glossCache[s]._source
@@ -1337,7 +1337,7 @@
                       : `<span class="badge nuanced" aria-label="Nuanced" tabindex="0" title="Nuanced · editorial orientation glosses, not corpus data">~</span> Meanings marked ~ are editorial orientation glosses for the root, not dictionary definitions.`;
                   html += `<div style="margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--line)"><details class="xref-panel"${depth === "encyclopedic" ? " open" : ""}><summary>Word breakdown (${words.length} word${words.length === 1 ? "" : "s"})</summary><div class="table-scroll"><table class="data"><thead><tr><th>Word</th><th>Root</th><th>Part of speech</th><th>Meaning</th></tr></thead><tbody>${rows}</tbody></table></div><p class="prov"><span class="badge ok" data-source-ids="leeds-corpus-v0.4" aria-label="Verified" tabindex="0" title="Verified · computed from the cited corpus">●</span> Leeds corpus v0.4. ${glossProv} Dictionary entries for any root: <a href="https://corpus.quran.com/qurandictionary.jsp" target="_blank" rel="noopener">corpus.quran.com</a>.</p></details></div>`;
                 } else {
-                  html += `<div style="margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--line)"><h4 style="font-family:var(--serif);font-weight:600;font-size:1.05rem;color:var(--accent);margin:.3rem 0 .5rem">Word breakdown</h4><p style="font-size:.9rem;color:var(--muted)">Word-level data unavailable for this verse — see the <a href="/words">Words page</a> for the methodology.</p></div>`;
+                  html += `<div style="margin-top:1rem;padding-top:.8rem;border-top:1px solid var(--line)"><h4 style="font-family:var(--serif);font-weight:600;font-size:1.05rem;color:var(--accent);margin:.3rem 0 .5rem">Word breakdown</h4><p style="font-size:.9rem;color:var(--muted)">Word-level data unavailable for this verse, see the <a href="/words">Words page</a> for the methodology.</p></div>`;
                 }
               }
               if (
@@ -1345,11 +1345,11 @@
                 qdState.features.showPatterns !== false
               ) {
                 if (s === 1 && ayahNum === 1) {
-                  html += `<div style="margin-top:.8rem;padding-top:.8rem;border-top:1px solid var(--line)"><h4 style="font-family:var(--serif);font-weight:600;font-size:1.05rem;color:var(--accent);margin:.3rem 0 .5rem">Patterns in this verse</h4><p style="font-size:.9rem">This verse is the <em>basmala</em> — it opens 113 of the 114 surahs (all except al-Tawbah). In the Uthmani text it is counted as verse 1 of al-Fatihah and as a non-numbered separator at the head of other surahs.</p><p class="prov"><span class="badge ok" data-source-ids="tanzil cairo-1924" aria-label="Verified" tabindex="0" title="Verified · confirmed from a primary source">●</span> from Tanzil text and Cairo 1924 edition.</p></div>`;
+                  html += `<div style="margin-top:.8rem;padding-top:.8rem;border-top:1px solid var(--line)"><h4 style="font-family:var(--serif);font-weight:600;font-size:1.05rem;color:var(--accent);margin:.3rem 0 .5rem">Patterns in this verse</h4><p style="font-size:.9rem">This verse is the <em>basmala</em>, it opens 113 of the 114 surahs (all except al-Tawbah). In the Uthmani text it is counted as verse 1 of al-Fatihah and as a non-numbered separator at the head of other surahs.</p><p class="prov"><span class="badge ok" data-source-ids="tanzil cairo-1924" aria-label="Verified" tabindex="0" title="Verified · confirmed from a primary source">●</span> from Tanzil text and Cairo 1924 edition.</p></div>`;
                 } else if (s === 1 && ayahNum === 5) {
                   html += `<div style="margin-top:.8rem;padding-top:.8rem;border-top:1px solid var(--line)"><h4 style="font-family:var(--serif);font-weight:600;font-size:1.05rem;color:var(--accent);margin:.3rem 0 .5rem">Patterns in this verse</h4><p style="font-size:.9rem"><strong>Iltifat (grammatical shift):</strong> The surah opens in third-person praise of God ("Praise be to God…"), but verse 5 pivots to direct second-person address ("It is You we worship, and You we ask for help"). This shift from third to second person is a classic instance of iltifat, treated as rhetorically deliberate rather than a textual irregularity. The phenomenon was identified by classical Arabic rhetoricians (al-Suyuti discusses it in al-Itqan, drawing on earlier authorities); it was documented in modern Western scholarship by Abdel Haleem (1992).</p><p class="prov"><span class="badge ok" data-source-ids="suyuti-itqan abdel-haleem-1992" aria-label="Verified" tabindex="0" title="Verified · confirmed from a primary source">●</span> al-Suyuti, al-Itqan.</p></div>`;
                 } else {
-                  html += `<div style="margin-top:.8rem;padding-top:.8rem;border-top:1px solid var(--line)"><h4 style="font-family:var(--serif);font-weight:600;font-size:1.05rem;color:var(--accent);margin:.3rem 0 .5rem">Patterns in this verse</h4><p style="font-size:.9rem;color:var(--muted)">Pattern-level data is pending — see the <a href="/patterns">Patterns page</a> for the methodology.</p></div>`;
+                  html += `<div style="margin-top:.8rem;padding-top:.8rem;border-top:1px solid var(--line)"><h4 style="font-family:var(--serif);font-weight:600;font-size:1.05rem;color:var(--accent);margin:.3rem 0 .5rem">Patterns in this verse</h4><p style="font-size:.9rem;color:var(--muted)">Pattern-level data is pending, see the <a href="/patterns">Patterns page</a> for the methodology.</p></div>`;
                 }
               }
               // Per verse only where the reader asked to verify; everywhere
@@ -1548,7 +1548,7 @@
             );
           container.insertAdjacentHTML(
             "beforeend",
-            `<p style="margin:0.6rem 0 0"><a href="/replay?s=${s}">▶ Replay this surah</a> — recitation verse by verse, recurring roots lighting up as it unfolds. <a href="/dossier?s=${s}">Its dossier</a> — everything this site knows about it, on one page.</p>`,
+            `<p style="margin:0.6rem 0 0"><a href="/replay?s=${s}">▶ Replay this surah</a>, recitation verse by verse, recurring roots lighting up as it unfolds. <a href="/dossier?s=${s}">Its dossier</a>, everything this site knows about it, on one page.</p>`,
           );
         } catch (e) {
           // The fallback below renders cards, not .verse nodes, so there
@@ -1599,7 +1599,7 @@
           // problem. Both keep the retry control.
           const errMsg =
             e && e.status === 404
-              ? "That verse was not found on the text service — check the verse number against the surah's length."
+              ? "That verse was not found on the text service, check the verse number against the surah's length."
               : "Could not reach the text service (api.alquran.cloud). This is usually a connection problem, not a problem with your surah or verse numbers.";
           container.innerHTML =
             `<div class="card"><p style="color:var(--nuanced)">${errMsg}</p>` +
