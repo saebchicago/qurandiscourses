@@ -2,7 +2,7 @@
  "_generated": "scripts/build-sw-manifest.mjs — the service worker's precache list and content fingerprint. A hash diff here alongside an unchanged version is the reviewer's cue to consider a SW_VERSION bump (see docs/maintainer-guide.md).",
  "version": "v20",
  "hashes": {
-  "assets/ah-init.js": "74f374a935afbcf88cada6b62c9c4c343567a98d9e43c100e2a54fe84d555115",
+  "assets/ah-init.js": "691e6b2d8ef86a25a720d737eda45c812b3968892503c2c4e7e8f50a48036040",
   "assets/app.js": "93c7ce343824d614229dc7aa3a32b5697dd7d43c006c12e647038179504e0d5b",
   "assets/ask-routes.js": "227bced79a00b3fed1a941435ff26a55678f56fdec99aa41cae0f6de765fcbf1",
   "assets/ask.js": "096eb8174d6bd72765c4b096ae3d670d20483a1a3a1aa538e5ce02f5e353ce69",
@@ -71,7 +71,7 @@
   "data/name-mentions.json": "7583039eb03c10a48bed1b18f0b98fdce9dd7369e7692b4aa7c9633ddfec13a2",
   "data/names.json": "a5b42e8cbddb92d58a90968ba9a33212690582709353e3f7da16e5d1c01b3f50",
   "data/numbers.json": "da90637377a660f16cfc89d4cbbf6f14567d94c605a05d8d5fe5de45951cb0a3",
-  "data/page-dates.json": "04da5f7c49e6aa8db4f8b86070ea0401ee6cf4779ace1e1bbc978f173a8276c1",
+  "data/page-dates.json": "99f1f8d4b0031a727015ca1b19f57dc630c507995c1215c14f7d364e2663aa1c",
   "data/paths.json": "445d7eae23e89ed4c9a1d2370fd5b37e31448098f58da6be86cfa2534c6a3fc9",
   "data/related.json": "673a8a391da079ea1c9f4097e0a9e34485d88e3a19dac29bdf4403ab0be0a57a",
   "data/replications.json": "774212ea23301a6e0922267a3c9f87716469fcd95180c01e224af2c62ae3bf3e",

@@ -10196,11 +10196,11 @@ What it records:
 
 page views;
 
-clicks on links and buttons, with the label text cut to 80 characters;
+clicks on links and buttons, recording the element's type or its tracking label (cut to 80 characters), roughly how far down the page you were, and the element's CSS class name;
 
 clicks on links that leave the site, recording only the destination's hostname and path;
 
-file downloads, recording the file name;
+file downloads, recorded as a download click on the page where it happened (the file name is not recorded);
 
 dataset downloads, recording the dataset and format (for example, association pairs as CSV);
 
@@ -10210,7 +10210,9 @@ engaged time;
 
 a count of JavaScript errors;
 
-UTM parameters from the address you landed on, when present.
+UTM parameters from the address you landed on, when present;
+
+with each record: the page address path and the page you landed on, the hostname (not the full address) of the site that referred you, a device class (mobile, tablet or desktop) and a window-width band, and your browser's language setting.
 
 It uses a random session identifier kept in your tab's
 sessionStorage , so it is specific to one tab and is

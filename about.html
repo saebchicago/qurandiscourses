@@ -406,14 +406,15 @@
         <p>What it records:</p>
         <ul>
           <li>page views;</li>
-          <li>clicks on links and buttons, with the label text cut to 80 characters;</li>
+          <li>clicks on links and buttons, recording the element's type or its tracking label (cut to 80 characters), roughly how far down the page you were, and the element's CSS class name;</li>
           <li>clicks on links that leave the site, recording only the destination's hostname and path;</li>
-          <li>file downloads, recording the file name;</li>
+          <li>file downloads, recorded as a download click on the page where it happened (the file name is not recorded);</li>
           <li>dataset downloads, recording the dataset and format (for example, association pairs as CSV);</li>
           <li>scroll depth milestones;</li>
           <li>engaged time;</li>
           <li>a count of JavaScript errors;</li>
-          <li>UTM parameters from the address you landed on, when present.</li>
+          <li>UTM parameters from the address you landed on, when present;</li>
+<li>with each record: the page address path and the page you landed on, the hostname (not the full address) of the site that referred you, a device class (mobile, tablet or desktop) and a window-width band, and your browser's language setting.</li>
         </ul>
         <p>
           It uses a random session identifier kept in your tab's
