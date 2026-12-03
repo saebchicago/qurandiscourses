@@ -1,4 +1,4 @@
-// check-headers-sync.mjs — guard for the per-page CSP structure in
+// check-headers-sync.mjs - guard for the per-page CSP structure in
 // netlify.toml. That structure is FAIL-OPEN: a new HTML page without
 // its own [[headers]] block ships with no Content-Security-Policy at
 // all. This checker makes that impossible to miss. Run it after adding
@@ -23,7 +23,7 @@
 // was guarded, and that asymmetry cost us: resolving a netlify.toml merge
 // conflict by taking one side wholesale and re-running build-csp.mjs
 // silently deleted the /assets/* and /data/* Cache-Control blocks (audit
-// item B10) — the generator faithfully restored the CSP directives and
+// item B10) - the generator faithfully restored the CSP directives and
 // had nothing to say about a block it never wrote. Every checker passed.
 // A hand-authored block that no check names can disappear in any future
 // conflict the same way, so the ones that matter are named here.
@@ -118,7 +118,7 @@ for (const b of cspBlocks) {
 // 4. no X-Frame-Options anywhere (checked against the comment-stripped
 // source so prose mentions don't trip it)
 if (/X-Frame-Options/i.test(stripped))
-  failures.push("X-Frame-Options present — it breaks per-path embedding and must stay removed");
+  failures.push("X-Frame-Options present - it breaks per-path embedding and must stay removed");
 
 // 5. residual headers on /*
 const star = blocks.find((b) => b.path === "/*");
@@ -134,7 +134,7 @@ if (!star) {
     if (!star.values.includes(h)) failures.push(`/*: missing ${h}`);
   }
   if (/Content-Security-Policy/.test(star.values))
-    failures.push("/*: carries a CSP — it would merge with every per-page CSP");
+    failures.push("/*: carries a CSP - it would merge with every per-page CSP");
 }
 
 // 6. every page's .html address 301s to its clean one. Without force the
@@ -168,7 +168,7 @@ for (const r of redirects) {
 // a block that exists for a reason recorded in netlify.toml's own
 // comments, and that no generator would ever put back. Matching is on
 // the header NAME, not its value, so tuning a max-age or swapping
-// noindex for nosnippet stays a one-line edit — what this refuses is the
+// noindex for nosnippet stays a one-line edit - what this refuses is the
 // block vanishing.
 const REQUIRED_BLOCKS = [
   ["/assets/*", "Cache-Control"],
@@ -185,7 +185,7 @@ for (const [path, header] of REQUIRED_BLOCKS) {
   const blk = blocks.find((b) => b.path === path);
   if (!blk) {
     failures.push(
-      `missing [[headers]] block for "${path}" (want ${header}) — ` +
+      `missing [[headers]] block for "${path}" (want ${header}) - ` +
         `hand-authored, no generator restores it`,
     );
   } else if (!blk.values.includes(header)) {

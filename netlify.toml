@@ -18,7 +18,7 @@
 # Netlify configuration: headers and clean-URL redirects (no build step;
 # deploy = push).
 #
-# STRUCTURE NOTE — read before editing. When several [[headers]] rules
+# STRUCTURE NOTE - read before editing. When several [[headers]] rules
 # match one path, Netlify emits every matching rule's values; browsers
 # then enforce ALL received Content-Security-Policy headers as their
 # intersection, and X-Frame-Options cannot be relaxed per-path at all.
