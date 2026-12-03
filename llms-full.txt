@@ -10001,11 +10001,11 @@ not a verified teacher-student chain.
 
 ### Completely new to the Qur'an?
 
-Welcome — no background is assumed here. The Qur'an is composed of
+Welcome - no background is assumed here. The Qur'an is composed of
 114 units called surahs, from a few lines to many pages long. This
 site's premise is that each surah reads best as one coherent
-discourse — a single address with a beginning, a claim, and a
-resolution — rather than as a string of isolated quotations. That
+discourse - a single address with a beginning, a claim, and a
+resolution - rather than as a string of isolated quotations. That
 is a claim you can test for yourself, whatever you believe: pick a
 short surah on the Read page (al-'Asr, at
 three verses, takes a minute), read it whole, and see whether it
@@ -10076,8 +10076,8 @@ Every claim is labeled
 
 Interpretation remains the reader's work. Sources are surfaced,
 citations linked, and no verse is told what it means. Where the
-site does curate — grouping roots under
-theme titles, offering short working glosses — that curation is
+site does curate - grouping roots under
+theme titles, offering short working glosses - that curation is
 editorial, and it is labeled Nuanced rather than presented as
 data.
 
@@ -10121,20 +10121,25 @@ storage and are never sent by this site. They are deliberately kept
 in separate stores so clearing display settings cannot erase writing
 unexpectedly.
 
-Three outside services can be contacted, and only these three. The
-Arabic text ships with this site (Tanzil); translations come from
-api.alquran.cloud . Word-by-word meanings, when you
-open them, come from api.quran.com . Recitation audio
-is streamed from cdn.islamic.network . Usage
-counts stay on this site's own address and go to no outside
-service, as described under Analytics .
+Three outside websites can be contacted by your browser, and only
+these three. The Arabic text ships with this site (Tanzil);
+translations come from api.alquran.cloud .
+Word-by-word meanings, on the pages that show them (Read and
+Vocabulary), come from api.quran.com . Recitation
+audio is streamed from cdn.islamic.network . A
+fourth party handles usage counts, but your browser does not
+contact it: measurements go to this site's own address, and this
+site's host passes them on to the analytics service the maintainer
+runs ( saeb-analytics-hub , hosted on Lovable, which
+processes them on the maintainer's behalf), as described under
+Analytics .
 Nothing else is permitted: the site's content security policy names
-exactly these hosts, so a fourth would be blocked by your browser rather than
-silently allowed. Like any direct web request, each provider receives
+exactly the three hosts above, so another would be blocked by your
+browser rather than silently allowed. Like any direct web request, each provider receives
 technical connection information such as your IP address and browser
 headers. What the request carries is the surah, verse, selected
-edition, or chosen reciter — and, in Listen mode, the English
-translation-audio edition and the verse being recited — and nothing
+edition, or chosen reciter - and, in Listen mode, the English
+translation-audio edition and the verse being recited - and nothing
 else: not your notes, not your
 preferences, not your reading history. Previously loaded passages are
 cached in your browser, and the bundled Arabic word data provides a
@@ -10178,9 +10183,11 @@ Turn analytics off
 This site runs its own cookieless analytics script. It is
 requested from this site's own address
 (under /_ah/ ), and its measurements are sent to this
-site's own address too, which passes them on to an analytics
-service run by the site's maintainer. Your browser does not contact
-any additional website for it. It is used to understand how the
+site's own address too. This site's host passes them on to the
+maintainer's analytics service, saeb-analytics-hub
+on Lovable, which stores and processes them for the maintainer.
+Your browser does not contact any additional website for it, but
+that service does receive the measurements listed below. It is used to understand how the
 site is used. There are no ads, the data is not sold, and no
 profile of any visitor is built. It does not run inside the
 mobile app.
@@ -10189,11 +10196,11 @@ What it records:
 
 page views;
 
-clicks on links and buttons, with the label text cut to 80 characters;
+clicks on links and buttons, recording the element's type or its tracking label (cut to 80 characters), roughly how far down the page you were, and the element's CSS class name;
 
 clicks on links that leave the site, recording only the destination's hostname and path;
 
-file downloads, recording the file name;
+file downloads, recorded as a download click on the page where it happened (the file name is not recorded);
 
 dataset downloads, recording the dataset and format (for example, association pairs as CSV);
 
@@ -10203,7 +10210,9 @@ engaged time;
 
 a count of JavaScript errors;
 
-UTM parameters from the address you landed on, when present.
+UTM parameters from the address you landed on, when present;
+
+with each record: the page address path and the page you landed on, the hostname (not the full address) of the site that referred you, a device class (mobile, tablet or desktop) and a window-width band, and your browser's language setting.
 
 It uses a random session identifier kept in your tab's
 sessionStorage , so it is specific to one tab and is
@@ -10252,7 +10261,7 @@ Open a correction
 
 #### Report an access barrier
 
-Describe the page, task, browser or assistive technology, and what blocked you—only what you are comfortable sharing.
+Describe the page, task, browser or assistive technology, and what blocked you - only what you are comfortable sharing.
 
 Report an accessibility issue
 
@@ -10288,9 +10297,9 @@ revised transparently as the project's capacity changes.
 
 ### Mission
 
-Divine Discourses exists so that anyone — an independent student
+Divine Discourses exists so that anyone - an independent student
 of the Qur'an, a teacher preparing a lesson, a skeptical reader
-who wants claims they can check — can engage the text directly,
+who wants claims they can check - can engage the text directly,
 one surah at a time, with structural evidence they can verify
 rather than assertions they must trust. The outcome it works
 toward is simple to state: readers equipped to test the
@@ -10300,7 +10309,7 @@ figure traceable to a named source.
 The site is built to last cheaply and openly: static pages, data
 bundled with the code, near-zero hosting cost, everything under
 an open-source license. It is also honest about what it is
-today — a young project with a single maintainer. Against that,
+today - a young project with a single maintainer. Against that,
 its method and every build step are documented in a public
 maintainer's guide
 written so that any future contributor could carry it forward.
@@ -10327,18 +10336,18 @@ Sources .
 ### Contribute
 
 What this project needs is not money but careful work, and three
-kinds especially. Corrections — if any claim,
+kinds especially. Corrections - if any claim,
 citation, or count on this site is wrong, say so via
 GitHub issues ; every correction is logged publicly on the
 changelog .
-Transcription — Khan's published outlines cover
+Transcription - Khan's published outlines cover
 the last thirty surahs (85 to 114), and most still await careful
 transcription into the
 exercises . Each outline is one entry
 in data/exercises.json , transcribed from the book and
 never paraphrased, so every exercise stays traceable to its
 published source.
-Scholarly review — if you work in Qur'anic
+Scholarly review - if you work in Qur'anic
 studies or Arabic linguistics and are willing to review the
 site's method pages against their sources, that scrutiny would
 be received with gratitude and acted on in public.
