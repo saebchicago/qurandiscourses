@@ -344,7 +344,7 @@ so its node budget is 5,000.
 
 | Script | Guards |
 |---|---|
-| check-headers-sync.mjs | netlify.toml per-page CSP structure (fail-open for new pages: a page without its own block ships with NO CSP — run after adding any page), the clean-URL redirects, and the hand-authored non-CSP `[[headers]]` blocks (`/assets/*`, `/data/*`, `/docs/*`, `/sw.js`) that no generator would restore |
+| check-headers-sync.mjs | netlify.toml per-page CSP structure (fail-open for new pages: a page without its own block ships with NO CSP — run after adding any page), the clean-URL redirects, and the hand-authored non-CSP `[[headers]]` blocks (`/assets/*`, `/data/*`, `/docs/*`, `/sw.js`) that no generator would restore, and the analytics tracker pin (`assets/ah-tracker.js` sha256, `/_ah/t.js` rewrite to it, `/_ah/c` collector proxy). To update the tracker, review the new file and change the pin in the same commit |
 | check-nav-sync.mjs | the by-design nav duplication: every page's primary nav must match index.html's (allowlist: embed.html, exercise-asr.html) |
 | check-claims.mjs | worked-claim provenance: stable IDs, allowed evidence dimensions, valid source IDs, limitations, derivation paths, and the case-study join |
 | check-data-nums.mjs | THREE families. (1) every `data-num="dot.path"` binding across every page: the path must resolve to a number in `data/numbers.json`, and the element's static fallback text must match that number under `initDataNums()`'s own formatting — catches a stale prose figure or a typo'd path, both of which `initDataNums()` fails on silently in the browser (it only overwrites when the path resolves to a number) (2) coverage.html's report-backed fallbacks, whose ids are read from the page itself. (3) THE INVERSE: a comma-formatted number >= 1,000 in page prose that equals a numbers.json value must BE bound, or be named in the checker's printed skip list with a reason — the convention was applied unevenly, and the first two families only ever saw figures a page had already opted into. changelog.html is exempt as a whole: its entries are a historical record, frozen at the date of the entry |
@@ -984,8 +984,9 @@ committing. Register the palette in the `setPalette` select in
   isn't feasible, and with script-src locked down the residual risk is low.
 - No accounts. One analytics runs, and it is the only one: the maintainer's
   own first-party, cookieless analytics (assets/ah-init.js adds /_ah/t.js;
-  netlify.toml passes /_ah/t.js and /_ah/c through to the analytics service,
-  so the browser contacts no extra host and CSP is unchanged). It honors
+  netlify.toml serves /_ah/t.js from the vendored, sha256-pinned assets/ah-tracker.js
+  and proxies /_ah/c, the collector, to the analytics service, so the browser
+  contacts no extra host and CSP is unchanged). It honors
   dd_analytics_off, Global Privacy Control, Do Not Track and ah_optout=1, and
   does not run inside the native app. Google Analytics was removed on
   2026-10-21 (no gtag, no googletagmanager.com or google-analytics.com in the

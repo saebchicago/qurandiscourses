@@ -31,6 +31,7 @@
 // Run: node scripts/check-headers-sync.mjs   (exit 1 on any failure)
 
 import { readFileSync, readdirSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -189,6 +190,35 @@ for (const [path, header] of REQUIRED_BLOCKS) {
     );
   } else if (!blk.values.includes(header)) {
     failures.push(`${path}: block exists but has no ${header}`);
+  }
+}
+
+// 8. the analytics tracker is vendored and pinned. /_ah/t.js is served from
+// assets/ah-tracker.js (a reviewed copy, byte-identical to the one
+// DecisionPlay serves), never proxied from the analytics host, so a change
+// on that host cannot change the code that runs on every page. Updating the
+// tracker means reviewing the new file and changing the pin below in the
+// same commit. /_ah/c, the collector, stays a proxy.
+const TRACKER_SHA256 = "50cc015279f33b5f7f00072f6e243063234fb6b38961761219151a1632cfe941";
+{
+  let digest = null;
+  try {
+    digest = createHash("sha256").update(readFileSync(join(ROOT, "assets/ah-tracker.js"))).digest("hex");
+  } catch {
+    failures.push("assets/ah-tracker.js is missing");
+  }
+  if (digest && digest !== TRACKER_SHA256) {
+    failures.push(`assets/ah-tracker.js sha256 ${digest} does not match the reviewed pin ${TRACKER_SHA256}`);
+  }
+  const t = byFrom.get("/_ah/t.js");
+  if (!t) failures.push("no redirect rule for /_ah/t.js");
+  else if (t.to !== "/assets/ah-tracker.js" || t.status !== 200 || !t.force) {
+    failures.push(`/_ah/t.js must be a forced 200 rewrite to /assets/ah-tracker.js, got "${t.to}" (${t.status})`);
+  }
+  const c = byFrom.get("/_ah/c");
+  if (!c) failures.push("no redirect rule for the /_ah/c collector");
+  else if (!/^https:\/\/saeb-analytics-hub\.lovable\.app\//.test(c.to) || c.status !== 200) {
+    failures.push(`/_ah/c must proxy (200) to the analytics collector, got "${c.to}" (${c.status})`);
   }
 }
 
