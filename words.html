@@ -132,12 +132,12 @@
         <div class="card">
           <h3>Search the corpus vocabulary</h3>
           <p style="font-size: 0.9rem; color: var(--muted); margin-top: 0">
-            Every dictionary form (lemma) in the Qur'an — searchable by
+            Every dictionary form (lemma) in the Qur'an, searchable by
             Arabic, transliteration, or root. Type
             <span class="ar notranslate" translate="no" lang="ar" dir="rtl">سلم</span>,
             <em>slm</em>, or <em>s-l-m</em>. These
             <span data-num="totals.lemmas">4,832</span> are the distinct
-            <em>dictionary words</em> — not the size of the text, which runs to
+            <em>dictionary words</em>, not the size of the text, which runs to
             <span data-num="totals.tokens">77,429</span> <a href="/glossary#token">word-units</a> in all.
           </p>
           <p style="margin: 0.4rem 0">
@@ -537,7 +537,7 @@
                     '<tr><td><span class="ar notranslate" translate="no" lang="ar" dir="rtl">' +
                     qdEsc(w.ar) +
                     "</span></td><td>" +
-                    (g ? qdEsc(g) : "—") +
+                    (g ? qdEsc(g) : "n/a") +
                     "</td></tr>"
                   );
                 })
@@ -553,7 +553,7 @@
               document.getElementById("liveGlossProv").innerHTML =
                 '<span class="badge nuanced" data-source-ids="' +
                 qdEsc(gloss._source || "") +
-                '" aria-label="Nuanced" tabindex="0" title="Nuanced · a gloss is a translator\'s choice">~</span> A gloss is one translator\'s choice of one English word for one Arabic word — an interpretation, not the meaning.';
+                '" aria-label="Nuanced" tabindex="0" title="Nuanced · a gloss is a translator\'s choice">~</span> A gloss is one translator\'s choice of one English word for one Arabic word, an interpretation, not the meaning.';
               document.getElementById("liveGlossCard").hidden = false;
               if (window.qdCiteEnhance)
                 window.qdCiteEnhance(
@@ -663,7 +663,7 @@
               '">' +
               qdEsc(e.rl || e.r) +
               "</a>"
-            : '<span style="color:var(--muted)">—</span>';
+            : '<span style="color:var(--muted)">n/a</span>';
           // Published gloss first, then the root's editorial
           // orientation gloss (marked ~, never a dictionary
           // definition), then nothing. One dictionary link lives in
@@ -678,7 +678,7 @@
               ? '<span style="color:var(--muted)" title="Editorial orientation gloss for the root, not a dictionary quotation">~ ' +
                 qdEsc(rootGloss) +
                 "</span>"
-              : '<span style="color:var(--muted)">—</span>';
+              : '<span style="color:var(--muted)">n/a</span>';
           var refs = e.refs
             .slice(0, 3)
             .map(function (r) {
@@ -802,7 +802,7 @@
                 KWIC_MAX +
                 " of " +
                 refs.length +
-                " verses — open the root page for the full list.</p>"
+                " verses, open the root page for the full list.</p>"
               : "";
           cell.innerHTML =
             '<div style="font-size:0.95rem">' + lines + "</div>" + note;

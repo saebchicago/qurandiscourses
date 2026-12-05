@@ -1,5 +1,5 @@
 {
- "_comment": "Study paths rendered by paths.html. Each step's html is trusted site-authored content (never API or user text). Paths order existing, sourced material only — they must not introduce new claims; every linked page carries its own verification badges. Adding a path = adding an entry here. Structured fields alongside html: page is the clean path of the tool page the step uses (null when the step happens on the previous page), query is the exact query string html's first internal link carries (present, possibly \"\", whenever page is non-null; omitted when page is null) — the path ribbon's Previous/Next links are built from page+query rather than parsed out of html at render time, so this field is what actually reaches the reader, label is the short step name shown in the path ribbon, minutes is a rough time estimate; path.minutes must equal the sum of its steps' (check-paths.mjs enforces all of this).",
+ "_comment": "Study paths rendered by paths.html. Each step's html is trusted site-authored content (never API or user text). Paths order existing, sourced material only, they must not introduce new claims; every linked page carries its own verification badges. Adding a path = adding an entry here. Structured fields alongside html: page is the clean path of the tool page the step uses (null when the step happens on the previous page), query is the exact query string html's first internal link carries (present, possibly \"\", whenever page is non-null; omitted when page is null), the path ribbon's Previous/Next links are built from page+query rather than parsed out of html at render time, so this field is what actually reaches the reader, label is the short step name shown in the path ribbon, minutes is a rough time estimate; path.minutes must equal the sum of its steps' (check-paths.mjs enforces all of this).",
  "paths": [
   {
    "id": "follow-root",
@@ -12,20 +12,20 @@
      "page": "/read",
      "query": "s=1&a=1",
      "minutes": 3,
-     "html": "Read it in context: <a href=\"read.html?s=1&a=1\">al-Fatihah 1:1</a> — two of the four words carry the root."
+     "html": "Read it in context: <a href=\"read.html?s=1&a=1\">al-Fatihah 1:1</a>, two of the four words carry the root."
     },
     {
      "label": "Open the root's profile",
      "page": "/roots",
      "query": "q=r-h-m",
      "minutes": 5,
-     "html": "Open the root's profile: <a href=\"roots.html?q=r-h-m\">r-ḥ-m on Roots</a> — 339 occurrences, derived forms, Makki/Madani split, every verse reference."
+     "html": "Open the root's profile: <a href=\"roots.html?q=r-h-m\">r-ḥ-m on Roots</a>, 339 occurrences, derived forms, Makki/Madani split, every verse reference."
     },
     {
      "label": "Scan its co-occurring roots",
      "page": null,
      "minutes": 3,
-     "html": "See what it travels with: the co-occurring roots section on the same page — gh-f-r (forgiveness) is its most frequent verse-level companion."
+     "html": "See what it travels with: the co-occurring roots section on the same page, gh-f-r (forgiveness) is its most frequent verse-level companion."
     },
     {
      "label": "Compare two passages",
@@ -75,7 +75,7 @@
   {
    "id": "trace-claim",
    "title": "Trace a claim to its source",
-   "intro": "The site's core discipline: never take a number on trust — including ours.",
+   "intro": "The site's core discipline: never take a number on trust, including ours.",
    "minutes": 15,
    "steps": [
     {
@@ -118,7 +118,7 @@
      "page": "/themes",
      "query": "",
      "minutes": 3,
-     "html": "Pick a gateway on <a href=\"themes.html\">Themes</a> (try <a href=\"themes.html#forgiveness\">Forgiveness</a>) and note its root families — the gateway is lexical, a starting point rather than an index."
+     "html": "Pick a gateway on <a href=\"themes.html\">Themes</a> (try <a href=\"themes.html#forgiveness\">Forgiveness</a>) and note its root families, the gateway is lexical, a starting point rather than an index."
     },
     {
      "label": "Read its key passages",
@@ -144,7 +144,7 @@
   {
    "id": "test-khan-outline",
    "title": "Test a Khan outline against the site's own computed signals",
-   "intro": "Propose your own structure, reveal Dr. Khan's published outline, then see what the site's mechanical tools find — or don't find — in the same surah.",
+   "intro": "Propose your own structure, reveal Dr. Khan's published outline, then see what the site's mechanical tools find, or don't find, in the same surah.",
    "minutes": 32,
    "steps": [
     {
@@ -180,7 +180,7 @@
   {
    "id": "three-lenses",
    "title": "Read one surah through three lenses",
-   "intro": "Take al-'Asr — three verses — through three published coherence methods: Khan's transcribed outline, the Farahi–Islahi ʿamūd questions, and a ring-structure overlay you mark yourself. Unlike Paths 1–5, which each drive one tool, this path holds one text still and varies the method (nazm reading in three forms).",
+   "intro": "Take al-'Asr, three verses, through three published coherence methods: Khan's transcribed outline, the Farahi–Islahi ʿamūd questions, and a ring-structure overlay you mark yourself. Unlike Paths 1–5, which each drive one tool, this path holds one text still and varies the method (nazm reading in three forms).",
    "minutes": 23,
    "steps": [
     {
@@ -195,14 +195,14 @@
      "page": "/read",
      "query": "s=103&a=1-3",
      "minutes": 8,
-     "html": "Read <a href=\"read.html?s=103&a=1-3\">al-'Asr on Read</a> at Study depth and open the ʿAmūd worksheet in the Reading lenses card: answer the method questions in your own words — the site transcribes no ʿamūd statement for any surah."
+     "html": "Read <a href=\"read.html?s=103&a=1-3\">al-'Asr on Read</a> at Study depth and open the ʿAmūd worksheet in the Reading lenses card: answer the method questions in your own words, the site transcribes no ʿamūd statement for any surah."
     },
     {
      "label": "Mark a candidate ring",
      "page": "/dossier",
      "query": "s=103",
      "minutes": 6,
-     "html": "Open the same surah's <a href=\"dossier.html?s=103\">Dossier</a>, read its computed Structure signals, then switch the Reading lenses card to the Ring overlay and mark your own candidate members and centre — the site asserts no ring for any surah."
+     "html": "Open the same surah's <a href=\"dossier.html?s=103\">Dossier</a>, read its computed Structure signals, then switch the Reading lenses card to the Ring overlay and mark your own candidate members and centre, the site asserts no ring for any surah."
     },
     {
      "label": "Compare what each lens showed",
