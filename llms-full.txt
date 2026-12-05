@@ -2942,8 +2942,12 @@ and the roots it keeps company with. The number is its count.
 ## Words
 
 Each Qur'anic word can be examined by root, lemma, part of speech, and
-grammatical role. Use Read to load a verse,
-then return here for per-word breakdown.
+grammatical role. This page is a searchable index of every
+dictionary form (lemma) in the Qur'an, from the Leeds Quranic
+Arabic Corpus v0.4: type a word in Arabic, transliteration or
+root to see its root, part of speech, meaning, count and first
+verses. For the word-by-word breakdown of a verse, open it on the
+Read page at Study depth.
 
 ### Search the corpus vocabulary
 
@@ -3080,6 +3084,14 @@ binds these two facets.
 Trace a word family by its root on the Roots page →
 
 See any word in its verse on the Read page →
+
+Start with the most frequent lemmas on the Core vocabulary page →
+
+Filter the corpus by root, lemma, part of speech, surah range and period: Query →
+
+How the method works →
+
+Sources, cited in full →
 
 Follow the guided path "Follow a root through the Qur'an" →
 
@@ -5203,6 +5215,14 @@ that open 29 surahs. The 475 most frequent lemmas account for
 80% of those 74,122.
 ●
 
+This page ranks those 475 lemmas, most frequent first. Read down
+the list, open a root or a first verse to see a word in context,
+or use the practice cards. To look up any other word, search the
+Words page; the Roots
+page traces each word family. The method is described on
+How the method works , and every
+source is cited in full on Sources .
+
 ### How many lemmas cover how much
 
 Share of lemmatized word-units Lemmas needed Word-units they cover
@@ -6201,6 +6221,18 @@ than one way shows its most frequent tag.
 ●
 Leeds Quranic Arabic Corpus v0.4. Every lemma, not only these, is
 in the lemma-frequencies table.
+
+### Explore further
+
+Search every dictionary form, not only these 475, on the Words page →
+
+Trace a word family by its root on the Roots page →
+
+See any word in its verse on the Read page →
+
+How the method works →
+
+Sources, cited in full →
 
 ===== Search this site (https://divinediscourses.org/search) =====
 
@@ -10121,16 +10153,21 @@ storage and are never sent by this site. They are deliberately kept
 in separate stores so clearing display settings cannot erase writing
 unexpectedly.
 
-Three outside services can be contacted, and only these three. The
-Arabic text ships with this site (Tanzil); translations come from
-api.alquran.cloud . Word-by-word meanings, when you
-open them, come from api.quran.com . Recitation audio
-is streamed from cdn.islamic.network . Usage
-counts stay on this site's own address and go to no outside
-service, as described under Analytics .
+Three outside websites can be contacted by your browser, and only
+these three. The Arabic text ships with this site (Tanzil);
+translations come from api.alquran.cloud .
+Word-by-word meanings, on the pages that show them (Read and
+Vocabulary), come from api.quran.com . Recitation
+audio is streamed from cdn.islamic.network . A
+fourth party handles usage counts, but your browser does not
+contact it: measurements go to this site's own address, and this
+site's host passes them on to the analytics service the maintainer
+runs ( saeb-analytics-hub , hosted on Lovable, which
+processes them on the maintainer's behalf), as described under
+Analytics .
 Nothing else is permitted: the site's content security policy names
-exactly these hosts, so a fourth would be blocked by your browser rather than
-silently allowed. Like any direct web request, each provider receives
+exactly the three hosts above, so another would be blocked by your
+browser rather than silently allowed. Like any direct web request, each provider receives
 technical connection information such as your IP address and browser
 headers. What the request carries is the surah, verse, selected
 edition, or chosen reciter, and, in Listen mode, the English
@@ -10178,9 +10215,11 @@ Turn analytics off
 This site runs its own cookieless analytics script. It is
 requested from this site's own address
 (under /_ah/ ), and its measurements are sent to this
-site's own address too, which passes them on to an analytics
-service run by the site's maintainer. Your browser does not contact
-any additional website for it. It is used to understand how the
+site's own address too. This site's host passes them on to the
+maintainer's analytics service, saeb-analytics-hub
+on Lovable, which stores and processes them for the maintainer.
+Your browser does not contact any additional website for it, but
+that service does receive the measurements listed below. It is used to understand how the
 site is used. There are no ads, the data is not sold, and no
 profile of any visitor is built. It does not run inside the
 mobile app.
@@ -10189,11 +10228,11 @@ What it records:
 
 page views;
 
-clicks on links and buttons, with the label text cut to 80 characters;
+clicks on links and buttons, recording the element's type or its tracking label (cut to 80 characters), roughly how far down the page you were, and the element's CSS class name;
 
 clicks on links that leave the site, recording only the destination's hostname and path;
 
-file downloads, recording the file name;
+file downloads, recorded as a download click on the page where it happened (the file name is not recorded);
 
 dataset downloads, recording the dataset and format (for example, association pairs as CSV);
 
@@ -10203,7 +10242,9 @@ engaged time;
 
 a count of JavaScript errors;
 
-UTM parameters from the address you landed on, when present.
+UTM parameters from the address you landed on, when present;
+
+with each record: the page address path and the page you landed on, the hostname (not the full address) of the site that referred you, a device class (mobile, tablet or desktop) and a window-width band, and your browser's language setting.
 
 It uses a random session identifier kept in your tab's
 sessionStorage , so it is specific to one tab and is

@@ -39,14 +39,26 @@ Live site: https://divinediscourses.org
 
 ## Architecture
 
-Static site, no framework, no build step for pages, no external runtime
-dependencies (fonts self-hosted; the maintainer's own cookieless
-first-party analytics, reached through this site's `/_ah/` paths, is the only
-analytics and counts usage; the only other network calls are the optional
-alquran.cloud verse/translation API and recitation audio).
+Static site, no framework, no build step for pages. Fonts are self-hosted and
+the site has no third-party scripts, but it is not free of runtime network
+calls. What a visitor's browser contacts at runtime, verified against
+`assets/` and the per-page CSP (the full statement is the Privacy and data
+section of [About](https://divinediscourses.org/about#privacy)):
+
+- this site: everything else, including the Arabic text and the analytics
+  script and collector (`/_ah/t.js` is served from the vendored,
+  hash-pinned `assets/ah-tracker.js`; `/_ah/c` is proxied by Netlify to the
+  maintainer's cookieless analytics service, saeb-analytics-hub on Lovable,
+  which is a data processor the browser never contacts directly);
+- `api.alquran.cloud`: translations and some verse text (`assets/app.js`);
+- `api.quran.com`: word-by-word meanings on Read and Vocabulary
+  (`assets/wordbw.js`);
+- `cdn.islamic.network`: recitation audio (`assets/app.js`,
+  `assets/audio-engine.js`).
 
 ```
-*.html               33 pages, vanilla HTML + inline page logic
+*.html               41 top-level pages, vanilla HTML + inline page logic
+                     (plus generated surah/, juz/, root/ and s/ pages)
 assets/              shared JS (app, nav, ask, cite-badge, glossary,
                      chart), CSS (3 palettes x light/dark), fonts
 js/                  viz.js, the shared zero-dependency SVG chart
@@ -64,6 +76,11 @@ scripts/             deterministic, zero-dependency Node generators
 netlify.toml         hosting config: security headers (CSP etc.) and
                      the .html -> clean-URL redirects
 ```
+
+Page count method: `ls *.html | wc -l` gives 41 (every one has its own CSP
+block, asserted by `scripts/check-headers-sync.mjs`; `404.html` is the error
+page). Generated pages: `find surah juz root s -name '*.html' | wc -l`
+gives 114 + 30 + 411 + 1,934 = 2,489. Counts as of 2026-12-03.
 
 ## Working on the site
 
