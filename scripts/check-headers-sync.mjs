@@ -1,4 +1,4 @@
-// check-headers-sync.mjs — guard for the per-page CSP structure in
+// check-headers-sync.mjs - guard for the per-page CSP structure in
 // netlify.toml. That structure is FAIL-OPEN: a new HTML page without
 // its own [[headers]] block ships with no Content-Security-Policy at
 // all. This checker makes that impossible to miss. Run it after adding
@@ -23,7 +23,7 @@
 // was guarded, and that asymmetry cost us: resolving a netlify.toml merge
 // conflict by taking one side wholesale and re-running build-csp.mjs
 // silently deleted the /assets/* and /data/* Cache-Control blocks (audit
-// item B10) — the generator faithfully restored the CSP directives and
+// item B10) - the generator faithfully restored the CSP directives and
 // had nothing to say about a block it never wrote. Every checker passed.
 // A hand-authored block that no check names can disappear in any future
 // conflict the same way, so the ones that matter are named here.
@@ -31,6 +31,7 @@
 // Run: node scripts/check-headers-sync.mjs   (exit 1 on any failure)
 
 import { readFileSync, readdirSync } from "node:fs";
+import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import { dirname, join } from "node:path";
 
@@ -117,7 +118,7 @@ for (const b of cspBlocks) {
 // 4. no X-Frame-Options anywhere (checked against the comment-stripped
 // source so prose mentions don't trip it)
 if (/X-Frame-Options/i.test(stripped))
-  failures.push("X-Frame-Options present — it breaks per-path embedding and must stay removed");
+  failures.push("X-Frame-Options present - it breaks per-path embedding and must stay removed");
 
 // 5. residual headers on /*
 const star = blocks.find((b) => b.path === "/*");
@@ -133,7 +134,7 @@ if (!star) {
     if (!star.values.includes(h)) failures.push(`/*: missing ${h}`);
   }
   if (/Content-Security-Policy/.test(star.values))
-    failures.push("/*: carries a CSP — it would merge with every per-page CSP");
+    failures.push("/*: carries a CSP - it would merge with every per-page CSP");
 }
 
 // 6. every page's .html address 301s to its clean one. Without force the
@@ -167,7 +168,7 @@ for (const r of redirects) {
 // a block that exists for a reason recorded in netlify.toml's own
 // comments, and that no generator would ever put back. Matching is on
 // the header NAME, not its value, so tuning a max-age or swapping
-// noindex for nosnippet stays a one-line edit — what this refuses is the
+// noindex for nosnippet stays a one-line edit - what this refuses is the
 // block vanishing.
 const REQUIRED_BLOCKS = [
   ["/assets/*", "Cache-Control"],
@@ -184,11 +185,40 @@ for (const [path, header] of REQUIRED_BLOCKS) {
   const blk = blocks.find((b) => b.path === path);
   if (!blk) {
     failures.push(
-      `missing [[headers]] block for "${path}" (want ${header}) — ` +
+      `missing [[headers]] block for "${path}" (want ${header}) - ` +
         `hand-authored, no generator restores it`,
     );
   } else if (!blk.values.includes(header)) {
     failures.push(`${path}: block exists but has no ${header}`);
+  }
+}
+
+// 8. the analytics tracker is vendored and pinned. /_ah/t.js is served from
+// assets/ah-tracker.js (a reviewed copy, byte-identical to the one
+// DecisionPlay serves), never proxied from the analytics host, so a change
+// on that host cannot change the code that runs on every page. Updating the
+// tracker means reviewing the new file and changing the pin below in the
+// same commit. /_ah/c, the collector, stays a proxy.
+const TRACKER_SHA256 = "50cc015279f33b5f7f00072f6e243063234fb6b38961761219151a1632cfe941";
+{
+  let digest = null;
+  try {
+    digest = createHash("sha256").update(readFileSync(join(ROOT, "assets/ah-tracker.js"))).digest("hex");
+  } catch {
+    failures.push("assets/ah-tracker.js is missing");
+  }
+  if (digest && digest !== TRACKER_SHA256) {
+    failures.push(`assets/ah-tracker.js sha256 ${digest} does not match the reviewed pin ${TRACKER_SHA256}`);
+  }
+  const t = byFrom.get("/_ah/t.js");
+  if (!t) failures.push("no redirect rule for /_ah/t.js");
+  else if (t.to !== "/assets/ah-tracker.js" || t.status !== 200 || !t.force) {
+    failures.push(`/_ah/t.js must be a forced 200 rewrite to /assets/ah-tracker.js, got "${t.to}" (${t.status})`);
+  }
+  const c = byFrom.get("/_ah/c");
+  if (!c) failures.push("no redirect rule for the /_ah/c collector");
+  else if (!/^https:\/\/saeb-analytics-hub\.lovable\.app\//.test(c.to) || c.status !== 200) {
+    failures.push(`/_ah/c must proxy (200) to the analytics collector, got "${c.to}" (${c.status})`);
   }
 }
 

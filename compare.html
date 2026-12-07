@@ -132,7 +132,7 @@
     <script src="/assets/ah-init.js"></script>
     <!-- JSONLD (build-jsonld.mjs) -->
     <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/compare","url":"https://divinediscourses.org/compare","name":"Compare passages and roots · Divine Discourses","description":"Put passages side by side to see the vocabulary they share, or compare roots by how they distribute across the chronology.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-09-26"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"},{"@type":"ListItem","position":2,"name":"Compare passages and roots","item":"https://divinediscourses.org/compare"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT"}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/compare","url":"https://divinediscourses.org/compare","name":"Compare passages and roots · Divine Discourses","description":"Put passages side by side to see the vocabulary they share, or compare roots by how they distribute across the chronology.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-11-30"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"},{"@type":"ListItem","position":2,"name":"Compare passages and roots","item":"https://divinediscourses.org/compare"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT"}]}
     </script>
     <!-- /JSONLD -->
   </head>
@@ -269,7 +269,7 @@
           <p class="lede">
             Overlay the chronological distributions of two or more roots (up to
             six). The shape of how a root appears across the four periods of
-            revelation is often more informative than its raw count — and where
+            revelation is often more informative than its raw count, and where
             several roots all occur in the same verse can be read directly.
           </p>
 
@@ -296,7 +296,7 @@
                 "
               >
                 The same root is selected more than once. Duplicate
-                distributions will be identical — choose distinct roots for a
+                distributions will be identical, choose distinct roots for a
                 meaningful comparison.
               </div>
               <h3 id="compareHeading" style="margin: 0 0 0.5rem"></h3>
@@ -366,7 +366,7 @@
               <li>
                 <a href="#" data-roots="Amn,Eml,SlH"
                   >faith (a-m-n), works (ʿ-m-l), righteousness (ṣ-l-ḥ)</a
-                >. A three-way overlay of a recurring Qur'anic triad — and the
+                >. A three-way overlay of a recurring Qur'anic triad, and the
                 verses where all three meet
               </li>
               <li>
@@ -458,7 +458,7 @@
           <h2>Compare surahs</h2>
           <p class="lede">
             Set two or more surahs (up to six) side by side on their corpus
-            fingerprints — length, vocabulary spread, grammatical texture, and
+            fingerprints, length, vocabulary spread, grammatical texture, and
             cross-reference reach. Descriptive statistics, not a ranking of
             merit.
           </p>
@@ -833,7 +833,7 @@
           document.getElementById("compareHeading").textContent = sels
             .map((r) => {
               const m = MEANINGS[r.rootBuckwalter];
-              return `${r.rootLatin} ‪${r.rootArabic}‬` + (m ? ` — ${m}` : "");
+              return `${r.rootLatin} ‪${r.rootArabic}‬` + (m ? `, ${m}` : "");
             })
             .join("   ·   ");
 
@@ -1920,9 +1920,9 @@
             ["Name", (c) => (c.m.name ? esc(c.m.name) : "surah " + c.id)],
             [
               "Period",
-              (c) => PERIOD_LABELS[c.p.chronologyPeriod] || c.p.chronologyPeriod || "—",
+              (c) => PERIOD_LABELS[c.p.chronologyPeriod] || c.p.chronologyPeriod || "n/a",
             ],
-            ["Revelation order", (c) => (c.m.revelationOrder || "—") + " / 114"],
+            ["Revelation order", (c) => (c.m.revelationOrder || "n/a") + " / 114"],
             [
               "Classification",
               (c) =>
@@ -1930,7 +1930,7 @@
                   ? "Meccan"
                   : c.m.classification === "madani"
                     ? "Medinan"
-                    : "—",
+                    : "n/a",
             ],
             ["Verses", (c) => c.p.verseCount],
             ["Word-units", (c) => c.p.tokenCount.toLocaleString()],
@@ -1944,7 +1944,7 @@
               (c) =>
                 c.p.posMix
                   ? pct(c.p.posMix.nounPct) + " / " + pct(c.p.posMix.verbPct)
-                  : "—",
+                  : "n/a",
             ],
           ];
 

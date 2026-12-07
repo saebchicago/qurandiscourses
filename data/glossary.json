@@ -43,8 +43,8 @@
    "matchKeys": [
     "the corpus"
    ],
-   "def": "The machine-readable text this site computes from — here, the Leeds Quranic Arabic Corpus, a word-by-word analysis of the Qur'an. A corpus is something you count over, not an interpretation: every figure on this site is a count made against it.",
-   "ddHtml": "              The machine-readable text this site computes from — here, the Leeds\n              Quranic Arabic Corpus, a word-by-word analysis of the Qur'an. A corpus\n              is something you count over, not an interpretation: every figure on\n              this site is a count made against it."
+   "def": "The machine-readable text this site computes from, here, the Leeds Quranic Arabic Corpus, a word-by-word analysis of the Qur'an. A corpus is something you count over, not an interpretation: every figure on this site is a count made against it.",
+   "ddHtml": "              The machine-readable text this site computes from, here, the Leeds\n              Quranic Arabic Corpus, a word-by-word analysis of the Qur'an. A corpus\n              is something you count over, not an interpretation: every figure on\n              this site is a count made against it."
   },
   {
    "id": "deterministic",
@@ -70,8 +70,8 @@
    "matchKeys": [
     "discourse"
    ],
-   "def": "As used on this site: a surah read as one connected address (khitab) from speaker to hearer — a single speech with a beginning, development, and close — rather than a loose collection of verses.",
-   "ddHtml": "              As used on this site: a surah read as one connected address\n              (khitab) from speaker to hearer — a single speech with a\n              beginning, development, and close — rather than a loose\n              collection of verses. The site's name, \"Divine Discourses,\"\n              carries Khan's translation of khitab."
+   "def": "As used on this site: a surah read as one connected address (khitab) from speaker to hearer, a single speech with a beginning, development, and close, rather than a loose collection of verses.",
+   "ddHtml": "              As used on this site: a surah read as one connected address\n              (khitab) from speaker to hearer, a single speech with a\n              beginning, development, and close, rather than a loose\n              collection of verses. The site's name, \"Divine Discourses,\"\n              carries Khan's translation of khitab."
   },
   {
    "id": "eigenvector",
@@ -226,7 +226,7 @@
     "provenance"
    ],
    "def": "Where a figure or claim comes from: the named source, edition, and method it can be traced to. Every research claim on this site carries a citation you can follow and a badge stating how far it has been checked.",
-   "ddHtml": "              Where a figure or claim comes from: the named source, edition,\n              and method it can be traced to. On this site every research\n              claim carries its provenance — a citation you can follow and a\n              badge stating how far it has been checked."
+   "ddHtml": "              Where a figure or claim comes from: the named source, edition,\n              and method it can be traced to. On this site every research\n              claim carries its provenance, a citation you can follow and a\n              badge stating how far it has been checked."
   },
   {
    "id": "inclusio",
@@ -533,8 +533,8 @@
     "amud",
     "ʿamūd"
    ],
-   "def": "In the Farahi–Islahi coherence school, the central theme — literally 'pillar' — around which a whole surah is organized, with each part of the surah read in relation to it. Described in Mustansir Mir's 1986 study of Islahi's nazm method. This site transcribes no ʿamūd statement for any surah; its ʿamūd reading lens offers method questions only, for the reader's own answer.",
-   "ddHtml": "              In the Farahi–Islahi coherence school, the central theme — literally\n              'pillar' — around which a whole surah is organized, with each part of the\n              surah read in relation to it. Described in Mustansir Mir's 1986 study of\n              Islahi's nazm method. This site transcribes no ʿamūd statement for any\n              surah; its ʿamūd reading lens offers method questions only, for the\n              reader's own answer."
+   "def": "In the Farahi–Islahi coherence school, the central theme, literally 'pillar', around which a whole surah is organized, with each part of the surah read in relation to it. Described in Mustansir Mir's 1986 study of Islahi's nazm method. This site transcribes no ʿamūd statement for any surah; its ʿamūd reading lens offers method questions only, for the reader's own answer.",
+   "ddHtml": "              In the Farahi–Islahi coherence school, the central theme, literally\n              'pillar', around which a whole surah is organized, with each part of the\n              surah read in relation to it. Described in Mustansir Mir's 1986 study of\n              Islahi's nazm method. This site transcribes no ʿamūd statement for any\n              surah; its ʿamūd reading lens offers method questions only, for the\n              reader's own answer."
   },
   {
    "id": "sirah",

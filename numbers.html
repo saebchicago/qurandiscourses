@@ -134,7 +134,7 @@
     <script src="/assets/ah-init.js"></script>
     <!-- JSONLD (build-jsonld.mjs) -->
     <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/numbers","url":"https://divinediscourses.org/numbers","name":"Corpus numbers and how each was counted · Divine Discourses","description":"Counted figures from the Qur'anic corpus: root frequency, verse length, lexical diversity by period, and the method behind each number.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-09-26"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"},{"@type":"ListItem","position":2,"name":"Corpus numbers and how each was counted","item":"https://divinediscourses.org/numbers"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT"}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/numbers","url":"https://divinediscourses.org/numbers","name":"Corpus numbers and how each was counted · Divine Discourses","description":"Counted figures from the Qur'anic corpus: root frequency, verse length, lexical diversity by period, and the method behind each number.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-11-30"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"},{"@type":"ListItem","position":2,"name":"Corpus numbers and how each was counted","item":"https://divinediscourses.org/numbers"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT"}]}
     </script>
     <!-- /JSONLD -->
   </head>
@@ -281,8 +281,8 @@
           </h3>
           <p style="margin: 0 0 0.8rem">
             The same text can be counted at different grains, and the numbers on
-            this page use several. The key one is the <strong>word-unit</strong>
-            — the corpus term is <em>token</em> — the smallest piece the corpus
+            this page use several. The key one is the <strong>word-unit</strong>:
+            the corpus term is <em>token</em>, the smallest piece the corpus
             counts. Arabic often writes several word-units as a single word:
             <em>bismi</em> ("in the name of") is one written word but two
             word-units (<em>bi</em> + <em>ism</em>). That is why the Qur'an has
@@ -302,7 +302,7 @@
               <div>
                 <strong>word-units (tokens)</strong>
                 <div class="ladder-def">
-                  every morphological piece of running text — the raw building
+                  every morphological piece of running text, the raw building
                   blocks
                 </div>
               </div>
@@ -596,7 +596,7 @@
             <p>
               Type-token ratio (distinct surface forms, or distinct lemmas,
               divided by all word-units) measures vocabulary variety versus
-              repetition — but it falls mechanically as sample size grows,
+              repetition, but it falls mechanically as sample size grows,
               and these four periods differ greatly in word-unit count (2,704 to
               30,572). Two length-robust alternatives are shown alongside
               it: MATTR (a moving-average TTR over a fixed window,
@@ -784,7 +784,7 @@
               <p><span class="badge ok" data-source-ids="tanzil" aria-label="Verified" tabindex="0" title="Verified · confirmed from a primary source">●</span> from Tanzil text.
               <span class="badge nuanced" aria-label="Nuanced" tabindex="0" title="Nuanced · counting method varies by source">~</span> on interpretation;
               meaning is discussed across the tafsir tradition.
-              <span class="badge ok" data-source-ids="leeds-corpus-v0.4" aria-label="Verified" tabindex="0" title="Verified · computed from the cited corpus">●</span> The 29/14 count is computed directly from the bundled morphology, not asserted — see it listed above.</p>
+              <span class="badge ok" data-source-ids="leeds-corpus-v0.4" aria-label="Verified" tabindex="0" title="Verified · computed from the cited corpus">●</span> The 29/14 count is computed directly from the bundled morphology, not asserted, see it listed above.</p>
             </details>
           </div>
         </div>
@@ -1167,8 +1167,8 @@
               var mtldEl = document.getElementById("ttrMtld-" + i);
               if (formEl) formEl.textContent = row.formTTR.toFixed(4);
               if (lemmaEl) lemmaEl.textContent = row.lemmaTTR.toFixed(4);
-              if (mattrEl) mattrEl.textContent = row.formMATTR == null ? "—" : row.formMATTR.toFixed(4);
-              if (mtldEl) mtldEl.textContent = row.formMTLD == null ? "—" : row.formMTLD.toFixed(2);
+              if (mattrEl) mattrEl.textContent = row.formMATTR == null ? "n/a" : row.formMATTR.toFixed(4);
+              if (mtldEl) mtldEl.textContent = row.formMTLD == null ? "n/a" : row.formMTLD.toFixed(2);
             });
           }
 

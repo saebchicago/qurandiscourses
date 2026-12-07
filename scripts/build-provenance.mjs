@@ -92,8 +92,8 @@ function citation(s) {
   if (s.url) {
     line +=
       s.url_status === "resolves"
-        ? ` — <a href="${esc(s.url)}">${esc(s.url)}</a>`
-        : ` — ${esc(s.url)} (${esc(s.url_status || "unverified")})`;
+        ? `, <a href="${esc(s.url)}">${esc(s.url)}</a>`
+        : `, ${esc(s.url)} (${esc(s.url_status || "unverified")})`;
   }
   return `${line} <span class="src-dist">distance ${s.provenance_distance}</span>`;
 }
@@ -149,7 +149,7 @@ function conflictBlock(c) {
       const who = p.sources.length
         ? p.sources.map((id) => esc(sourceLabel(byId.get(id), id))).join("; ")
         : "no registered source";
-      return `<li><strong>${esc(p.value)}</strong> — ${who}</li>`;
+      return `<li><strong>${esc(p.value)}</strong>: ${who}</li>`;
     })
     .join("");
   const res =
@@ -205,12 +205,12 @@ function summary(ids) {
   const lowest = cs.map((c) => ribbonData.ribbons[c.id].marked);
   const dist = [...new Set(lowest)]
     .sort((a, b) => (a === null ? 1 : b === null ? -1 : a - b))
-    .map((d) => (d === null ? `none ${lowest.filter((x) => x === null).length}` : `${d} — ${lowest.filter((x) => x === d).length}`))
+    .map((d) => (d === null ? `none ${lowest.filter((x) => x === null).length}` : `${d}: ${lowest.filter((x) => x === d).length}`))
     .join(", ");
   const conflicted = cs.filter(
     (c) => c.conflict && (c.conflict.resolution === null || c.conflict.resolution === "unresolved"),
   ).length;
-  const defs = [0, 1, 2, 3].map((d) => `<li><strong>${d}</strong> — ${esc(LABELS[d])}</li>`).join("");
+  const defs = [0, 1, 2, 3].map((d) => `<li><strong>${d}</strong>: ${esc(LABELS[d])}</li>`).join("");
   return `
         <section class="prov-summary" aria-labelledby="prov-summary-h">
           <h3 id="prov-summary-h">Provenance on this page</h3>

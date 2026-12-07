@@ -415,7 +415,7 @@
               expected.size +
               " point" +
               (expected.size === 1 ? "" : "s") +
-              " — compare below, then try again from memory later.";
+              ", compare below, then try again from memory later.";
           } else {
             fb.textContent =
               "You marked " +
@@ -454,13 +454,13 @@
           replayP.innerHTML =
             '<a href="/replay?s=' +
             exercise.surah +
-            '">▶ Now watch it unfold — replay this surah with the outline overlaid.</a>';
+            '">▶ Now watch it unfold, replay this surah with the outline overlaid.</a>';
           section.appendChild(replayP);
           var nextP = document.createElement("p");
           nextP.className = "caption-note";
           nextP.innerHTML =
             exercise.id === "asr-outline"
-              ? 'Next: continue the three-lenses path — <a href="/read?s=103&a=1-3&path=three-lenses&step=2">answer the ʿamūd questions on Read</a> (Study depth).'
+              ? 'Next: continue the three-lenses path, <a href="/read?s=103&a=1-3&path=three-lenses&step=2">answer the ʿamūd questions on Read</a> (Study depth).'
               : 'Next: open <a href="/read?s=' +
                 exercise.surah +
                 '">this surah on Read</a> at Study depth and try the reading lenses card.';
@@ -509,7 +509,7 @@
                     "afterend",
                     '<p class="caption-note">No exercise named "' +
                       qdEsc(requested) +
-                      '" — showing ' +
+                      '", showing ' +
                       qdEsc(exercise.title) +
                       " instead.</p>",
                   );

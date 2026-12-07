@@ -1,10 +1,11 @@
 /* First-party analytics loader. This is the site's only analytics.
 
    Loaded on every page. It adds the site's own cookieless analytics script,
-   served from this site's address (/_ah/t.js, which Netlify passes through
-   to the analytics service the site maintainer runs; see netlify.toml).
+   served from this site's address (/_ah/t.js, a vendored, hash-pinned copy at
+   assets/ah-tracker.js; see netlify.toml).
    Measurements go back to this site's address too (/_ah/c), so the browser
-   contacts no additional website, and no third party receives anything.
+   contacts no additional website. Netlify forwards the measurements to the
+   maintainer's analytics service (saeb-analytics-hub on Lovable), a processor.
 
    Nothing is added and nothing is sent when any of these holds:
    - the page runs inside the native app (window.Capacitor exists only in

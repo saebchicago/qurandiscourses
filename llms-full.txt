@@ -293,7 +293,7 @@ Read the citation behind any claim, with its edition, license, and access date.
 Open the sources →
 
 Study through a lens
-Apply a published coherence method — Khan's outlines, the ʿamūd questions, or a ring overlay — as scaffolding for your own reading.
+Apply a published coherence method, Khan's outlines, the ʿamūd questions, or a ring overlay, as scaffolding for your own reading.
 See the lenses ↓
 
 ## Keep Divine Discourses close
@@ -354,7 +354,7 @@ See the worked example
 ## Study through published reading lenses
 
 On the Read, Dossier and Replay pages a reading lenses card
-(shown at Study depth — press 2 or
+(shown at Study depth, press 2 or
 use each page's depth toggle) turns three published coherence
 methods into scaffolding for your own study: compare your
 structure against Irfan Ahmad Khan's transcribed sectional
@@ -365,7 +365,7 @@ Follow the guided path or
 open al-'Asr and try a lens .
 
 Coverage, honestly: six of Khan's published outlines are
-transcribed so far — only al-'Asr from the 2013 volume itself;
+transcribed so far, only al-'Asr from the 2013 volume itself;
 the rest of that volume's 85–114 range is listed as
 wanted transcriptions ,
 and for surahs 1–84 no Khan outline exists at all.
@@ -562,7 +562,7 @@ descriptive corpus counts, not claims about meaning or emphasis.
 Each dot is a surah: length (word-units, log scale) against
 lexical variety (distinct roots ÷ word-units), colored by
 chronological period. Hover a dot for the surah; click to read
-it. Notice for yourself how the periods separate — and where the
+it. Notice for yourself how the periods separate, and where the
 exceptions sit.
 
 ℹ How this is computed
@@ -570,7 +570,7 @@ exceptions sit.
 Token and distinct-root counts from the bundled Leeds v0.4
 morphology (see the method note above); period from the Cairo
 1924 convention. Longer texts repeat vocabulary, so diversity
-falls with length for purely statistical reasons — the pattern
+falls with length for purely statistical reasons, the pattern
 is descriptive, not a claim about style or meaning.
 
 ### All 114 surahs
@@ -585,7 +585,7 @@ Cairo order
 
 ### Browse by Juz (para) ~
 
-The Qur'an's 30 traditional parts ( ajzāʾ ) — reading one a
+The Qur'an's 30 traditional parts ( ajzāʾ ), reading one a
 day completes it in a month. A juz can begin in the middle of a
 surah. Click one to start reading from its first verse.
 
@@ -1515,13 +1515,13 @@ Surahs
 
 Overlay the chronological distributions of two or more roots (up to
 six). The shape of how a root appears across the four periods of
-revelation is often more informative than its raw count — and where
+revelation is often more informative than its raw count, and where
 several roots all occur in the same verse can be read directly.
 
 + Add root
 
 The same root is selected more than once. Duplicate
-distributions will be identical — choose distinct roots for a
+distributions will be identical, choose distinct roots for a
 meaningful comparison.
 
 ###
@@ -1549,7 +1549,7 @@ early-middle emphasis on punishment
 
 God (a-l-h) vs. Lord (r-b-b) . Both ubiquitous, but distributed differently across periods
 
-faith (a-m-n), works (ʿ-m-l), righteousness (ṣ-l-ḥ) . A three-way overlay of a recurring Qur'anic triad — and the
+faith (a-m-n), works (ʿ-m-l), righteousness (ṣ-l-ḥ) . A three-way overlay of a recurring Qur'anic triad, and the
 verses where all three meet
 
 faith (a-m-n) vs. disbelief (k-f-r) . Counterposed concepts, revealing their proportions by period
@@ -1568,7 +1568,7 @@ Load
 ## Compare surahs
 
 Set two or more surahs (up to six) side by side on their corpus
-fingerprints — length, vocabulary spread, grammatical texture, and
+fingerprints, length, vocabulary spread, grammatical texture, and
 cross-reference reach. Descriptive statistics, not a ranking of
 merit.
 
@@ -1597,14 +1597,14 @@ Surah:
 
 🎤
 
-Highlighted words are computed recurrence — a root appearing two or
+Highlighted words are computed recurrence, a root appearing two or
 more times in this surah, per the Leeds corpus. Recurrence and
 distribution do not by themselves establish meaning; the reading is
 yours.
 
 Each row is a root that recurs in this surah. Marks are verses
 where it occurs. The pale column is the verse you are on.
-Distribution only — not a claim about meaning.
+Distribution only, not a claim about meaning.
 
 Loading…
 
@@ -1617,7 +1617,7 @@ Loading…
 
 Arabic only
 
-Audio unavailable — step through the surah manually with the ‹ ›
+Audio unavailable, step through the surah manually with the ‹ ›
 buttons or arrow keys; the highlighting still works.
 
 ● Leeds corpus v0.4.
@@ -1650,12 +1650,12 @@ from the Leeds corpus's word-by-word analysis.
 ### Companion tool
 
 Guided replay Watch any surah unfold: recitation verse by verse, recurring
-root families lighting up, and — where transcribed — Khan's
+root families lighting up, and, where transcribed, Khan's
 outline appearing at each pivot. Best after you've attempted
 an exercise.
 
 The Read, Dossier and Replay pages also carry a reading lenses
-card at Study depth — the outline exercises above are its
+card at Study depth, the outline exercises above are its
 data-backed lens.
 
 Khan's An Exercise in Understanding the Qur'an outlines all
@@ -1840,7 +1840,7 @@ Count
 Group by lemma
 
 Between the root and its inflected surface forms sits the
-lemma — the dictionary headword. Grouping this root's word-units
+lemma, the dictionary headword. Grouping this root's word-units
 by lemma and part of speech shows its actual derivational
 family: which nouns, adjectives, and verbs the root produces,
 and how often each is used. Every root-bearing word-unit in the
@@ -1901,7 +1901,7 @@ describes distribution in the text. It does not by itself
 establish meaning.
 
 The same filtered list as a map: closer to the center means
-nothing — line thickness and node size carry the count. Click a
+nothing, line thickness and node size carry the count. Click a
 root to re-center on it.
 
 #### Distinctive partners (PMI) ~
@@ -1912,18 +1912,18 @@ Pointwise mutual information (PMI) over the same verse-level
 attestation as the count list above: it asks how much
 more than chance two roots co-occur, not how often.
 A very frequent partner can top the count-sorted list while
-scoring low here — nothing distinguishes co-occurring with
+scoring low here, nothing distinguishes co-occurring with
 something that co-occurs with nearly everything. A rare,
 tightly paired root can do the opposite. This ranks a
 different question, not a more-correct version of the count
 list; both are kept side by side on purpose. Same
 function-word exclusion as the count list; a pair needs at
-least 3 shared verses before it's ranked at all — below
+least 3 shared verses before it's ranked at all, below
 that, a single shared verse between two rare roots produces
 an enormous but meaningless score.
 
 The same distinctive partners as a map: node size and edge
-thickness carry the PMI score this time, not the raw count —
+thickness carry the PMI score this time, not the raw count,
 a small node here can still be a high-count partner above.
 Click a root to re-center on it.
 
@@ -1935,7 +1935,7 @@ The same verse-level co-occurrence count and function-word
 exclusion as "Co-occurring roots" above, computed separately
 within each of the four traditional revelation periods
 (Egyptian Standard order, Nöldeke-Bell four-period
-classification — the same periods used for the timeline
+classification, the same periods used for the timeline
 above). Only periods where this root is attested at all are
 shown, top 6 partners each. A period with a smaller verse
 pool naturally yields smaller counts; this shows how a
@@ -2070,7 +2070,7 @@ root's occurrences track surah size exactly; DPnorm 1 means
 total concentration in the smallest surah. Juilland's D runs
 the other way (1 = perfectly even) and classically assumes
 comparably-sized parts, which this corpus's 114 surahs (3 to
-286 verses) are not — reported anyway for comparability with
+286 verses) are not, reported anyway for comparability with
 the wider literature, not as the preferred measure.
 Adjusted frequency discounts the raw count toward zero the
 more clumped the root is.
@@ -2942,17 +2942,21 @@ and the roots it keeps company with. The number is its count.
 ## Words
 
 Each Qur'anic word can be examined by root, lemma, part of speech, and
-grammatical role. Use Read to load a verse,
-then return here for per-word breakdown.
+grammatical role. This page is a searchable index of every
+dictionary form (lemma) in the Qur'an, from the Leeds Quranic
+Arabic Corpus v0.4: type a word in Arabic, transliteration or
+root to see its root, part of speech, meaning, count and first
+verses. For the word-by-word breakdown of a verse, open it on the
+Read page at Study depth.
 
 ### Search the corpus vocabulary
 
-Every dictionary form (lemma) in the Qur'an — searchable by
+Every dictionary form (lemma) in the Qur'an, searchable by
 Arabic, transliteration, or root. Type
 سلم ,
 slm , or s-l-m . These
 4,832 are the distinct
-dictionary words — not the size of the text, which runs to
+dictionary words , not the size of the text, which runs to
 77,429 word-units in all.
 
 Part of speech
@@ -3080,6 +3084,14 @@ binds these two facets.
 Trace a word family by its root on the Roots page →
 
 See any word in its verse on the Read page →
+
+Start with the most frequent lemmas on the Core vocabulary page →
+
+Filter the corpus by root, lemma, part of speech, surah range and period: Query →
+
+How the method works →
+
+Sources, cited in full →
 
 Follow the guided path "Follow a root through the Qur'an" →
 
@@ -3380,9 +3392,9 @@ Reference dataset: QUL mutashabihat (~5,277 entries), Tarteel.
 This site does not currently use it; no related-verse panel is
 shown on Read.
 
-### Sound and rhyme — the verse endings (fawāṣil)
+### Sound and rhyme, the verse endings (fawāṣil)
 
-Most surahs end their verses on recurring sound patterns —
+Most surahs end their verses on recurring sound patterns,
 rhyme or assonance on the verse-final word (the
 fāṣila ). Rhyme is one of the features scholarship
 reads structure from (Neuwirth's study of the Meccan surahs
@@ -3395,12 +3407,12 @@ keys, where the ending pattern shifts, and any refrains
 Computed from the bundled morphology
 ( scripts/build-rhyme-map.mjs ): each verse-final
 word is reduced to an approximate pausal form (vowel marks
-stripped — which also drops the case endings, as pause does —
+stripped, which also drops the case endings, as pause does,
 final tā marbūṭa read as -ah ), then keyed
 two ways: fine (last two letters) and
 coarse (final letter only). These are
 orthographic proxies, not a phonological transcription of
-recitation — endings that rhyme in recitation can split under
+recitation, endings that rhyme in recitation can split under
 the fine key (the coarse key exists to show exactly that
 tension). A shift in the key is a mechanical fact, not an
 asserted structural boundary.
@@ -3412,7 +3424,7 @@ Choose…
 ### Rhyme regularity across surahs
 
 The panel above shows one surah at a time; this ranks all 114
-by mean run length — the average number of
+by mean run length : the average number of
 consecutive verses that share a fine rhyme key before it
 changes (verse count ÷ (shift count + 1)). A high value means
 long, sustained runs on one ending (near-monorhyme); a low
@@ -3424,7 +3436,7 @@ value means the ending pattern changes almost every verse.
 
 ~
 computed purely from the fine-key shift counts already shown
-above ( data/rhyme-summary.json ) — same
+above ( data/rhyme-summary.json ), same
 orthographic-proxy caveats apply, and a short surah reaching a
 high value from very few verses is noted, not hidden.
 
@@ -3435,16 +3447,16 @@ marked in early Meccan surahs.
 
 Ring composition : chiastic structures where
 openings and closings mirror. We tested one narrow, mechanical
-proxy for this — whether a surah's rarest content roots
+proxy for this, whether a surah's rarest content roots
 (occurring exactly twice) sit at matching distances from the
 surah's start and end more often than random placement would
-predict — across all 114 surahs (3,067 candidate root pairs,
+predict, across all 114 surahs (3,067 candidate root pairs,
 an exact per-surah-length null distribution, Benjamini-Hochberg
 correction at q<0.05). Zero pairs reached significance; the
 single closest candidate still fell short of the corrected
 threshold. This does not evaluate the literary scholarship
 cited below, which analyzes thematic and semantic parallels,
-not raw word position — it only shows this specific narrow
+not raw word position, it only shows this specific narrow
 proxy carries no corpus-level signal.
 
 Method and closest candidates
@@ -3471,7 +3483,7 @@ al-Tin).
 
 The believers' vocative :
 ya ayyuha al-ladhina amanu ("O you who believe") opens
-89 verses. This counts one specific formula — direct address in
+89 verses. This counts one specific formula, direct address in
 the Qur'an ( khitab ) is far broader, reaching even
 single pronouns ("It is You we worship"), and no
 single count could capture it.
@@ -3480,15 +3492,15 @@ List all 89
 
 Boundary particles and lexical continuity :
 verses opening with idh ("when" / "recall"),
-idha ("when" / "if" — same clause-initial temporal
+idha ("when" / "if", same clause-initial temporal
 family as idh , deliberately not extended to a
 sequencing word like thumma , "then", which marks
 continuation rather than a new temporal clause), or
-lamma ("when" / "once") — 350 occurrences combined. In
+lamma ("when" / "once"), 350 occurrences combined. In
 137 of those, the verse shares a content root with the verse
 immediately before it (e.g., 2:29 and 2:30 both use the root
 a-r-ḍ , "earth"). This records only where the marker
-and the shared root co-occur — it does not assert that the
+and the shared root co-occur, it does not assert that the
 boundary is a thematic or rhetorical turning point; that
 judgment is an interpretive one this site does not make.
 
@@ -3500,9 +3512,9 @@ List all 137
 
 ● features documented in Abdel
 Haleem (1999), Neuwirth (1981), Cuypers (2015).
-● The 89-verse count is computed directly from the bundled morphology (a match on the three consecutive lemmas of this formula), not asserted — see it listed above.
-● The boundary-particle and shared-root counts are likewise computed directly from the bundled morphology (verse-initial lemma match, then a root intersection with the preceding verse) — see it listed above.
-● The ring-composition proxy test (0 of 3,067 candidates significant) is likewise computed directly from the bundled morphology — method and closest candidates listed above.
+● The 89-verse count is computed directly from the bundled morphology (a match on the three consecutive lemmas of this formula), not asserted, see it listed above.
+● The boundary-particle and shared-root counts are likewise computed directly from the bundled morphology (verse-initial lemma match, then a root intersection with the preceding verse), see it listed above.
+● The ring-composition proxy test (0 of 3,067 candidates significant) is likewise computed directly from the bundled morphology, method and closest candidates listed above.
 
 ### Explore further
 
@@ -3514,30 +3526,30 @@ One surah's structure, sound, and phrases on a single page: Dossier →
 
 ===== Recurring phrases in the Qur'an (https://divinediscourses.org/formulas) =====
 
-## Formulas — the Qur'an's recurring phrases
+## Formulas, the Qur'an's recurring phrases
 
 Every sequence of three, four, or five consecutive words that
-recurs anywhere in the Qur'an, with every place it occurs —
+recurs anywhere in the Qur'an, with every place it occurs,
 counted mechanically, two ways.
 
 The root view follows sequences of consonantal
 roots, so a phrase counts as recurring even when its inflection
-varies — "gardens beneath which rivers flow" appears with
+varies, "gardens beneath which rivers flow" appears with
 different case endings but one root sequence. The
 surface view follows the written words
 themselves (vowel marks set aside), which is the only way to see
 particle-heavy phrases like the address "yā ayyuhā alladhīna
-āmanū" — its words carry no roots at all.
+āmanū", its words carry no roots at all.
 
 ●
 Counted from the bundled Leeds Quranic Arabic Corpus v0.4
-morphology — every figure here is reproducible from the data this
+morphology, every figure here is reproducible from the data this
 site ships ( scripts/build-formulas.mjs ). What is
 counted is recurrence , nothing more: whether a recurring
 phrase is a "formula" in the technical, oral-formulaic sense is a
 scholarly judgment about composition, argued in the literature
 ( ●
-Bannister 2014, on Sources ) — this
+Bannister 2014, on Sources ), this
 page does not make it.
 
 View
@@ -3571,7 +3583,7 @@ Benjamini-Hochberg correction across all 228 candidates
 (114 surahs x 2 streams) rather than judged surah by surah.
 
 A survivor means this surah's coverage is higher than
-length-matched chance predicts — not that it is formulaic in
+length-matched chance predicts, not that it is formulaic in
 the technical oral-formulaic-theory sense, a scholarly
 judgment argued in Bannister 2014, not settled by this
 count. Full per-surah, per-verse table:
@@ -3650,8 +3662,8 @@ Keys 1 2 3
 ### How the Qur'an is counted ●
 
 The same text can be counted at different grains, and the numbers on
-this page use several. The key one is the word-unit
-— the corpus term is token — the smallest piece the corpus
+this page use several. The key one is the word-unit :
+the corpus term is token , the smallest piece the corpus
 counts. Arabic often writes several word-units as a single word:
 bismi ("in the name of") is one written word but two
 word-units ( bi + ism ). That is why the Qur'an has
@@ -3668,7 +3680,7 @@ the numbered verses, by Cairo counting
 
 word-units (tokens)
 
-every morphological piece of running text — the raw building
+every morphological piece of running text, the raw building
 blocks
 
 18,993
@@ -3876,7 +3888,7 @@ roots listed with the verse of their single occurrence.
 
 Type-token ratio (distinct surface forms, or distinct lemmas,
 divided by all word-units) measures vocabulary variety versus
-repetition — but it falls mechanically as sample size grows,
+repetition, but it falls mechanically as sample size grows,
 and these four periods differ greatly in word-unit count (2,704 to
 30,572). Two length-robust alternatives are shown alongside
 it: MATTR (a moving-average TTR over a fixed window,
@@ -4012,7 +4024,7 @@ List all 29
 ● from Tanzil text.
 ~ on interpretation;
 meaning is discussed across the tafsir tradition.
-● The 29/14 count is computed directly from the bundled morphology, not asserted — see it listed above.
+● The 29/14 count is computed directly from the bundled morphology, not asserted, see it listed above.
 
 ### Across revelation
 
@@ -4180,7 +4192,7 @@ Go to a passage
 Explore
 
 Pick a surah you want to understand.
-Type its name or number in the Ask box above —
+Type its name or number in the Ask box above,
 Arabic script works too.
 Examples: Fatihah, al-Asr, 103, 2,
 الفاتحة .
@@ -4191,7 +4203,7 @@ Examples: 1:1, 2:255, 103:1,
 ٢:٢٥٥ .
 
 Investigate a word.
-Type the English meaning or the Arabic root — separated letters
+Type the English meaning or the Arabic root, separated letters
 or joined script.
 Examples: mercy, patience, r-h-m, s-b-r,
 رحم .
@@ -4206,7 +4218,7 @@ the Qur'an balances the two.
 Simple shows verse text, word-by-word meanings, and
 translations. Use this to read.
 
-Study adds word-by-word grammar (morphology) and root links —
+Study adds word-by-word grammar (morphology) and root links,
 and, on the Read, Dossier and Replay pages, the reading lenses card
 and the discovery worksheet for your own structural reading. Use
 this for close analysis.
@@ -4218,7 +4230,7 @@ Change depth from Display: the button at the bottom right on a
 computer, or Menu, then Display, on a phone.
 On a keyboard, press 1 (Simple), 2 (Study), or
 3 (Encyclopedic) on any page. Your selection is saved in your
-browser. Every claim on the site carries a small verification pill —
+browser. Every claim on the site carries a small verification pill,
 see what the labels mean .
 
 ## The method Dr. Khan taught
@@ -4232,8 +4244,8 @@ Exercise on Surah al-Asr demonstrates
 this method on the shortest meaningful surah. Start there if you have
 ten minutes. The reading lenses card on Read, Dossier and Replay
 (Study depth) then lets you apply this and two other published
-coherence methods — the Farahi–Islahi ʿamūd questions and a ring
-overlay — to any surah, in your own words.
+coherence methods, the Farahi–Islahi ʿamūd questions and a ring
+overlay, to any surah, in your own words.
 
 ## What the labels mean
 
@@ -4242,23 +4254,23 @@ Hover or tap a pill to read its definition.
 
 ●
 
-Verified — taken from, or computed by this site
+Verified : taken from, or computed by this site
 from, the Leeds Corpus or another named primary source.
 
 ○
 
-Pending — not yet settled: usually awaiting a
+Pending : not yet settled, usually awaiting a
 second independent source, or for audio, unstated recording
 rights. Treat as provisional.
 
 ~
 
-Nuanced — the counting method varies across
+Nuanced : the counting method varies across
 sources. See the source detail for the specific approach used.
 
 This site does not generate exegesis. Every interpretive claim is
-sourced. The full method behind these labels — and the canonical
-definition of each — is documented on
+sourced. The full method behind these labels, and the canonical
+definition of each, is documented on
 Validation .
 
 ## If you get stuck
@@ -4307,7 +4319,7 @@ of direct engagement, roots, words, patterns, frequency, and
 structural markers, with provenance records on research claims so
 readers can see exactly what was checked and trace sources independently.
 The Read, Dossier and Replay pages render three such published
-methods as a reading lenses card — scaffolding for your own
+methods as a reading lenses card, scaffolding for your own
 reading, never the site's interpretation.
 
 ### Why a corpus: what numbers add to reading
@@ -4376,7 +4388,7 @@ Study
 ?
 
 The analytical layer. Adds word-by-word morphology, root links,
-related verses, and chronological period distribution — including
+related verses, and chronological period distribution, including
 the reading lenses card on Read, Dossier and Replay. Use this
 when you want to understand how words work and how themes recur.
 
@@ -4401,18 +4413,18 @@ reproduction, method dependence, and known limitations. The familiar
 dot remains a compact summary and citation control; it is not a claim
 that every dimension has been independently verified.
 
-●
-— Taken from, or computed by this site from, a named primary corpus
+● :
+Taken from, or computed by this site from, a named primary corpus
 or canonical edition. The source is linked, and a computed figure
 can be reproduced from the site's downloads.
 
-○
-— Not yet settled. Usually awaiting a second independent source;
+○ :
+Not yet settled. Usually awaiting a second independent source;
 for translation audio, the provider has not stated the recording
 rights. The note beside each Pending item says which.
 
-~
-— The counting method or interpretation has known variation across
+~ :
+The counting method or interpretation has known variation across
 sources. See the source detail for the specific approach used.
 
 The Validation page is the canonical
@@ -4453,7 +4465,7 @@ Two limits of the data deserve plain statement.
 ○
 First: the Arabic text rendered here (the Tanzil Uthmani text) and
 the Leeds tokenization behind every count follow the reading of
-Ḥafṣ ʿan ʿĀṣim with the Kufan verse numbering — the reading used
+Ḥafṣ ʿan ʿĀṣim with the Kufan verse numbering, the reading used
 in most printed muṣḥafs today. The Qur'an has other canonical
 readings ( qirāʾāt ) that differ in places, so every count
 on this site is relative to this one reading; none is a count of
@@ -4462,7 +4474,7 @@ on this site is relative to this one reading; none is a count of
 Second: the Leeds corpus's version 0.4 is its most recent release,
 and the project is no longer actively updated. Like any large
 annotation effort it contains imperfections, and assigning a root
-or lemma to a word — especially weak roots and hamza spellings —
+or lemma to a word, especially weak roots and hamza spellings,
 involves editorial judgment by its annotators. When this site
 marks a corpus-derived count Verified, that means the computation
 from the cited corpus is faithful and reproducible; the count
@@ -4505,7 +4517,7 @@ than an index of where an idea is present.
 Many excellent Qur'an apps and websites exist, and this site links
 to several of them. The differences below are matters of design
 policy, stated so you can decide whether they matter for your own
-study — not claims that other tools are wrong to choose otherwise.
+study, not claims that other tools are wrong to choose otherwise.
 
 Common elsewhere
 Here
@@ -4526,8 +4538,8 @@ own voice.
 
 Counts and claims presented without provenance
 
-Every research claim carries a badge — ● Verified, ○
-Pending, ~ Nuanced — that decomposes into named evidence
+Every research claim carries a badge, ● Verified, ○
+Pending, ~ Nuanced, that decomposes into named evidence
 dimensions you can check yourself on the
 Validation page.
 
@@ -4541,7 +4553,7 @@ requests fetch the text, translations, and audio you ask for.
 Verse-by-verse browsing as the primary frame
 
 The surah as one discourse is the primary frame, following
-the coherence-based approach described above — with
+the coherence-based approach described above, with
 structural evidence (roots, recurring phrases, rhyme,
 cross-references) gathered per surah in the
 Dossier .
@@ -4561,7 +4573,7 @@ Visit the Roots page and click any row to
 see how that root distributes across the Meccan and Medinan periods.
 
 Use Compare to overlay several roots at
-once — try faith (a-m-n), works (ʿ-m-l), and righteousness (ṣ-l-ḥ)
+once, try faith (a-m-n), works (ʿ-m-l), and righteousness (ṣ-l-ḥ)
 together to see the verses where all three meet. Compare can also
 set passages, or whole surahs, side by side on their corpus
 fingerprints.
@@ -4579,7 +4591,7 @@ shortest meaningful surah.
 ## Study paths
 
 Guided walkthroughs that chain the site's tools into a method. Each
-step links to a live page; nothing here adds interpretation — the
+step links to a live page; nothing here adds interpretation, the
 paths only order the evidence.
 
 ### Path 1 · Follow a root through the Qur'an
@@ -4588,16 +4600,16 @@ Take r-ḥ-m (mercy) from a single verse to its full corpus
 distribution.
 
 Read it in context:
-al-Fatihah 1:1 — two of the
+al-Fatihah 1:1 , two of the
 four words carry the root.
 
 Open the root's profile:
-r-ḥ-m on Roots — 339
+r-ḥ-m on Roots , 339
 occurrences, derived forms, Makki/Madani split, every verse
 reference.
 
 See what it travels with: the co-occurring roots section on the
-same page — gh-f-r (forgiveness) is its most frequent verse-level
+same page, gh-f-r (forgiveness) is its most frequent verse-level
 companion.
 
 Compare passages where it clusters:
@@ -4625,7 +4637,7 @@ al-'Asr outline exercise .
 
 ### Path 3 · Trace a claim to its source
 
-The site's core discipline: never take a number on trust —
+The site's core discipline: never take a number on trust,
 including ours.
 
 Pick a claim on Numbers , for example
@@ -4649,7 +4661,7 @@ clusters, and form your own reading of what they agree on.
 
 Pick a gateway on Themes (try
 Forgiveness ) and note its
-root families — the gateway is lexical, a starting point rather
+root families, the gateway is lexical, a starting point rather
 than an index.
 
 Open two or three of its key passages on the Read page and read
@@ -4667,7 +4679,7 @@ where they differ.
 ### Path 5 · Test a Khan outline against the site's own computed signals
 
 Propose your own structure, reveal Dr. Khan's published outline,
-then see what the site's mechanical tools find — or don't find —
+then see what the site's mechanical tools find, or don't find,
 in the same surah.
 
 Work through the
@@ -4681,7 +4693,7 @@ pivots and rhetorical features for this exact surah; its Rhyme
 and Formulas sections show the verse-ending pattern and
 recurring-phrase data. The mirror-structure (ring-composition)
 test ran across the whole corpus and nothing held up in any
-surah — so the Dossier says "no result" rather than showing
+surah, so the Dossier says "no result" rather than showing
 one; read the test itself on
 Patterns . Not every
 mechanical detector finds something in every surah, and an
@@ -4697,7 +4709,7 @@ don't overlap.
 
 ### Path 6 · Read one surah through three lenses
 
-Take al-'Asr — three verses — through three published coherence
+Take al-'Asr, three verses, through three published coherence
 methods: Khan's transcribed outline, the Farahi–Islahi ʿamūd
 questions, and a ring-structure overlay you mark yourself.
 Unlike Paths 1–5, which each drive one tool, this path holds
@@ -4711,13 +4723,13 @@ transcribed outline and compare.
 
 Read al-'Asr on Read at
 Study depth and open the ʿAmūd worksheet in the Reading lenses
-card: answer the method questions in your own words — the site
+card: answer the method questions in your own words, the site
 transcribes no ʿamūd statement for any surah.
 
 Open the same surah's Dossier ,
 read its computed Structure signals, then switch the Reading
 lenses card to the Ring overlay and mark your own candidate
-members and centre — the site asserts no ring for any surah.
+members and centre, the site asserts no ring for any surah.
 
 Still on the Dossier, ask where the three readings agree and
 diverge: does your ring centre coincide with your ʿamūd? With
@@ -4793,7 +4805,7 @@ and vowel structure of every word in machine-readable form.
 
 Corpus
 
-The machine-readable text this site computes from — here, the Leeds
+The machine-readable text this site computes from, here, the Leeds
 Quranic Arabic Corpus, a word-by-word analysis of the Qur'an. A corpus
 is something you count over, not an interpretation: every figure on
 this site is a count made against it.
@@ -4812,8 +4824,8 @@ The Dice coefficient: the overlap between two words' sets of verses, from 0 (nev
 Discourse
 
 As used on this site: a surah read as one connected address
-(khitab) from speaker to hearer — a single speech with a
-beginning, development, and close — rather than a loose
+(khitab) from speaker to hearer, a single speech with a
+beginning, development, and close, rather than a loose
 collection of verses. The site's name, "Divine Discourses,"
 carries Khan's translation of khitab.
 
@@ -4916,7 +4928,7 @@ Provenance
 
 Where a figure or claim comes from: the named source, edition,
 and method it can be traced to. On this site every research
-claim carries its provenance — a citation you can follow and a
+claim carries its provenance, a citation you can follow and a
 badge stating how far it has been checked.
 
 Inclusio
@@ -5146,8 +5158,8 @@ reported for comparability with the literature, not as the preferred measure.
 
 ʿAmūd عمود
 
-In the Farahi–Islahi coherence school, the central theme — literally
-'pillar' — around which a whole surah is organized, with each part of the
+In the Farahi–Islahi coherence school, the central theme, literally
+'pillar', around which a whole surah is organized, with each part of the
 surah read in relation to it. Described in Mustansir Mir's 1986 study of
 Islahi's nazm method. This site transcribes no ʿamūd statement for any
 surah; its ʿamūd reading lens offers method questions only, for the
@@ -5202,6 +5214,14 @@ A small set of words carries most of the Qur'an. Of its
 that open 29 surahs. The 475 most frequent lemmas account for
 80% of those 74,122.
 ●
+
+This page ranks those 475 lemmas, most frequent first. Read down
+the list, open a root or a first verse to see a word in context,
+or use the practice cards. To look up any other word, search the
+Words page; the Roots
+page traces each word family. The method is described on
+How the method works , and every
+source is cited in full on Sources .
 
 ### How many lemmas cover how much
 
@@ -6202,6 +6222,18 @@ than one way shows its most frequent tag.
 Leeds Quranic Arabic Corpus v0.4. Every lemma, not only these, is
 in the lemma-frequencies table.
 
+### Explore further
+
+Search every dictionary form, not only these 475, on the Words page →
+
+Trace a word family by its root on the Roots page →
+
+See any word in its verse on the Read page →
+
+How the method works →
+
+Sources, cited in full →
+
 ===== Search this site (https://divinediscourses.org/search) =====
 
 ## Search this site
@@ -6232,24 +6264,24 @@ verse length
 
 ## Watch
 
-Short walkthroughs of how to study with this site — each under two
+Short walkthroughs of how to study with this site, each under two
 minutes.
 
 Every video shows the live site, uses human narration, and includes
 captions. No stock footage or music. Videos are hosted here, so
 watching sends nothing to a third party.
 
-### How to trust this site — in 90 seconds
+### How to trust this site, in 90 seconds
 
-Planned — not yet recorded.
+Planned, not yet recorded.
 
-### Find your theme — from a life question to the text
+### Find your theme, from a life question to the text
 
-Planned — not yet recorded.
+Planned, not yet recorded.
 
-### Train your eye — the exercises
+### Train your eye, the exercises
 
-Planned — not yet recorded.
+Planned, not yet recorded.
 
 Prefer text? Everything the videos cover is written down:
 How to use ,
@@ -6558,7 +6590,7 @@ Khan, Irfan Ahmad.
 An Introduction to Understanding the Qur'an with Examples .
 Compiled by Tanveer Azmat. Chicago: Association for Qur'anic
 Understanding, 2011. Two methodological chapters followed by six
-worked surahs (96, 103, 107, 108, 109, 112) — each with the Arabic
+worked surahs (96, 103, 107, 108, 109, 112), each with the Arabic
 text, a word-by-word gloss, an outline structure, and an
 interpretation. Distributed by the AQU at
 quranicunderstanding.com . The outline exercises for surahs 96, 107, 108, 109, and 112 and
@@ -6788,7 +6820,7 @@ API on 16 September 2026, and the name above is taken from that
 response rather than from anywhere else.
 Whether it plays : the same run found the CDN
 serving it from the 192 kbps directory, after 128 and 64 had both
-refused — which is why the player probes bitrates at runtime
+refused, which is why the player probes bitrates at runtime
 instead of assuming one. The check found three Arabic reciters had
 moved the same way.
 What he reads : two primary sources agree. The
@@ -6797,12 +6829,12 @@ en.misharyrashidalafasyenglishtranslationsaheehibrahimwalk ,
 as “Mishary Rashid Alafasy with Saheeh International translation
 (Ibrahim Walk)”, and everyayah.com, a separate site that
 also hosts per-ayah recitation audio, files his recording under a directory it names
-Sahih_Intnl_Ibrahim_Walk_192kbps — both read on 16
+Sahih_Intnl_Ibrahim_Walk_192kbps , both read on 16
 September 2026. So the recording reads Saheeh International, the
 translation this site shows by default. Not yet established is
 that the CDN's file is that same recording rather than another
 encode or take: its clip for 1:1 is 57,867 bytes against
-everyayah.com's 171,910 — a size difference this large is itself
+everyayah.com's 171,910, a size difference this large is itself
 reason to doubt the two sites serve the same recording. Until one listening check settles that, the
 Read page does not pair the audio with the text automatically.
 Under what license : neither the registry nor the
@@ -6857,17 +6889,17 @@ may use it for deeper study alongside this site.
 Every statistic on this site carries one of three claim badges:
 
 ●
-Verified — confirmed from the primary source cited.
+Verified : confirmed from the primary source cited.
 Where the badge is attached to a statistic, clicking it opens the
 full citation (this example opens the Leeds corpus citation). On
 this Sources page the citation is the entry itself.
 
 ○
-Pending — sourced but awaiting a second independent
+Pending : sourced but awaiting a second independent
 confirmation.
 
 ~
-Nuanced — defensible but dependent on a specific
+Nuanced : defensible but dependent on a specific
 counting rule, classification scheme, or interpretive choice; use
 with the linked note, which states the dependency.
 
@@ -6975,7 +7007,7 @@ Mufradat al-Qur'an and Niẓām al-Qur'an .
 Independent secondary corroboration: Mustansir Mir,
 Coherence in the Qur'an: A Study of Islahi's Concept of Nazm
 in Tadabbur-i Qur'an (Indianapolis: American Trust
-Publications, 1986, ISBN 9780892590650) — a scholarly monograph
+Publications, 1986, ISBN 9780892590650), a scholarly monograph
 devoted to showing that Islahi's nazm method, and by extension
 the coherence-based reading school, descends directly from
 Farahi's Mufradat and Niẓām. The secondary source corroborates
@@ -7001,12 +7033,12 @@ Numbers .
 ### ● Verified · mercy travels with forgiveness
 
 The root r-ḥ-m (mercy) co-occurs with gh-f-r (forgiveness) in 91
-verses — its most frequent verse-mate by a wide margin (its
+verses, its most frequent verse-mate by a wide margin (its
 next-closest partner shares 37).
 
 Source trace. Counted from this site's bundled
 verse-level co-occurrence tables ( data/cooccurrence/ ),
-derived from the Leeds Quranic Arabic Corpus v0.4 — recomputable
+derived from the Leeds Quranic Arabic Corpus v0.4, recomputable
 from the data we ship. r-ḥ-m and gh-f-r share 91 verses; r-ḥ-m's
 next-closest partner shares 37, and the pairing is also the top
 result from gh-f-r's side (91), so it is not an artefact of one
@@ -7022,7 +7054,7 @@ once in the Qur'an. 395 roots (out of 1,642 ) occur exactly once.
 
 Source trace. Computed directly from the Leeds
 Quranic Arabic Corpus v0.4 word-form and root tables, which are
-bundled in this site's own data/morphology/ files —
+bundled in this site's own data/morphology/ files,
 so the claim is recomputable by anyone, from the data this site
 ships, without trusting us. Note what recomputability proves:
 that the figure is faithfully derived from the cited corpus.
@@ -7041,7 +7073,7 @@ corpus (which roots occur in which surahs) with the Cairo 1924
 edition's Meccan/Medinan classification. The badge cites both;
 click it to see the pair. A nuance rides along: a handful of
 surahs are classified differently in other traditions, so the
-boundary counts can shift by a few under other schemes — the
+boundary counts can shift by a few under other schemes, the
 claim on Numbers carries that note
 beside it.
 
@@ -7056,13 +7088,13 @@ surface forms under one counting rule.
 Why it stays Nuanced. The often-repeated "115
 each" figure counts specific surface forms (such as the definite
 al-dunyā and al-ākhira ) under one selection rule.
-At the level this site computes — the triliteral root — the counts
+At the level this site computes, the triliteral root, the counts
 differ: d-n-w appears 133 times and a-kh-r 250 times (a-kh-r also
 carries senses like "last" and "other"), both verified from the
 Leeds corpus and recomputable from
 data/roots-summary.json . We report the honest root
 numbers and note that a matched count depends entirely on which
-forms one chooses to count — the same caution the y-w-m example
+forms one chooses to count, the same caution the y-w-m example
 makes. This site does not endorse numerical-parity claims it
 cannot reproduce.
 
@@ -7167,7 +7199,7 @@ review stage and never changes a claim's evidence status.
 
 ===== Datasets, documented for reuse (https://divinediscourses.org/datasets) =====
 
-## Datasets — take the data, check the work
+## Datasets, take the data, check the work
 
 Every number on this site is computed from data that ships with the
 site. This page documents each dataset for reuse: what it contains,
@@ -7177,7 +7209,7 @@ Regeneration is deterministic: run any listed script twice and the
 output is byte-identical. The full pipeline and every generator
 live in the
 public repository
-(directory datasets are easiest to grab there — clone or use the
+(directory datasets are easiest to grab there, clone or use the
 per-directory links below). Licensing in one line: data derived
 from the Leeds corpus is GPL ; site code is
 MIT . Details in
@@ -7191,7 +7223,7 @@ Word-by-word morphology for all 77,429 word-units: per verse, an
 array of words, each
 {w, ar, root, lemma, pos, gloss} (word index,
 Uthmani surface form, Buckwalter root, Buckwalter lemma,
-part-of-speech tag; the per-word-unit gloss field is empty — the
+part-of-speech tag; the per-word-unit gloss field is empty, the
 word glosses that ship live separately in
 data/gloss/ , six surahs from Khan 2011).
 ●
@@ -7296,8 +7328,8 @@ roots by surah, lemma frequencies, association pairs, surah distances, period ke
 stats, verse lengths, verse durations, formulas, formulaic
 density, centrality, rhyme summary, fawatih, direct address,
 discursive pivots, computed structure, structure tests, and
-theme-surah density — 23 tables, each as CSV and JSON, with
-schema.json and a prose data dictionary) — browsable on Export and Explore — and the
+theme-surah density, 23 tables, each as CSV and JSON, with
+schema.json and a prose data dictionary), browsable on Export and Explore , and the
 measured data-coverage report behind the
 Coverage dashboard.
 ●
@@ -7313,7 +7345,7 @@ coverage report
 #### data/formulas-root.json · data/formulas-surface.json
 
 Every 3-, 4-, or 5-word-unit sequence recurring 2+ times corpus-wide, with
-all verse locations — root-sequence and surface-form streams
+all verse locations, root-sequence and surface-form streams
 (each catches phrases the other cannot). Browsable on
 Formulas .
 ●
@@ -7342,7 +7374,7 @@ download
 Verse-ending (fāṣila) analysis per surah: each verse's final
 word reduced to an approximate pausal form, rhyme families under
 a fine and a coarse ending key, shift points, and refrains. An
-orthographic proxy, not a phonological transcription — the
+orthographic proxy, not a phonological transcription, the
 method note inside each file states the limits.
 ~
 
@@ -7356,7 +7388,7 @@ full directory
 Direct-address formula locations and muqaṭṭaʿāt letters;
 verse-initial temporal-marker boundaries with lexical
 continuity; and a significance-tested (and honestly null)
-rare-root symmetry check — including its full statistical
+rare-root symmetry check, including its full statistical
 method.
 ●
 
@@ -7390,7 +7422,7 @@ juz
 
 Corpus-wide statistics behind the Numbers page (hapax counts,
 verse-length distribution, vocabulary growth); the theme-to-root
-mappings (editorial groupings — the labels are choices, the
+mappings (editorial groupings, the labels are choices, the
 counts are computed); and the machine-readable bibliography that
 every verification badge resolves against.
 ~
@@ -7402,8 +7434,8 @@ numbers ·
 themes ·
 sources
 
-If you build something on this data — a replication, a
-correction, a better method — the
+If you build something on this data, a replication, a
+correction, a better method, the
 contribution guide
 explains how to send it back, and
 Validation documents how claims
@@ -7493,7 +7525,7 @@ computed. Inventing verse ranges under a scholar's name would
 misattribute work they did not do, so the count below is zero
 and stays zero until someone brings a citation. The ring lens
 on Read, Dossier and Replay is this queue's reader-side
-complement — a blank overlay for your own candidate ring, never
+complement, a blank overlay for your own candidate ring, never
 a transcribed analysis.
 
 Claiming one means naming the scholar, the volume and the page,
@@ -7603,7 +7635,7 @@ JSON
 #### Root dispersion ●
 
 All 1,642 roots: how evenly each is spread across the 114
-surahs, weighted by surah size — Gries's DP, its Lijffijt &
+surahs, weighted by surah size, Gries's DP, its Lijffijt &
 Gries normalization, Juilland's D, the count of surahs the root
 occurs in, and a dispersion-adjusted frequency. Four measures
 side by side rather than one, because the literature disagrees
@@ -7916,7 +7948,7 @@ Every correction and material change to Divine Discourses since launch.
 Logged here as a record of accountability. Site maintainers commit to
 logging future corrections in the same place.
 
-Historical entries keep the vocabulary of their day — for example,
+Historical entries keep the vocabulary of their day, for example,
 the middle depth tier appears as "Scholar" in entries written
 before it was renamed "Study".
 
@@ -8254,10 +8286,10 @@ Three sirah and occasions-of-revelation reference works
 are now registered, and the Mishkat entry records that its
 upstream repository went dark.
 The history lens's sirah worksheet had said the site registered
-no sirah or asbab al-nuzul source. It now names three — al-Wāḥidī's
+no sirah or asbab al-nuzul source. It now names three, al-Wāḥidī's
 Asbāb al-Nuzūl in Guezzou's translation, Ibn Isḥāq's
 sirah in Guillaume's translation, and Rippin's 1988 study of
-the genre — on the Sources
+the genre, on the Sources
 page, and the lens, the glossary entries for
 sirah and
 asbāb al-nuzūl , and the
@@ -8269,7 +8301,7 @@ historical moment. Separately, the GitHub repository the Mishkat
 cross-reference corpus was copied from stopped answering; its
 entry now records that with the date, keeps the date the copy was
 taken, and drops the dead link rather than guessing at an
-archive — the bundled data and its license-pending standing are
+archive, the bundled data and its license-pending standing are
 unchanged.
 §
 
@@ -8279,14 +8311,14 @@ Plain language everywhere a reader meets a count.
 A site-wide copy pass replaced the corpus term token
 with the site's own plain name,
 word-unit , in all reader-facing
-copy — homepage daily card, Read, Navigate, Dossier, and the deep
-analytics pages — with every figure unchanged. Statistical
+copy, homepage daily card, Read, Navigate, Dossier, and the deep
+analytics pages, with every figure unchanged. Statistical
 results now lead with plain phrasing (what held up, what chance
 predicts) and keep the exact statistics in parentheses.
 Part-of-speech tags on the Read page render as full names (Noun,
 Proper noun) instead of raw codes. The inline glossary learned
-plural forms (tokens, word-units, lemmas) — its word-boundary
-rule had silently never matched a plural — and gained an entry
+plural forms (tokens, word-units, lemmas), its word-boundary
+rule had silently never matched a plural, and gained an entry
 for corpus .
 No number, counting rule, or method statement
 changed; method notes and this changelog's own history keep
@@ -8300,8 +8332,8 @@ A history lens: when a surah sits in the conventional
 chronology, and who it names.
 The reading lenses card gained a fourth lens. It shows the
 Egyptian Standard revelation order and Nöldeke–Bell period the
-site already carried for all 114 surahs — labeled as the
-convention it is, with the manuscript-evidence caveat cited —
+site already carried for all 114 surahs, labeled as the
+convention it is, with the manuscript-evidence caveat cited,
 and, for the first time on this site, the proper names each
 surah uses, computed from the corpus's proper-noun tags.
 Names carry no Arabic root, so every root-keyed dataset has
@@ -8310,7 +8342,7 @@ countable.
 The sirah questions beneath those panels are
 blank scaffolding: no sirah or occasions-of-revelation source
 is registered here, and the site asserts nothing about any
-surah's historical moment — the reader's answers stay in
+surah's historical moment, the reader's answers stay in
 the reader's browser. Romanized name labels are editorial
 working labels, checked against the computed index in both
 directions; counts measure distribution, not meaning, and a
@@ -8338,13 +8370,13 @@ badge.
 
 The citation-link checker stopped mistaking GitHub for a dead
 link.
-Six links this site makes to its own files on GitHub — the
+Six links this site makes to its own files on GitHub, the
 licence, the contribution guide, the notice file among
-them — began reporting broken. Every one was present; an
+them, began reporting broken. Every one was present; an
 unauthenticated automated request had simply been declined.
 A link to a file in this repository is
 now checked by reading the file, not by asking GitHub for
-it — which also means a pull request that deletes one of
+it, which also means a pull request that deletes one of
 these files is now caught on that pull request, rather
 than only after the deletion reaches the published site.
 §
@@ -8353,7 +8385,7 @@ The root-density heatmap is 41% lighter, and shows
 the same numbers.
 Each of its 4,560 cells carried its own hidden label so a
 mouse hover could show the value. Those labels were 4,560
-of the page's 11,225 elements — the next heaviest page on
+of the page's 11,225 elements, the next heaviest page on
 the site is under 2,800 in total. One label now serves the
 whole chart, built from the cell you are pointing at.
 The hover text is unchanged, checked
@@ -8375,16 +8407,16 @@ The list is generated from the headings
 already in each page, so it cannot drift from them, and it
 is in the markup rather than built in the browser, so it
 works with scripts off. A heading that already had an
-address keeps it — nine on How It Works are linked from
+address keeps it, nine on How It Works are linked from
 other pages and none of them moved. Entries for sections
 your depth level hides are hidden with them.
 §
 
 The root-dispersion table is downloadable from the
 Export page.
-It has been published since the measure shipped — in the
+It has been published since the measure shipped, in the
 schema, the data dictionary, the citable archive and the
-machine-readable dataset descriptions — but the Export page
+machine-readable dataset descriptions, but the Export page
 offered thirteen download cards under a line promising
 fourteen, and dispersion was the missing one. Its card is
 now there, with the same 1,642 rows the archive carries.
@@ -8404,8 +8436,8 @@ The table tells the page which words in its prose are Qur'anic
 roots, so they can be tapped for a definition. It listed all
 1,944 roots on every page that carried it; between them those
 pages mention 25. Each page now receives only the entries its
-own text can match — 5,560 bytes across all of them, against
-128,998 before — and the three pages that mention no root at
+own text can match, 5,560 bytes across all of them, against
+128,998 before, and the three pages that mention no root at
 all no longer load the feature.
 Nothing a reader sees changed: every root
 and verse reference wraps exactly as it did, verified by
@@ -8457,7 +8489,7 @@ v1.1.0 named those exact bytes and that a new
 release would add a new archive rather than replace the old
 one. Neither was true. The version stayed at 1.1.0 while the
 table set grew from four to fourteen, and the staleness check
-compared the archive against the current tables — so
+compared the archive against the current tables, so
 it kept demanding that the released bytes be overwritten. The
 archive published as v1.1.0 was rewritten five times and ended
 up holding ten tables it never published.
@@ -8713,16 +8745,16 @@ on every page arrived at the same time.
 
 A card per surah, an app that installs, and a
 citation you can check. Sharing a surah or a
-theme now unfurls with its own image — the surah's Arabic
+theme now unfurls with its own image, the surah's Arabic
 name, verse count, and place in the revelation order, or
-the theme's root families — instead of one image for the
+the theme's root families, instead of one image for the
 whole site. Installing the site as an app gets three
 shortcuts (Read a passage, Today's discourse, Browse
 surahs) and a proper preview. Behind both: a new check
 that confirms the word-by-word translator credit against
 what the Quran.com endpoint actually serves, so that
 citation stops resting on documentation and starts
-resting on a response — it runs with the weekly citation
+resting on a response, it runs with the weekly citation
 and edition checks, and stays quiet unless something
 really changed.
 §
@@ -8737,8 +8769,8 @@ title and description. The 33 per-card Share chips on
 Themes are gone and the Embed chip moved to a study-only
 row, so a theme card at Simple depth shows no buttons at
 all. On Read , each verse's
-reference (103:1) is now itself a link to that verse —
-right-click or long-press to copy — and the native share
+reference (103:1) is now itself a link to that verse,
+right-click or long-press to copy, and the native share
 sheet carries a readable label like "al-'Asr 103:1-3".
 Citation popovers gain a "Copy citation" action, the
 share button now also exists on
@@ -8870,7 +8902,7 @@ beginning. "Clear preferences & reading history" was
 silently undone on the Read page by its own re-render; it now
 clears durably. Twenty three-letter surah names (hud, nas,
 asr…) were captured by root search before the surah lookup
-ran — surah 11 was unreachable by name; exact names now win
+ran, surah 11 was unreachable by name; exact names now win
 in both scripts. The reciter picker was unusable by keyboard;
 all three Read-page dialogs now open with dialog semantics,
 close on Escape, and return focus. Arabic root search on
@@ -8881,15 +8913,15 @@ different surah.
 §
 
 Arabic-script root entry, and four citation links
-retired. The Ask box now routes Arabic-typed roots —
+retired. The Ask box now routes Arabic-typed roots,
 رحم ,
-spaced letters, or forms with vowel marks — to the
+spaced letters, or forms with vowel marks, to the
 Roots page, which selects the root
 directly; the Roots search box accepts the same forms. Surah
 names keep priority over root guesses in both scripts.
 Correction: four external citation links that no longer
 resolve were removed from Sources
-and Roots — Lane's Lexicon and
+and Roots , Lane's Lexicon and
 Mawdudi's Tafheem (their hosts' certificates
 failed), an archive.org copy of Penrice's dictionary (404),
 and a link to repository discussions that were never enabled.
@@ -8902,7 +8934,7 @@ Five new translation languages. Six published
 translations joined the Read page's
 picker: Muhiuddin Khan and Zohurul Hoque (Bengali), Abdullah
 Muhammad Basmeih (Malay), Kementerian Agama (Indonesian),
-Muhammad Hamidullah (French), and Julio Cortés (Spanish) —
+Muhammad Hamidullah (French), and Julio Cortés (Spanish),
 each cited on Sources . Bengali text
 renders in a bundled Noto Serif Bengali face whose license
 ships with it. The Ask box learned Arabic-script surah names
@@ -8917,7 +8949,7 @@ About page became a trust and access
 hub: exact statements of what stays in the browser and what a
 passage request necessarily exposes, correction and
 accessibility routes, and storage, export, and deletion
-guidance — with the Settings panel's destructive boundary
+guidance, with the Settings panel's destructive boundary
 clarified and note-safety controls added.
 §
 
@@ -8933,9 +8965,9 @@ stated.
 §
 
 The Transcription Gate, documented. The rule
-that governs all quoted scholarship on this site — outline text
+that governs all quoted scholarship on this site, outline text
 and interpretation excerpts are transcribed verbatim from the
-published volumes, never paraphrased from memory — was written
+published volumes, never paraphrased from memory, was written
 into the maintainer guide as a named, checkable procedure.
 §
 
@@ -8956,7 +8988,7 @@ footer on every page, the homepage's opening description, and
 the About page's lede now describe the coherence-based
 method first; Dr. Khan's biography, the intellectual lineage
 behind the method, and the dedication to his memory are still
-here — in full, on About — just not
+here, in full, on About , just not
 repeated as the site's headline on every page.
 §
 
@@ -8975,7 +9007,7 @@ transcribed from (2011 or 2013) instead of always saying
 Dr. Khan's word-by-word glosses, on the reading
 page. For the six surahs worked through in An
 Introduction to Understanding the Qur'an with Examples
-(2011) — 96, 103, 107, 108, 109, and 112 — the word table on
+(2011), 96, 103, 107, 108, 109, and 112, the word table on
 the reading page now shows Dr. Khan's
 English gloss for each word, transcribed from the book's
 word-by-word tables (pp. 36&ndash;55). Where the book glosses
@@ -8997,26 +9029,26 @@ each transcribed verbatim from Dr. Khan's An Introduction
 to Understanding the Qur'an with Examples (2011,
 compiled by Tanveer Azmat), distributed by the Association
 for Qur'anic Understanding. Propose your own structure verse
-by verse, then compare it against his — on the
+by verse, then compare it against his, on the
 Exercises page , in each surah's
 dossier, and overlaid on its replay.
 §
 
 Themes and surahs, connected. Every theme on
 the Themes page now shows where its
-vocabulary clusters — its densest surahs, normalized per
-1,000 words so short surahs compete fairly — and every
+vocabulary clusters, its densest surahs, normalized per
+1,000 words so short surahs compete fairly, and every
 surah's dossier lists the themes clustering in it. The
 numbers are mechanical counts of each theme's root family;
 the grouping of roots into themes remains editorial, and the
 labels say so. Also fixed: following a link into the reading
 page no longer paints its start screen first and then jumps
-when the passage arrives — deep-linked visits now go straight
+when the passage arrives, deep-linked visits now go straight
 to a quiet loading state.
 §
 
 The Surah Dossier. Every surah now has one
-page that gathers everything this site can verify about it —
+page that gathers everything this site can verify about it,
 dossier.html , in the Study menu.
 Identity and chronology, the vocabulary and root profile,
 verse-ending sound patterns, its most repeated phrases (each
@@ -9024,7 +9056,7 @@ linking into the passage with the matched words highlighted),
 cross-references from the Mishkat corpus, and structure:
 Khan's outline where one is transcribed, an honest
 "awaiting transcription" or "no published outline" note where
-not — the dossier asserts nothing it cannot cite, and each
+not, the dossier asserts nothing it cannot cite, and each
 claim keeps its Verified/Nuanced/Pending badge. Shared surah
 links now land here first, one click from reading. Along the
 way, a long-standing subtle jump on page load at phone widths
@@ -9034,7 +9066,7 @@ nudging everything down) was found and fixed site-wide.
 
 Ritual, offline, and a reading-craft focus mode.
 Formula, rhyme, and concordance results now link straight into
-the passage with the exact words lit up — click through from
+the passage with the exact words lit up, click through from
 Formulas, Patterns, or Words and land on the reading page with
 the relevant word or words already highlighted, no re-reading
 required to find them. The homepage now opens with a daily
@@ -9042,54 +9074,54 @@ discourse: one surah, the same for every reader worldwide,
 changing at midnight UTC, paired with a rotating fact (its most
 repeated root, its vocabulary variety, or its dominant rhyme
 pattern). The site can now be installed to a home screen or
-taskbar and keeps working offline once visited — the shell and
+taskbar and keeps working offline once visited, the shell and
 any bundled data you've already loaded stay available without a
 connection; nothing about the API-backed reading experience
 changes when you're online. And the Read page gained a Focus
 toggle (button, the "F" key, or Escape) that hides everything
 but the passage and enlarges the Arabic for close, uninterrupted
-reading — it resets on reload by design, nothing about it is
+reading, it resets on reload by design, nothing about it is
 remembered.
 §
 
 Tools for the specialists. Five additions
 aimed at readers who work with the text professionally. A new
 Formulas page indexes every
-recurring three-to-five-word sequence in the Qur'an — counted
+recurring three-to-five-word sequence in the Qur'an, counted
 mechanically by root sequence and by written form, each with
-every location — while explicitly leaving the question of
+every location, while explicitly leaving the question of
 what recurrence means to the scholarship it cites. Patterns
 gained a Sound and rhyme section: pick any surah and
 see its verse endings, rhyme families, shift points, and
 refrains, computed as a clearly-labeled orthographic proxy.
 The Words page now has a concordance: expand any result to
 see every occurrence highlighted in its surrounding context.
-Root pages show the root's word family — its lemmas, the
+Root pages show the root's word family, its lemmas, the
 dictionary-headword level between root and inflected form.
 And a new Datasets page documents
-every dataset the site ships — schema, generator script,
-license, download — so any number here can be recomputed
+every dataset the site ships, schema, generator script,
+license, download, so any number here can be recomputed
 without trusting us.
 §
 
 A calmer front door. The first-visit welcome
-banner asked three things at once — how deep you want to go,
+banner asked three things at once, how deep you want to go,
 whether to take the tour, and whether you're new to the
 Qur'an. It now says plainly what the site is, offers two
 clear paths (start here if you're new; take the tour if you
 know your way), and notes that you begin in Simple with
-deeper layers one keystroke away. "Discourse" — the word in
-the site's own name — joined the tap-for-definition
+deeper layers one keystroke away. "Discourse", the word in
+the site's own name, joined the tap-for-definition
 glossary. The gear's depth choices now say what each level
 means. And the discovery worksheet no longer appears in
 Simple depth, which the site has always defined as the
-reading layer — it returns the moment you step up to
+reading layer, it returns the moment you step up to
 Scholar.
 §
 
-A mislabeled translation, fixed — and Urdu
+A mislabeled translation, fixed, and Urdu
 added. The "Abdel Haleem" translation option was
-silently serving Arabic text mislabeled as English — the
+silently serving Arabic text mislabeled as English, the
 edition ID behind it doesn't exist on the source API, which
 substitutes a default Arabic edition instead of erroring
 rather than failing loudly. Removed, replaced with
@@ -9101,7 +9133,7 @@ Added eight Urdu translations, rendered right-to-left in a
 self-hosted Nastaliq typeface (not the Arabic Naskh face
 used for the Qur'anic text) with a language-grouped picker.
 Reduced the translations shown to new readers by default
-from five to two (Saheeh International and Yusuf Ali) — the
+from five to two (Saheeh International and Yusuf Ali), the
 rest stay one click away. The Khattab "Clear Quran"
 citation was removed pending an actual license from its
 rights holder (it was never available through the site's
@@ -9113,9 +9145,9 @@ whole tour instead of just the menu.
 
 A discovery worksheet, and one Pending claim
 resolved. The Read page gained a per-surah worksheet
-for proposing your own structural reading — theme, sectional
+for proposing your own structural reading, theme, sectional
 divisions, supporting evidence, cross-references, your own
-confidence rating — saved only in your browser and never
+confidence rating, saved only in your browser and never
 badged as a site claim; it tells you plainly whether Khan
 published an outline for that surah, whether it's already
 transcribed, or whether none exists at all (surahs 1–84).
@@ -9133,7 +9165,7 @@ by chronology. Patterns gained a documented,
 Verified feature counting root continuity across idh/lamma
 verse boundaries, and a properly significance-tested check
 for whether a surah's rarest roots sit at matching distances
-from its start and end more often than chance — an honest
+from its start and end more often than chance, an honest
 null result (0 of 3,067 candidates survive correction for
 multiple comparisons), reported as such rather than dropped.
 Roots pages can now show a root's co-occurring partners
@@ -9145,16 +9177,16 @@ notes.
 
 Three more short videos scripted. The Watch
 page's covenant (real screen recordings, human voice, no
-generated footage) now covers three more short cuts —
+generated footage) now covers three more short cuts,
 browsing by juz, pinning to your workspace, and roots across
-revelation periods — scripted and listed as planned,
+revelation periods, scripted and listed as planned,
 awaiting recording.
 §
 
 Compare, now more than two at a time. The
 Compare page overlays up to six roots at once, not just a pair,
 and shows the exact set of verses where every selected root
-occurs together — plus the other roots that share those verses,
+occurs together, plus the other roots that share those verses,
 computed from the bundled morphology. Passage comparison rose
 from three to six, and a new Surahs mode sets two to six
 surahs side by side on their corpus fingerprints (length,
@@ -9174,9 +9206,9 @@ corpus field, badged and reproducible.
 §
 
 The mission, stated. The About page now says
-plainly what this project is for — readers equipped to test
+plainly what this project is for, readers equipped to test
 the coherence of a discourse themselves, every figure
-traceable to a named source — and what it asks for, which is
+traceable to a named source, and what it asks for, which is
 careful work rather than money: corrections, transcription
 help for Khan's remaining outlines, and scholarly review of
 the method pages. It is equally plain about what the project
@@ -9186,9 +9218,9 @@ publicly so others could carry it forward.
 
 The site now meets newcomers where they are.
 The Read page finally teaches the method it was built for: a
-one-time guide appears above your first passage — read it
+one-time guide appears above your first passage, read it
 whole, find the central claim, trace its words to their roots
-— with a link to try it on al-'Asr; dismiss it and it stays
+, with a link to try it on al-'Asr; dismiss it and it stays
 gone (Clear preferences brings it back). The first-visit
 banner now says what the site is before asking how deep you
 want to go, and links a new "Completely new to the Qur'an?"
@@ -9197,8 +9229,8 @@ background at all. Scholar's transliteration codes were
 cleaned out of interface copy (search hints now use the
 friendly r-h-m form, which the Words search understands even
 for letters that carry dots in precise transliteration). And
-every page now prints cleanly — navigation and buttons
-vanish, disclosure notes expand — so teachers can hand out
+every page now prints cleanly, navigation and buttons
+vanish, disclosure notes expand, so teachers can hand out
 exercises and study paths on paper.
 §
 
@@ -9206,7 +9238,7 @@ Saying only what is true, more precisely. An
 external-review pass through the eyes of a demanding scholar
 tightened several of the site's claims about itself. "No
 interpretive content" now reads as what it always meant: no
-generated commentary — while theme titles and working glosses
+generated commentary, while theme titles and working glosses
 are named for what they are, editorial curation, always
 labeled. The Patterns page's "direct address in 89 verses"
 was a mislabel: the count is of one vocative formula ("O you
@@ -9215,7 +9247,7 @@ address in the Qur'an is far broader than any single count.
 A new "The text behind the numbers" section on How It Works
 states plainly that the rendered text and every count follow
 the Ḥafṣ ʿan ʿĀṣim reading with Kufan verse numbering, and
-that the Leeds corpus — no longer actively updated — carries
+that the Leeds corpus, no longer actively updated, carries
 the annotation judgments and imperfections any such project
 does. Badges on computed figures now say "computed from the
 cited corpus" rather than "confirmed from a primary source,"
@@ -9232,13 +9264,13 @@ the README's stale page count was corrected.
 
 The Roots page loads five times lighter. The
 full 1.9 MB per-root dataset was downloaded before the
-Roots list could render — and by the root popovers, embeds,
+Roots list could render, and by the root popovers, embeds,
 Compare suggestions, and the root-spotting exercise. Those
 views only ever display a root's name, count, and period
 distribution, so they now share a 0.4 MB slim index
 generated from the same corpus data; the full record still
 loads per root when a detail panel opens. Nothing shown
-changed — only how much a phone has to download first.
+changed, only how much a phone has to download first.
 §
 
 The credibility system audited itself. A full
@@ -9246,22 +9278,22 @@ integrity pass over the verification machinery found and fixed
 real gaps. Every Verified badge must now name its source: 70
 green dots that carried no machine-readable citation either
 received the correct source id (the registry grew from 13 to
-21 entries — al-Tabari, al-Zamakhshari, Ibn Kathir, al-Suyuti,
+21 entries, al-Tabari, al-Zamakhshari, Ibn Kathir, al-Suyuti,
 Abdel Haleem, Neuwirth, Cuypers, and Khan's
-Reflections among them), or — for bibliography
+Reflections among them), or, for bibliography
 entries that are themselves full
-Chicago citations — lost the decorative dot, since an
+Chicago citations, lost the decorative dot, since an
 unfalsifiable dot beside a citation undermines the system it
 decorates. Three badges pointed at the wrong source (Leeds
 cited for claims resting on Tanzil, the Cairo edition,
 al-Suyuti, and Abdel Haleem) and were corrected. The social
 preview said "every claim verified" while the site honestly
-ships Pending and Nuanced labels; it now says what is true —
+ships Pending and Nuanced labels; it now says what is true,
 every claim labeled and traceable. Corpus figures quoted in
 prose (77,429 tokens, 1,642 roots, 6,236 verses…) now bind to
 the generated numbers data so they can never silently drift.
 The English root meanings on Roots and Compare are now labeled
-for what they are — editorial working glosses, not cited
+for what they are, editorial working glosses, not cited
 lexicography. Licensing notices were expanded to cover every
 bundled dataset, including an honest account of the
 cross-reference data's pending license. And the automated
@@ -9271,8 +9303,8 @@ Verified dot with no source fails the build.
 
 Words became searchable. The
 Words page now searches all 4,832
-dictionary forms in the Qur'an — by Arabic (with or without
-vowel marks), transliteration, or root — showing each
+dictionary forms in the Qur'an, by Arabic (with or without
+vowel marks), transliteration, or root, showing each
 lemma's frequency, part of speech, root link, and first
 occurrences, computed from the already-cited Leeds corpus.
 The Meaning column deliberately stays empty: English
@@ -9285,10 +9317,10 @@ ships. Until then every row links to the corpus dictionary.
 
 The pre-ship checklist became a machine.
 The maintainer guide's manual verify-before-shipping
-checklist — horizontal overflow on phones, console errors
+checklist, horizontal overflow on phones, console errors
 with the verse API unreachable, dead internal links,
 citation badges pointing at unregistered sources, keyboard
-navigation, palette and dark-mode integrity — now runs as
+navigation, palette and dark-mode integrity, now runs as
 one automated browser suite (144 checks across every
 page). It also permanently re-tests the site's defense
 against a hostile API response on every run, something
@@ -9315,17 +9347,17 @@ Guided replays, a Watch page, and the gloss
 pipeline. New Replay tool:
 the recitation plays a surah verse by verse through one
 continuous player while words from recurring root families
-light up progressively, and — for surahs whose outline has
-been transcribed from Khan's book — the outline section
+light up progressively, and, for surahs whose outline has
+been transcribed from Khan's book, the outline section
 appears at each pivot. Everything shown is computed or
 transcribed and badged; if audio is unavailable the replay
 degrades to manual stepping. Reachable from Read, the
 Exercises hub, and (after you commit to your own reading)
 the outline exercise. New Watch
 page for short, human-made walkthrough videos: three are
-scripted and listed as planned; the site's covenant — real
+scripted and listed as planned; the site's covenant, real
 screen recordings, human voice, no generated footage, no
-stock music, captions always — is enforced by a checker
+stock music, captions always, is enforced by a checker
 that refuses to publish a video without a captions file.
 Videos are self-hosted; no third-party player, nothing
 tracked. Under the hood, a word-by-word gloss pipeline
@@ -9333,7 +9365,7 @@ shipped dormant: the Read page's Meaning column will fill
 in the moment a properly licensed gloss dataset is
 committed (the license is the gate; candidate sources and
 the citation requirements are documented for the
-maintainer), labeled Nuanced — a gloss is a translator's
+maintainer), labeled Nuanced, a gloss is a translator's
 choice, not "the meaning."
 §
 
@@ -9342,7 +9374,7 @@ dataset. Shared links now unfurl properly everywhere:
 a branded social image on every page, and 1,789 generated
 per-entity share pages ( s/root|theme|surah/… ) so
 a pasted root, theme, or surah link shows its own name and
-stats — the share buttons hand these URLs out automatically.
+stats, the share buttons hand these URLs out automatically.
 A new embed.html lets teachers and bloggers
 iframe a root profile, theme card, or verse on their own
 site (one-click "Embed" copy buttons on Themes and Roots);
@@ -9361,7 +9393,7 @@ assets/surahs.js ); in the process, Navigate's
 row for surah 55 (ar-Rahman) was corrected from Meccan to
 Medinan, matching the Cairo 1924 convention both bundled
 datasets follow (the classification is genuinely discussed
-in the tradition — this site follows its cited convention),
+in the tradition, this site follows its cited convention),
 and the Read page's handful of divergent display names now
 match Navigate's romanization.
 §
@@ -9372,7 +9404,7 @@ a permalink; now there's an affordance for it), per-theme share
 links, and one-click copy for the Validation prompts. Every
 corpus figure on Numbers is now recomputed from the bundled
 data ( scripts/build-numbers.mjs &rarr;
-data/numbers.json ) instead of hard-coded — all
+data/numbers.json ) instead of hard-coded, all
 values verified identical before the switch. The "how we
 verify" worked examples moved to a single registry
 ( data/case-studies.json ) rendered on both Home
@@ -9386,7 +9418,7 @@ A local-only, exportable notes panel was added to the Read
 page. New visualizations from a shared zero-dependency chart
 library: a revelation-order timeline on Roots and Compare, a
 co-occurrence network on Roots, per-theme distribution maps,
-and a 114-surah length-vs-diversity scatter on Navigate —
+and a 114-surah length-vs-diversity scatter on Navigate,
 every chart carries its method note and an SVG download.
 Clarity fixes: the Patterns cross-reference card now leads
 with the Mishkat corpus actually shipped (QurSim demoted to
@@ -9406,7 +9438,7 @@ used by the Leeds corpus's extended Quranic-Uthmani encoding
 ( ^ # : @ " [ ; , . ! - + % ). Unmapped characters
 had been passed through literally instead of becoming the
 diacritic they stood for, so roughly 15% of words sitewide
-displayed a stray ASCII character in place of a mark — for
+displayed a stray ASCII character in place of a mark, for
 example al-Fatihah 1:7 read "ٱلضَّا^لِّينَ" instead of
 "ٱلضَّآلِّينَ" wherever word-by-word Arabic is shown (Read at
 Scholar depth, Roots' derived-forms panel, Numbers' fawatih
@@ -9432,7 +9464,7 @@ both figures.
 Site renamed to "Divine Discourses." "Discourses"
 renders Khan's translation of khitab , speaker-to-hearer
 address; "Divine" makes explicit what was previously one click
-deep on About — that the khitab in question is God's address to
+deep on About, that the khitab in question is God's address to
 the hearer. Applied across every page's title, header, and
 footer. The deployed domain and GitHub repository name are
 unchanged.
@@ -9913,9 +9945,9 @@ Tanveer Azmat, Islamic Studies, vol. 56, no. 1-2, 2017, pp. 77-95 distance 2
 
 Field: dates of attendance
 
-1954-1958 — Tanveer Azmat, Islamic Studies, 2017
+1954-1958 : Tanveer Azmat, Islamic Studies, 2017
 
-1956-1958 — no registered source
+1956-1958 : no registered source
 
 Unresolved.
 
@@ -9939,15 +9971,15 @@ Source Distance Meaning
 
 Irfan Ahmad Khan, Islamic scholar who promoted interfaith ties, dead at 86 3 General-audience restatement
 
-Irfan Ahmad Khan, Islamic scholar who promoted interfaith ties, dead at 86 , Chicago Sun-Times, 2018 — https://chicago.suntimes.com/2018/4/13/18367719/irfan-ahmad-khan-islamic-scholar-who-promoted-interfaith-ties-dead-at-86 distance 3
+Irfan Ahmad Khan, Islamic scholar who promoted interfaith ties, dead at 86 , Chicago Sun-Times, 2018, https://chicago.suntimes.com/2018/4/13/18367719/irfan-ahmad-khan-islamic-scholar-who-promoted-interfaith-ties-dead-at-86 distance 3
 
 #### Sources differ
 
 Field: year of arrival
 
-1974 — Irfan Ahmad Khan, Islamic scholar who promoted interfaith ties, dead at 86
+1974 : Irfan Ahmad Khan, Islamic scholar who promoted interfaith ties, dead at 86
 
-1973 — no registered source
+1973 : no registered source
 
 Unresolved.
 
@@ -9958,19 +9990,19 @@ Counts are computed from the registry at build time.
 
 By status: Nuanced 2, Pending 3
 
-By lowest provenance distance: 2 — 1, 3 — 1, none 3
+By lowest provenance distance: 2: 1, 3: 1, none 3
 
 Carrying an unresolved conflict: 2
 
 How distance is assigned
 
-0 — Dr. Khan's own words
+0 : Dr. Khan's own words
 
-1 — Quoted verbatim by a scholar
+1 : Quoted verbatim by a scholar
 
-2 — A scholar's description
+2 : A scholar's description
 
-3 — General-audience restatement
+3 : General-audience restatement
 
 Distance describes how many steps separate this statement from Dr. Khan's own words. It is a record of documentation, not an assessment of accuracy.
 
@@ -10001,11 +10033,11 @@ not a verified teacher-student chain.
 
 ### Completely new to the Qur'an?
 
-Welcome — no background is assumed here. The Qur'an is composed of
+Welcome, no background is assumed here. The Qur'an is composed of
 114 units called surahs, from a few lines to many pages long. This
 site's premise is that each surah reads best as one coherent
-discourse — a single address with a beginning, a claim, and a
-resolution — rather than as a string of isolated quotations. That
+discourse, a single address with a beginning, a claim, and a
+resolution, rather than as a string of isolated quotations. That
 is a claim you can test for yourself, whatever you believe: pick a
 short surah on the Read page (al-'Asr, at
 three verses, takes a minute), read it whole, and see whether it
@@ -10076,8 +10108,8 @@ Every claim is labeled
 
 Interpretation remains the reader's work. Sources are surfaced,
 citations linked, and no verse is told what it means. Where the
-site does curate — grouping roots under
-theme titles, offering short working glosses — that curation is
+site does curate, grouping roots under
+theme titles, offering short working glosses, that curation is
 editorial, and it is labeled Nuanced rather than presented as
 data.
 
@@ -10121,20 +10153,25 @@ storage and are never sent by this site. They are deliberately kept
 in separate stores so clearing display settings cannot erase writing
 unexpectedly.
 
-Three outside services can be contacted, and only these three. The
-Arabic text ships with this site (Tanzil); translations come from
-api.alquran.cloud . Word-by-word meanings, when you
-open them, come from api.quran.com . Recitation audio
-is streamed from cdn.islamic.network . Usage
-counts stay on this site's own address and go to no outside
-service, as described under Analytics .
+Three outside websites can be contacted by your browser, and only
+these three. The Arabic text ships with this site (Tanzil);
+translations come from api.alquran.cloud .
+Word-by-word meanings, on the pages that show them (Read and
+Vocabulary), come from api.quran.com . Recitation
+audio is streamed from cdn.islamic.network . A
+fourth party handles usage counts, but your browser does not
+contact it: measurements go to this site's own address, and this
+site's host passes them on to the analytics service the maintainer
+runs ( saeb-analytics-hub , hosted on Lovable, which
+processes them on the maintainer's behalf), as described under
+Analytics .
 Nothing else is permitted: the site's content security policy names
-exactly these hosts, so a fourth would be blocked by your browser rather than
-silently allowed. Like any direct web request, each provider receives
+exactly the three hosts above, so another would be blocked by your
+browser rather than silently allowed. Like any direct web request, each provider receives
 technical connection information such as your IP address and browser
 headers. What the request carries is the surah, verse, selected
-edition, or chosen reciter — and, in Listen mode, the English
-translation-audio edition and the verse being recited — and nothing
+edition, or chosen reciter, and, in Listen mode, the English
+translation-audio edition and the verse being recited, and nothing
 else: not your notes, not your
 preferences, not your reading history. Previously loaded passages are
 cached in your browser, and the bundled Arabic word data provides a
@@ -10178,9 +10215,11 @@ Turn analytics off
 This site runs its own cookieless analytics script. It is
 requested from this site's own address
 (under /_ah/ ), and its measurements are sent to this
-site's own address too, which passes them on to an analytics
-service run by the site's maintainer. Your browser does not contact
-any additional website for it. It is used to understand how the
+site's own address too. This site's host passes them on to the
+maintainer's analytics service, saeb-analytics-hub
+on Lovable, which stores and processes them for the maintainer.
+Your browser does not contact any additional website for it, but
+that service does receive the measurements listed below. It is used to understand how the
 site is used. There are no ads, the data is not sold, and no
 profile of any visitor is built. It does not run inside the
 mobile app.
@@ -10189,11 +10228,11 @@ What it records:
 
 page views;
 
-clicks on links and buttons, with the label text cut to 80 characters;
+clicks on links and buttons, recording the element's type or its tracking label (cut to 80 characters), roughly how far down the page you were, and the element's CSS class name;
 
 clicks on links that leave the site, recording only the destination's hostname and path;
 
-file downloads, recording the file name;
+file downloads, recorded as a download click on the page where it happened (the file name is not recorded);
 
 dataset downloads, recording the dataset and format (for example, association pairs as CSV);
 
@@ -10203,7 +10242,9 @@ engaged time;
 
 a count of JavaScript errors;
 
-UTM parameters from the address you landed on, when present.
+UTM parameters from the address you landed on, when present;
+
+with each record: the page address path and the page you landed on, the hostname (not the full address) of the site that referred you, a device class (mobile, tablet or desktop) and a window-width band, and your browser's language setting.
 
 It uses a random session identifier kept in your tab's
 sessionStorage , so it is specific to one tab and is
@@ -10252,7 +10293,7 @@ Open a correction
 
 #### Report an access barrier
 
-Describe the page, task, browser or assistive technology, and what blocked you—only what you are comfortable sharing.
+Describe the page, task, browser or assistive technology, and what blocked you, only what you are comfortable sharing.
 
 Report an accessibility issue
 
@@ -10288,9 +10329,9 @@ revised transparently as the project's capacity changes.
 
 ### Mission
 
-Divine Discourses exists so that anyone — an independent student
+Divine Discourses exists so that anyone, an independent student
 of the Qur'an, a teacher preparing a lesson, a skeptical reader
-who wants claims they can check — can engage the text directly,
+who wants claims they can check, can engage the text directly,
 one surah at a time, with structural evidence they can verify
 rather than assertions they must trust. The outcome it works
 toward is simple to state: readers equipped to test the
@@ -10300,7 +10341,7 @@ figure traceable to a named source.
 The site is built to last cheaply and openly: static pages, data
 bundled with the code, near-zero hosting cost, everything under
 an open-source license. It is also honest about what it is
-today — a young project with a single maintainer. Against that,
+today, a young project with a single maintainer. Against that,
 its method and every build step are documented in a public
 maintainer's guide
 written so that any future contributor could carry it forward.
@@ -10327,18 +10368,18 @@ Sources .
 ### Contribute
 
 What this project needs is not money but careful work, and three
-kinds especially. Corrections — if any claim,
+kinds especially. Corrections : if any claim,
 citation, or count on this site is wrong, say so via
 GitHub issues ; every correction is logged publicly on the
 changelog .
-Transcription — Khan's published outlines cover
+Transcription : Khan's published outlines cover
 the last thirty surahs (85 to 114), and most still await careful
 transcription into the
 exercises . Each outline is one entry
 in data/exercises.json , transcribed from the book and
 never paraphrased, so every exercise stays traceable to its
 published source.
-Scholarly review — if you work in Qur'anic
+Scholarly review : if you work in Qur'anic
 studies or Arabic linguistics and are willing to review the
 site's method pages against their sources, that scrutiny would
 be received with gratitude and acted on in public.
@@ -10371,7 +10412,7 @@ retained: Tanzil's terms on the Arabic text itself, not on the
 English translations below.
 
 English translations. Served via the same API,
-each from its own original publisher or rights holder — Saheeh
+each from its own original publisher or rights holder, Saheeh
 International, Pickthall, Yusuf Ali, and the others listed in
 full on Sources . The API states no
 blanket license for these editions; where a translation's own
@@ -10386,9 +10427,9 @@ Public-domain reference for the four-period chronology.
 Recitation audio. Served per verse by Islamic
 Network's CDN ( cdn.islamic.network ) and streamed
 directly by the reader's browser; this site stores and
-redistributes none of it. Five reciters are offered — Mahmoud
-al-Husary, Mohamed al-Minshawi, Abdul Basit, Sudais, and Shuraim
-— chosen from the microphone button beside any verse. Islamic
+redistributes none of it. Five reciters are offered, Mahmoud
+al-Husary, Mohamed al-Minshawi, Abdul Basit, Sudais, and Shuraim,
+chosen from the microphone button beside any verse. Islamic
 Network's terms state
 the recitations are licensed to it by the reciters or their
 estates for free, non-commercial redistribution; copyright stays
@@ -10412,13 +10453,13 @@ words are highlighted for any reciter.
 English translation audio. The English leg of
 Listen mode on the Read page. The edition is
 en.walk , which alquran.cloud's registry names
-“Ibrahim Walk”, read verse by verse — checked against the API on
+“Ibrahim Walk”, read verse by verse, checked against the API on
 16 September 2026, and served by the CDN from its 192 kbps
 directory. Ibrahim Walk's recording reads Saheeh International:
 the same registry says so of a companion edition that names him,
 and everyayah.com, a separate site that also hosts per-ayah
 recitation audio, files it under a directory named for that
-translation — both checked the same day. Not yet established is
+translation, both checked the same day. Not yet established is
 that the CDN's en.walk file is that same recording
 (its clips differ in size from everyayah.com's), so Read does
 not pair it with Saheeh International automatically. Also
@@ -10477,7 +10518,7 @@ github.com/notofonts/devanagari
 
 Typefaces are self-hosted rather than loaded from a font CDN, so
 each is redistributed with the site under its own license, with
-the license text bundled beside the font files — see
+the license text bundled beside the font files, see
 NOTICE.md .
 
 ### Build
@@ -10514,7 +10555,7 @@ display settings cannot erase writing unexpectedly.
 
 The site makes API calls to alquran.cloud for verse text and
 translations, and streams recitation audio per verse from
-cdn.islamic.network as it plays — including, in the Read page's
+cdn.islamic.network as it plays, including, in the Read page's
 Listen mode, one request per verse for as long as the sitting
 runs. Requests contain the selected passage, edition, and
 reciter, not notes or preferences; as with any direct web
@@ -10528,10 +10569,10 @@ ayah: A verse of the Qur'an. The plural is ayat. The same word also means 'sign'
 basmala: The opening formula bismillah al-rahman al-rahim ('In the name of God, the Most Merciful, the Especially Merciful'). It heads 113 of the 114 surahs and appears mid-surah once, at 27:30.
 betweenness: How often a node lies on the shortest paths between other nodes in a co-occurrence network. A statistical position measure, strongly influenced by raw frequency; it does not indicate importance.
 buckwalter: A one-to-one Latin-character transliteration system for Arabic, used by the Leeds Quranic Arabic Corpus to encode the consonantal and vowel structure of every word in machine-readable form.
-corpus: The machine-readable text this site computes from — here, the Leeds Quranic Arabic Corpus, a word-by-word analysis of the Qur'an. A corpus is something you count over, not an interpretation: every figure on this site is a count made against it.
+corpus: The machine-readable text this site computes from, here, the Leeds Quranic Arabic Corpus, a word-by-word analysis of the Qur'an. A corpus is something you count over, not an interpretation: every figure on this site is a count made against it.
 deterministic: Producing the same output for the same input, every time, by following fixed rules. The Ask box is deterministic: pattern-matching routes your question to a tool, and nothing composes an answer on the site's behalf.
 dice: The Dice coefficient: the overlap between two words' sets of verses, from 0 (never together) to 1 (always together).
-discourse: As used on this site: a surah read as one connected address (khitab) from speaker to hearer — a single speech with a beginning, development, and close — rather than a loose collection of verses.
+discourse: As used on this site: a surah read as one connected address (khitab) from speaker to hearer, a single speech with a beginning, development, and close, rather than a loose collection of verses.
 eigenvector: Eigenvector centrality: a node scores high when its neighbors also score high, meaning proximity to network hubs. A statistical position measure; it does not indicate importance.
 evidence-dimensions: The separately recorded aspects of a research claim's support: what source was checked, whether the computation was reproduced, what the result depends on, and its known limits. Badges summarize these; the Validation page decomposes them.
 hapax: From 'hapax legomenon' (Greek: 'said once'). A word or form occurring exactly once in a corpus. The Qur'an has roughly 12,000 surface-form hapax legomena and roughly 395 root-level hapax.
@@ -10580,7 +10621,7 @@ tadabbur: Reflective, contemplative study of the Qur'an, read as a connected dis
 formulaic-density: The share of a verse's or surah's words that belong to a recurring formula, operationalizing the central quantity in Bannister's (2014) computerized oral-formulaic study. This site tests whether a surah's density is higher than a length-matched resampling of corpus verses would predict, correcting for the fact that short surahs mechanically show noisier density than long ones.
 dispersion: How evenly a root's occurrences are spread across the 114 surahs, as distinct from raw frequency. This site reports Gries's Deviation of Proportions (DP, DPnorm) and Juilland's D side by side, since the two can disagree and the literature has no single preferred measure.
 juilland-d: An older lexical-dispersion measure (Juilland & Chang-Rodriguez 1964), on a 0-1 scale where 1 is perfectly even. It classically assumes comparably-sized corpus parts; this site's 114 surahs range from 3 to 286 verses, so it is reported for comparability with the literature, not as the preferred measure.
-amud: In the Farahi–Islahi coherence school, the central theme — literally 'pillar' — around which a whole surah is organized, with each part of the surah read in relation to it. Described in Mustansir Mir's 1986 study of Islahi's nazm method. This site transcribes no ʿamūd statement for any surah; its ʿamūd reading lens offers method questions only, for the reader's own answer.
+amud: In the Farahi–Islahi coherence school, the central theme, literally 'pillar', around which a whole surah is organized, with each part of the surah read in relation to it. Described in Mustansir Mir's 1986 study of Islahi's nazm method. This site transcribes no ʿamūd statement for any surah; its ʿamūd reading lens offers method questions only, for the reader's own answer.
 sirah: The biographical literature on the Prophet's life, against which a surah's conventional revelation placement is often read. This site registers Ibn Isḥāq's sirah (Guillaume's 1955 translation) as a reference work for the history reading lens but transcribes nothing from it and asserts nothing from that literature: the lens shows only the conventional chronology and hands the sirah questions to the reader.
 asbab-al-nuzul: The classical genre recording the occasions on which particular verses are reported to have been revealed. This site registers al-Wāḥidī's Asbāb al-Nuzūl (Guezzou's 2008 translation) and Rippin's 1988 study of the genre as reference works for the history lens but reproduces none of their reports; where the lens asks about a surah's moment, the answer is the reader's own, built from sources they consult themselves.
 reading-lens: A published coherence method rendered as UI scaffolding on the Read, Dossier and Replay pages: Khan's transcribed outlines, the Farahi–Islahi ʿamūd worksheet, or a ring-structure overlay. A lens frames the reader's own study; it never asserts what a verse means, and the reader's answers never carry a verification badge. Distinct from the homepage daily card's rotating data 'lens', which is a corpus statistic.

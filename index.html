@@ -86,7 +86,7 @@
     <script src="/assets/ah-init.js"></script>
     <!-- JSONLD (build-jsonld.mjs) -->
     <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/","url":"https://divinediscourses.org/","name":"Divine Discourses: Read the Qur'an One Surah at a Time","description":"Read the Qur'an one surah at a time: Arabic, translations, recitation, roots and structure. Human scholarship, no AI-generated commentary.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-11-01"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://divinediscourses.org/search?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/","url":"https://divinediscourses.org/","name":"Divine Discourses: Read the Qur'an One Surah at a Time","description":"Read the Qur'an one surah at a time: Arabic, translations, recitation, roots and structure. Human scholarship, no AI-generated commentary.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-11-30"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://divinediscourses.org/search?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}
     </script>
     <!-- /JSONLD -->
   </head>
@@ -392,7 +392,7 @@
           </a>
           <a class="workflow-card" href="#lensesSection">
             <span class="workflow-title">Study through a lens</span>
-            <span class="workflow-desc">Apply a published coherence method — Khan's outlines, the ʿamūd questions, or a ring overlay — as scaffolding for your own reading.</span>
+            <span class="workflow-desc">Apply a published coherence method, Khan's outlines, the ʿamūd questions, or a ring overlay, as scaffolding for your own reading.</span>
             <span class="workflow-link">See the lenses <span aria-hidden="true">↓</span></span>
           </a>
         </div>
@@ -512,7 +512,7 @@
         </div>
         <p>
           On the Read, Dossier and Replay pages a reading lenses card
-          (shown at <strong>Study</strong> depth — press <kbd>2</kbd> or
+          (shown at <strong>Study</strong> depth, press <kbd>2</kbd> or
           use each page's depth toggle) turns three published coherence
           methods into scaffolding for your own study: compare your
           structure against Irfan Ahmad Khan's transcribed sectional
@@ -524,7 +524,7 @@
         </p>
         <p class="caption-note t-annotation">
           Coverage, honestly: six of Khan's published outlines are
-          transcribed so far — only al-'Asr from the 2013 volume itself;
+          transcribed so far, only al-'Asr from the 2013 volume itself;
           the rest of that volume's 85–114 range is listed as
           <a href="/coverage#wanted-outlines">wanted transcriptions</a>,
           and for surahs 1–84 no Khan outline exists at all.
@@ -829,7 +829,7 @@
             qdEsc(su.translit) +
             "</strong> (<span class=\"ar notranslate\" translate=\"no\" lang=\"ar\" dir=\"rtl\">" +
             qdEsc(su.ar) +
-            "</span>) — “" +
+            "</span>), “" +
             qdEsc(su.en) +
             "”, " +
             su.verseCount +
@@ -889,7 +889,7 @@
                 p.tokenCount +
                 " word-units draw on " +
                 p.distinctRootCount +
-                " distinct roots — " +
+                " distinct roots, " +
                 (p.rootDiversityRatio >= 0.5
                   ? "wide vocabulary variety"
                   : "concentrated, repetitive vocabulary") +
@@ -916,7 +916,7 @@
               lensLink.textContent = "See the rhyme method";
               lensLink.href = "/patterns";
               provEl.innerHTML =
-                '<span class="badge nuanced" data-source-ids="leeds-corpus-v0.4 neuwirth-1981" aria-label="Nuanced" tabindex="0" title="Nuanced · endings read from spelling, standing in for the pausal sound">~</span> Verse-ending pattern, read from how each verse is spelled — a stand-in for how the ending sounds when recitation pauses there. See the method on the Patterns page.';
+                '<span class="badge nuanced" data-source-ids="leeds-corpus-v0.4 neuwirth-1981" aria-label="Nuanced" tabindex="0" title="Nuanced · endings read from spelling, standing in for the pausal sound">~</span> Verse-ending pattern, read from how each verse is spelled, a stand-in for how the ending sounds when recitation pauses there. See the method on the Patterns page.';
             } else {
               lensEl.textContent = "";
               lensLink.hidden = true;
