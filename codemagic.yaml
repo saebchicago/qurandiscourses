@@ -27,7 +27,7 @@ workflows:
       groups:
         - app_store
       xcode: latest
-      node: 22
+      node: 24
       vars:
         BUNDLE_ID: "org.divinediscourses.app"
         XCODE_PROJECT: "ios-app/ios/App/App.xcodeproj"
