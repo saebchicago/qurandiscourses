@@ -8,7 +8,10 @@ of Leeds (2009–2017), distributed under the GNU General Public License.
 
 Source: https://corpus.quran.com/
 
-Derived files are redistributed under the same license. The morphology
+Derived files are redistributed under the same license. The corpus names the
+"GNU General Public License" without a version, which under the GPL's own terms
+permits any published version; this repository applies GPL version 3 or later
+(SPDX `GPL-3.0-or-later`; full text in `LICENSE-GPL-3.0.txt`). The morphology
 directory and roots summary are GPL-licensed. The rest of this site's
 source code (HTML, CSS, JavaScript) remains under its existing license.
 Users redistributing or modifying the morphology data must comply with GPL.
