@@ -38,4 +38,9 @@ references:
       - family-names: Dukes
         given-names: Kais
     url: "https://corpus.quran.com"
-    notes: "GPL; the morphology foundation for all computed datasets."
+    license: GPL-3.0-or-later
+    notes: >-
+      The morphology foundation for all computed datasets. Upstream states
+      "GNU General Public License" with no version; under the GPL's own terms
+      that permits any published version, and this repository redistributes
+      the derived files under GPL version 3 or later (LICENSE-GPL-3.0.txt).
