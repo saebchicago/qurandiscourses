@@ -6,7 +6,7 @@ Owner steps only. Everything else is already in the repo. Labels: **verified** =
 
 | Area | State |
 |---|---|
-| Xcode project | `ios-app/ios/App`, bundle id `org.divinediscourses.app`, version 1.0 (1), iPhone only, iOS 15+ |
+| Xcode project | `ios-app/ios/App`, bundle id `org.divinediscourses.app`, version 1.0 (1), iPhone only, iOS 16+ |
 | Signing | Automatic; Team not set (owner picks in Xcode) |
 | Entitlements | Associated Domains `applinks:divinediscourses.org` (`App/App.entitlements`) |
 | Privacy manifest | `App/PrivacyInfo.xcprivacy`: no tracking, no data collected; FileTimestamp C617.1, UserDefaults CA92.1 |
