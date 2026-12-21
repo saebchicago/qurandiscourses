@@ -1960,8 +1960,12 @@ header.site .site-name {
     gap: 0 0.55rem;
     padding: 0.45rem 1rem 0.4rem;
   }
+  /* The ligature's ink is wider and taller than its layout box, so beside
+     or tight above the title it prints over it. Own row, real line height. */
   header.site .crest {
+    flex-basis: 100%;
     font-size: 1.35rem;
+    line-height: 2;
     margin: 0;
   }
   header.site h1,
