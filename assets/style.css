@@ -3367,6 +3367,29 @@ html[data-focus] .ar.xl {
     font-size: clamp(2rem, 11vw, 3rem);
   }
 }
+/* Home, with scripting on: featured.js hides these after the page has
+   painted, which moved the whole page (layout shift 0.36 on a phone,
+   measured 2026-12-28). Hiding them here first keeps it still. With
+   scripting off they stay visible. */
+@media (scripting: enabled) {
+  header.site .tag-khitab,
+  .landing-hero .hero-lede,
+  .landing-hero .hero-actions,
+  .workflow-card .workflow-desc,
+  .ask-section .ask-help {
+    display: none;
+  }
+  /* Room for today's verse until featured.js fills it. */
+  #dailyIntro {
+    max-height: 4.9em;
+    overflow: hidden;
+  }
+  #dailyVerseWrap[hidden] {
+    display: block;
+    visibility: hidden;
+    min-height: 17rem;
+  }
+}
 .workflow-section {
   margin-block: 4rem;
 }

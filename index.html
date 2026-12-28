@@ -86,7 +86,7 @@
     <script src="/assets/ah-init.js"></script>
     <!-- JSONLD (build-jsonld.mjs) -->
     <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/","url":"https://divinediscourses.org/","name":"Divine Discourses: Read the Qur'an One Surah at a Time","description":"Read the Qur'an one surah at a time: Arabic, translations, recitation, roots and structure. Human scholarship, no AI-generated commentary.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-11-30"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://divinediscourses.org/search?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/","url":"https://divinediscourses.org/","name":"Divine Discourses: Read the Qur'an One Surah at a Time","description":"Read the Qur'an one surah at a time: Arabic, translations, recitation, roots and structure. Human scholarship, no AI-generated commentary.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2026-12-28"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT","potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://divinediscourses.org/search?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}
     </script>
     <!-- /JSONLD -->
   </head>
@@ -213,7 +213,7 @@
           <a class="button secondary btn-secondary" href="#dailySection">Start with today's surah</a>
         </div>
         <p class="hero-tertiary t-annotation">
-          <a href="/how-to-use">New to the Qur'an?</a>
+          <a href="/exercise?id=asr-outline">New here? Outline al-'Asr, 3 verses</a> · <a href="/how-to-use">How to use</a>
         </p>
       </section>
 
@@ -238,6 +238,22 @@
             <strong>Surah 1 · al-Fatihah</strong> (<span class="ar notranslate" translate="no" lang="ar" dir="rtl">الفاتحة</span>), “The Opening”, 7 verses, Meccan. A different passage is chosen each day in the browser; with JavaScript off, this is where to start.
             <!-- /static:daily-intro -->
           </p>
+          <div id="dailyVerseWrap" hidden>
+            <p id="dailyVerseLabel" class="caption-note" style="margin: 0.2rem 0"></p>
+            <p
+              id="dailyVerseAr"
+              class="ar xl notranslate"
+              translate="no"
+              lang="ar"
+              dir="rtl"
+              style="margin: 0.2rem 0 0.6rem; font-size: 1.55rem; line-height: 1.9"
+            ></p>
+            <p id="dailyVerseTr" class="daily-verse-tr" hidden></p>
+            <button type="button" id="dailyNextVerse" class="button secondary">
+              Show another verse
+            </button>
+          </div>
+          <div id="reflectBox" data-reflect-src="daily"></div>
           <p
             id="dailyLens"
             style="margin: 0.6rem 0; min-height: 4.9em; color: var(--muted)"
@@ -271,22 +287,6 @@
             <!-- /static:daily-links -->
           </div>
           <p id="dailyMeta" class="caption-note" style="min-height: 1.4em"></p>
-          <div id="dailyVerseWrap" hidden>
-            <p id="dailyVerseLabel" class="caption-note" style="margin: 0.2rem 0"></p>
-            <p
-              id="dailyVerseAr"
-              class="ar xl notranslate"
-              translate="no"
-              lang="ar"
-              dir="rtl"
-              style="margin: 0.2rem 0 0.6rem; font-size: 1.55rem; line-height: 1.9"
-            ></p>
-            <p id="dailyVerseTr" class="daily-verse-tr" hidden></p>
-            <button type="button" id="dailyNextVerse" class="button secondary">
-              Show another verse
-            </button>
-          </div>
-          <div id="reflectBox" data-reflect-src="daily"></div>
           <p id="dailyProv" class="caption-note" style="min-height: 4.9em">
             <!-- static:daily-prov -->
             <span class="badge ok" data-source-ids="leeds-corpus-v0.4" aria-label="Verified" tabindex="0" title="Verified · computed from the cited corpus">●</span> Root frequency from the Leeds Quranic Arabic Corpus v0.4.
