@@ -83,14 +83,11 @@
   // above a second card showing a different surah. Now the hero is the
   // site's one line, and today's surah (the card right below it) carries
   // the verse, its translation and "Read this surah". The exercise is one
-  // link for newcomers.
+  // link for newcomers. style.css hides the same elements before first
+  // paint where scripting is on, so the page does not jump when this runs.
   function simplifyHero() {
     hide(document.querySelector(".hero-actions"));
     hide(document.querySelector(".hero-lede"));
-    var tert = document.querySelector(".hero-tertiary");
-    if (tert)
-      tert.innerHTML =
-        '<a href="/exercise?id=asr-outline">New here? Outline al-\'Asr, 3 verses</a> \u00b7 <a href="/how-to-use">How to use</a>';
   }
 
   function rotateAskChips() {
@@ -133,13 +130,6 @@
     }
     var beginH = document.querySelector("#beginSection h2");
     if (beginH) beginH.textContent = "Begin";
-    var intro = document.getElementById("dailyIntro");
-    var wrap = document.getElementById("dailyVerseWrap");
-    var reflect = document.getElementById("reflectBox");
-    if (intro && wrap && intro.parentNode) {
-      intro.parentNode.insertBefore(wrap, intro.nextSibling);
-      if (reflect) intro.parentNode.insertBefore(reflect, wrap.nextSibling);
-    }
   }
 
   function enhanceDailyCard() {
