@@ -1,7 +1,9 @@
 [build]
   # Skip documentation, repository metadata, and workflow-only commits.
   # Content, scripts, styles, data, and this configuration still deploy.
-  ignore = "git diff --quiet \"$CACHED_COMMIT_REF\" \"$COMMIT_REF\" -- . ':(exclude)**/*.md' ':(exclude)docs/**' ':(exclude).github/**'"
+  # With no build cache, CACHED_COMMIT_REF equals COMMIT_REF and the diff is
+  # always empty, which canceled real changes. Build in that case.
+  ignore = "[ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet \"$CACHED_COMMIT_REF\" \"$COMMIT_REF\" -- . ':(exclude)**/*.md' ':(exclude)docs/**' ':(exclude).github/**'"
 
 # Server-side proxy for Quran Foundation word-by-word data (credentials stay
 # in Netlify environment variables; see netlify/functions/wbw.mjs).
