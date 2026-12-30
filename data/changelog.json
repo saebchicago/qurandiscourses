@@ -2,6 +2,12 @@
  "_comment": "The changelog registry. scripts/build-changelog.mjs renders these entries into changelog.html's marker region (grouped by year and month, each entry carrying its id as a permalink anchor) and emits feed.xml (Atom). Entries are in display order, newest first; html is the entry's inner markup, stored verbatim. An entry's id is its permanent anchor: never rename one after it ships, because feed readers and inbound links hold it.",
  "entries": [
   {
+   "id": "2026-12-khan-2013-isbn",
+   "year": "2026",
+   "month": "December",
+   "html": "\n              <strong>An ISBN removed from the 2013 citation.</strong>\n              <a href=\"/sources\">Sources</a>, <a href=\"/about\">About</a>, <a href=\"/how-it-works\">How it works</a>\n              and the al-Asr exercise gave ISBN 9781567447736 for Khan's <em>An Exercise in Understanding the\n              Qur'an</em> (Association of Quranic Understanding, 2013). That number carries the prefix of Kazi\n              Publications, which reprinted the book in 2015, and likely identifies the reprint. The citation\n              now gives no ISBN until a physical copy of the 2013 edition can be checked.\n            "
+  },
+  {
    "id": "2026-11-robustness",
    "year": "2026",
    "month": "November",

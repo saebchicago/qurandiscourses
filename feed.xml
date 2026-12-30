@@ -6,8 +6,20 @@
   <id>https://divinediscourses.org/changelog</id>
   <link href="https://divinediscourses.org/changelog"/>
   <link rel="self" href="https://divinediscourses.org/feed.xml"/>
-  <updated>2026-11-01T00:00:00Z</updated>
+  <updated>2026-12-01T00:00:00Z</updated>
   <author><name>Divine Discourses project</name></author>
+  <entry>
+    <title>An ISBN removed from the 2013 citation</title>
+    <id>https://divinediscourses.org/changelog#2026-12-khan-2013-isbn</id>
+    <link href="https://divinediscourses.org/changelog#2026-12-khan-2013-isbn"/>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <content type="html">&lt;strong&gt;An ISBN removed from the 2013 citation.&lt;/strong&gt;
+              &lt;a href="/sources"&gt;Sources&lt;/a&gt;, &lt;a href="/about"&gt;About&lt;/a&gt;, &lt;a href="/how-it-works"&gt;How it works&lt;/a&gt;
+              and the al-Asr exercise gave ISBN 9781567447736 for Khan's &lt;em&gt;An Exercise in Understanding the
+              Qur'an&lt;/em&gt; (Association of Quranic Understanding, 2013). That number carries the prefix of Kazi
+              Publications, which reprinted the book in 2015, and likely identifies the reprint. The citation
+              now gives no ISBN until a physical copy of the 2013 edition can be checked.</content>
+  </entry>
   <entry>
     <title>Do the period results survive other choices?</title>
     <id>https://divinediscourses.org/changelog#2026-11-robustness</id>
