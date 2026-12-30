@@ -57,7 +57,7 @@ section of [About](https://divinediscourses.org/about#privacy)):
   `assets/audio-engine.js`).
 
 ```
-*.html               41 top-level pages, vanilla HTML + inline page logic
+*.html               42 top-level pages, vanilla HTML + inline page logic
                      (plus generated surah/, juz/, root/ and s/ pages)
 assets/              shared JS (app, nav, ask, cite-badge, glossary,
                      chart), CSS (3 palettes x light/dark), fonts
@@ -77,7 +77,7 @@ netlify.toml         hosting config: security headers (CSP etc.) and
                      the .html -> clean-URL redirects
 ```
 
-Page count method: `ls *.html | wc -l` gives 41 (every one has its own CSP
+Page count method: `ls *.html | wc -l` gives 42 (every one has its own CSP
 block, asserted by `scripts/check-headers-sync.mjs`; `404.html` is the error
 page). Generated pages: `find surah juz root s -name '*.html' | wc -l`
 gives 114 + 30 + 411 + 1,934 = 2,489. Counts as of 2026-12-03.

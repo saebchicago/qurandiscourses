@@ -58,23 +58,6 @@ encoded as data. Section A (ayah, token and root counts plus corpus
 share, all computable today from the Leeds corpus) can ship at the same
 time.
 
-## The Works page
-
-**From:** the provenance brief, PR 2. Opened as #104, closed unmerged.
-
-Closed for process reasons — the owner confirmed the page content itself
-was fine, the stacking was not wanted. The work is complete and verified
-on the unmerged branch `feat/works-page`: three books generated from
-`data/provenance/sources.json`, two ISBNs rendering "unresolved" with
-byte-frozen record notes explaining why, `verify-site` 318/318, full
-page-addition recipe done.
-
-**To revive:** branch from current `main` and cherry-pick
-`feat/works-page`. It needs `data/provenance/sources.json`, which is now
-on `main` via #103, so it no longer depends on anything unmerged.
-
----
-
 ## Search filters, and a section for teachers
 
 **From:** the unmerged branch `polish/product-excellence-20260826` (tip

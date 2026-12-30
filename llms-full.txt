@@ -54,6 +54,7 @@ Ground rules for using this site as a source:
 - [Search this site](https://divinediscourses.org/search): Search every page, glossary term, source, and theme on Divine Discourses.
 - [Watch short walkthroughs](https://divinediscourses.org/watch): Short walkthroughs of Divine Discourses: real screen recordings with human narration, always captioned.
 - [Sources, cited in full](https://divinediscourses.org/sources): Every dataset, translation, scholarly work, and API that Divine Discourses draws on, cited in Chicago style.
+- [Works](https://divinediscourses.org/works): Bibliographic records for Dr. Irfan Ahmad Khan's published books in English, each with its verification status and record notes.
 - [How each claim is validated](https://divinediscourses.org/validation): Inspect source checks, reproduction methods, dependencies, and known limits behind published research claims.
 - [Datasets, documented for reuse](https://divinediscourses.org/datasets): Every dataset this site is built on, documented for reuse: schema, generator script, license, and direct download. Recompute any number yourself.
 - [Data coverage, measured](https://divinediscourses.org/coverage): Measured data coverage: morphology fields, root glosses, counting-rule sensitivity, and the dataset source registry.
@@ -6920,6 +6921,88 @@ Anonymous video or blog content is not cited.
 The site treats Khan as its principal influence without placing him
 in any single school.
 
+===== Works (https://divinediscourses.org/works) =====
+
+## Works
+
+Bibliographic records for Dr. Irfan Ahmad Khan's published books in
+English. Each entry states its verification status and has notes on
+what is known about the record. A field that is not settled says so;
+it is not estimated.
+
+How these records were compiled
+
+Metadata is drawn from publisher records, retail and library catalog
+records, and citations in peer-reviewed scholarship. Where sources
+conflict or where a field could not be traced to a stated source, the
+field is marked unresolved or not recorded. The record notes describe
+the conflicts. The records are in
+data/provenance/sources.json .
+
+### Reflections on the Qur'an: Understanding Surahs al-Fatihah & al-Baqarah
+
+Irfan Ahmad Khan · The Islamic Foundation, 2005
+
+Pages
+
+not recorded
+
+ISBN
+
+unresolved
+
+Record status
+
+Nuanced
+
+Record notes
+
+Publisher located in Leicestershire, UK. Two ISBNs are in circulation for this title and they are mutually inconsistent: 0-86037-455-6 and 9780860374459. ISBN-10 0-86037-455-6 converts to ISBN-13 9780860374558, which matches neither. ISBN field left null pending inspection of a physical copy. A review by Israr Ahmad Khan is dated 2006-12-29, which is the likely origin of a 2006 date appearing in some catalogs.
+
+### An Introduction to Understanding the Qur'an with Examples
+
+Irfan Ahmad Khan · The Association for Qur'anic Understanding, 2011
+
+Pages
+
+60
+
+ISBN
+
+9780980246926
+
+Record status
+
+Nuanced
+
+Record notes
+
+60-page booklet, paperback, not a full monograph. Preface dated 2011-05-22. Publisher name rendered with 'for' in this catalog record; see naming-variant claim. Metadata from a retail catalog record, not from the physical item.
+
+### An Exercise in Understanding the Qur'an: An Outline Study of the Last Thirty Divine Discourses (Surah 85 – Surah 114)
+
+Irfan Ahmad Khan · Association of Quranic Understanding, 2013
+
+Pages
+
+viii+213
+
+ISBN
+
+unresolved
+
+Record status
+
+Nuanced
+
+Record notes
+
+Second revised edition, 2013. A first edition circulated c.2010 and was reviewed in January 2011. A Kazi Publications reprint is dated 2015. ISBN 9781567447736 is associated with this title but carries the 1-56744 prefix, which is Kazi Publications, not AQU; it therefore likely identifies the 2015 reprint rather than the 2013 AQU edition. ISBN left null pending inspection. Foreword by Mustansir Mir. Chapter 34 is titled 'An Overall Look'.
+
+The site's wider bibliography is on Sources .
+Statements about Dr. Khan that could not be traced are on
+Open questions .
+
 ===== How each claim is validated (https://divinediscourses.org/validation) =====
 
 Evidence before confidence
@@ -7954,6 +8037,12 @@ before it was renamed "Study".
 ### 2026
 
 #### December
+
+A page for Dr. Khan's books.
+Works lists his three published books in English with publisher, year, pages,
+ISBN and verification status. Two of the three have no settled ISBN; the page says
+so and the record notes give the reason.
+§
 
 An ISBN removed from the 2013 citation.
 Sources , About , How it works
