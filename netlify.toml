@@ -1,9 +1,10 @@
 [build]
   # Skip documentation, repository metadata, and workflow-only commits.
+  # ios-app/ and store/ are repo-only: the redirects below return 404 for both.
   # Content, scripts, styles, data, and this configuration still deploy.
   # With no build cache, CACHED_COMMIT_REF equals COMMIT_REF and the diff is
   # always empty, which canceled real changes. Build in that case.
-  ignore = "[ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet \"$CACHED_COMMIT_REF\" \"$COMMIT_REF\" -- . ':(exclude)**/*.md' ':(exclude)docs/**' ':(exclude).github/**'"
+  ignore = "[ \"$CACHED_COMMIT_REF\" != \"$COMMIT_REF\" ] && git diff --quiet \"$CACHED_COMMIT_REF\" \"$COMMIT_REF\" -- . ':(exclude)**/*.md' ':(exclude)docs/**' ':(exclude).github/**' ':(exclude)ios-app/**' ':(exclude)store/**'"
 
 # Server-side proxy for Quran Foundation word-by-word data (credentials stay
 # in Netlify environment variables; see netlify/functions/wbw.mjs).
