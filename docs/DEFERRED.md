@@ -75,6 +75,24 @@ on `main` via #103, so it no longer depends on anything unmerged.
 
 ---
 
+## Search filters, and a section for teachers
+
+**From:** the unmerged branch `polish/product-excellence-20260826` (tip
+`77203960`), a one-time patch script that was never run. Most of what it
+proposed is on the site in another form. Two ideas are not:
+
+- **Search filters.** Let a reader narrow `/search` results by type
+  (pages, glossary, sources, themes).
+- **Research and teaching.** A short section on `/validation` that sends
+  researchers and teachers to what they need: sources and citation
+  guidance, datasets and exports, study paths and exercises, and
+  how to submit a review.
+
+**To revive:** build each one fresh against current `main`. The script
+edits page markup that has since changed, so it should not be run.
+
+---
+
 ## Corpus-wide grammatical person (iltifat), and the fork that was rejected
 
 **From:** the textual-analysis round of 2026-08-16. Owner decision:
