@@ -304,7 +304,10 @@
         if (which === "prev" && prevBtn) prevBtn.click();
         if (which === "next" && nextBtn) nextBtn.click();
       });
-      container.parentNode.insertBefore(ctxBar, container);
+      // read.html holds the bar's place from before first paint.
+      var slot = document.getElementById("readContextPending");
+      if (slot) slot.replaceWith(ctxBar);
+      else container.parentNode.insertBefore(ctxBar, container);
 
       // The one translations control for the passage, inside Options.
       // It was a second row of this bar: 48px of a phone's reading band
@@ -334,13 +337,22 @@
     var setupOpen = false;
     function paintSetup() {
       var setup = document.getElementById("readSetup");
-      var reading = !!container.querySelector(".verse");
+      var reading = !!container.querySelector(".verse") || isLoadingPassage();
       document.documentElement.classList.toggle("qd-reading", reading);
       if (setup) setup.hidden = reading && !setupOpen;
       if (ctxBar) {
         var opt = ctxBar.querySelector('[data-ctx="options"]');
         if (opt) opt.setAttribute("aria-expanded", String(!!setup && !setup.hidden));
       }
+    }
+
+    // A passage on its way, on a page already laid out for reading. The
+    // layout holds until verses or an error message replace the card.
+    function isLoadingPassage() {
+      return (
+        !!container.querySelector(".read-loading") &&
+        document.documentElement.classList.contains("qd-reading")
+      );
     }
 
     function paintContext() {
@@ -355,6 +367,14 @@
           (surahInput && surahInput.value),
         10,
       );
+      if (!verses.length && isLoadingPassage()) {
+        // Keep the bar (and Options) in place while the text arrives.
+        var pendingRef = ctxBar.querySelector(".read-context-ref");
+        pendingRef.textContent = "\u00a0";
+        pendingRef.setAttribute("aria-label", "Change passage");
+        ctxBar.hidden = false;
+        return;
+      }
       if (!(s >= 1 && s <= 114) || !verses.length) {
         ctxBar.hidden = true;
         return;

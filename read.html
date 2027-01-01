@@ -34,6 +34,9 @@
          already load their equivalents this way.
          surahs.js stays blocking: the inline script below reads
          window.SURAHS during parse to build SURAH_DISPLAY_NAMES. -->
+    <!-- Hold the first paint until the Read layout below has been set
+         up; a slow parse could otherwise paint the page before it. -->
+    <link rel="expect" href="#readLaidOut" blocking="render" />
     <script src="assets/depth-boot.js"></script>
     <script src="assets/surahs.js"></script>
     <script src="assets/nav.js" defer></script>
@@ -389,6 +392,104 @@
             </div>
           </div>
         </div>
+        <!-- Runs while the page is still being parsed, before the
+             render-blocking scripts further down, so the first paint is
+             already laid out for the passage. -->
+        <script>
+      // One-time coaching strip: the coherence method, shown above the
+      // first passage a reader ever loads (the site's central promise,
+      // previously taught only on separate pages). Dismissal is stored
+      // with the other reading progress and reset by Clear preferences.
+      function maybeShowMethodStrip() {
+        try {
+          // Dismissal is read straight from localStorage, not qdState:
+          // this now also runs mid-parse (deep-linked arrivals, before
+          // first paint), when app.js hasn't yet hydrated qdState from
+          // storage; the in-memory default would resurrect a dismissed
+          // strip. The dismiss handler below still persists through
+          // qdState/qdSaveState, which writes the same storage key.
+          let dismissed = false;
+          try {
+            const raw = JSON.parse(localStorage.getItem("qd_state"));
+            dismissed = !!(raw && raw.progress && raw.progress.methodStripDismissed);
+          } catch (e2) {}
+          if (dismissed) return;
+          if (document.getElementById("methodStrip")) return;
+          const container = document.getElementById("verseContainer");
+          if (!container || !container.firstChild) return;
+          const strip = document.createElement("div");
+          strip.id = "methodStrip";
+          // One line and a close button: it used to be a four-line card
+          // with a "Got it" button that pushed the first verse below the
+          // fold on a phone.
+          strip.className = "method-strip";
+          strip.innerHTML =
+            '<p><strong>Read it as one discourse:</strong> find the central claim, then trace its words to their roots. ' +
+            '<a href="/exercise?id=asr-outline">Try al-\'Asr</a></p>' +
+            '<button type="button" id="methodStripClose" class="btn-utility method-strip-close" aria-label="Dismiss reading guide">✕</button>';
+          container.parentNode.insertBefore(strip, container);
+          document
+            .getElementById("methodStripClose")
+            .addEventListener("click", () => {
+              qdState.progress.methodStripDismissed = true;
+              if (window.qdSaveState) window.qdSaveState();
+              strip.remove();
+            });
+        } catch (e) {}
+      }
+
+      // With JavaScript a passage always replaces the "Start reading"
+      // card: the one in the URL, the last one read, or al-Fatihah. Lay
+      // the page out for that passage from the first paint: loading card,
+      // setup folded behind Options, room for the context bar, and the
+      // phone tab layout assets/nav.js switches on. Doing it later moved
+      // the whole page several times. The min-height keeps what follows
+      // the passage under the fold. assets/read-polish.js takes over from
+      // here and unfolds the setup again if what arrives is an error.
+      (function () {
+        const root = document.documentElement;
+        const container = document.getElementById("verseContainer");
+        const setup = document.getElementById("readSetup");
+        const welcomeHtml = container.innerHTML;
+        const hasParams = /[?&](s|a|j|juz)=[^&#]/.test(location.search);
+        container.innerHTML =
+          '<div class="card read-loading" id="readPending" style="min-height:100vh"><p style="color:var(--muted)">Loading...</p></div>';
+        setup.hidden = true;
+        root.classList.add("qd-reading", "qd-tabs");
+        const slot = document.createElement("div");
+        slot.className = "read-context";
+        slot.id = "readContextPending";
+        slot.setAttribute("aria-hidden", "true");
+        slot.style.visibility = "hidden";
+        slot.innerHTML =
+          '<button type="button" class="read-context-ref" tabindex="-1">&nbsp;</button>' +
+          '<span class="read-context-actions"><button type="button" class="btn-utility" tabindex="-1">Options</button><button type="button" class="btn-utility" tabindex="-1">&lsaquo;</button></span>';
+        container.parentNode.insertBefore(slot, container);
+        // The reading guide sits above the context bar for an address
+        // that names a passage, and below it for a bare /read.
+        maybeShowMethodStrip();
+        if (hasParams) container.parentNode.insertBefore(slot, container);
+        // If a script failed to arrive, put the page back as written.
+        window.addEventListener("load", () =>
+          setTimeout(() => {
+            if (!document.querySelector(".qd-tabbar"))
+              root.classList.remove("qd-tabs");
+            const stalled = !hasParams && !!document.getElementById("readPending");
+            const pending = document.getElementById("readContextPending");
+            if (!stalled && !pending) return;
+            if (stalled) {
+              container.innerHTML = welcomeHtml;
+              const strip = document.getElementById("methodStrip");
+              if (strip) strip.remove();
+            }
+            if (pending) pending.remove();
+            setup.hidden = false;
+            root.classList.remove("qd-reading");
+          }, 3000),
+        );
+      })();
+        </script>
+        <div id="readLaidOut" hidden></div>
         <div id="vocabPanel"></div>
         <div id="notesSection"></div>
         <div id="discoveryWorksheetSection"></div>
@@ -1016,7 +1117,7 @@
 
         const isRange = ayahEnd > ayahStart;
         container.innerHTML =
-          '<div class="card"><p style="color:var(--muted)">Loading...</p></div>';
+          '<div class="card read-loading" style="min-height:100vh"><p style="color:var(--muted)">Loading...</p></div>';
         try {
           const depth =
             document.documentElement.getAttribute("data-depth") || "simple";
@@ -1645,47 +1746,6 @@
           }
         }
       }
-      // One-time coaching strip: the coherence method, shown above the
-      // first passage a reader ever loads (the site's central promise,
-      // previously taught only on separate pages). Dismissal is stored
-      // with the other reading progress and reset by Clear preferences.
-      function maybeShowMethodStrip() {
-        try {
-          // Dismissal is read straight from localStorage, not qdState:
-          // this now also runs mid-parse (deep-linked arrivals, before
-          // first paint), when app.js hasn't yet hydrated qdState from
-          // storage — the in-memory default would resurrect a dismissed
-          // strip. The dismiss handler below still persists through
-          // qdState/qdSaveState, which writes the same storage key.
-          let dismissed = false;
-          try {
-            const raw = JSON.parse(localStorage.getItem("qd_state"));
-            dismissed = !!(raw && raw.progress && raw.progress.methodStripDismissed);
-          } catch (e2) {}
-          if (dismissed) return;
-          if (document.getElementById("methodStrip")) return;
-          const container = document.getElementById("verseContainer");
-          if (!container || !container.firstChild) return;
-          const strip = document.createElement("div");
-          strip.id = "methodStrip";
-          // One line and a close button: it used to be a four-line card
-          // with a "Got it" button that pushed the first verse below the
-          // fold on a phone.
-          strip.className = "method-strip";
-          strip.innerHTML =
-            '<p><strong>Read it as one discourse:</strong> find the central claim, then trace its words to their roots. ' +
-            '<a href="/exercise?id=asr-outline">Try al-\'Asr</a></p>' +
-            '<button type="button" id="methodStripClose" class="btn-utility method-strip-close" aria-label="Dismiss reading guide">✕</button>';
-          container.parentNode.insertBefore(strip, container);
-          document
-            .getElementById("methodStripClose")
-            .addEventListener("click", () => {
-              qdState.progress.methodStripDismissed = true;
-              if (window.qdSaveState) window.qdSaveState();
-              strip.remove();
-            });
-        } catch (e) {}
-      }
 
       // Explicit surah actions pass null: they mean "read what the two
       // boxes say", which ends a juz read. addEventListener would
@@ -1795,24 +1855,6 @@
           // the override object alone would never be consumed.
           qdState.translations = requested;
         }
-      }
-      // Deep-linked arrivals: swap the tall "Start reading" welcome card
-      // for a compact loading card NOW — this script runs mid-parse
-      // (non-deferred, after #verseContainer), so the swap lands before
-      // first paint and the welcome card never renders. Waiting for
-      // load()'s own interim card (window load + 200ms) painted the
-      // welcome card first and replaced it later — a measured layout
-      // shift of ~0.26 at 412px. The min-height pushes below-container
-      // content (the "Want depth?" banner, footer) under the fold so the
-      // verse render doesn't shift anything visible either. Also show
-      // the one-time method strip now, for the same reason — its
-      // post-load insertion point is ABOVE the container, which shifted
-      // the whole page down (maybeShowMethodStrip's duplicate guard
-      // makes the later call a no-op).
-      if (hasParams) {
-        document.getElementById("verseContainer").innerHTML =
-          '<div class="card" style="min-height:55vh"><p style="color:var(--muted)">Loading...</p></div>';
-        maybeShowMethodStrip();
       }
       // ?hl= targets the exact surah:ayah resolved from ?s=/?a= at page
       // load — whichever ayah renders first (the range's start, if a

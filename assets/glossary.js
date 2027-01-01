@@ -157,6 +157,13 @@ window.GLOSSARY = {
       );
     });
 
+    // Cheap pre-check. The boundary patterns above are slow to fail, and
+    // almost every (text node, term) pair fails: one plain lowercase
+    // search per pair keeps this walk from being a long task on a phone.
+    var needles = terms.map(function (t) {
+      return t.toLowerCase();
+    });
+
     var walker = document.createTreeWalker(
       main,
       NodeFilter.SHOW_TEXT,
@@ -171,9 +178,10 @@ window.GLOSSARY = {
       if (!node.parentNode) return;
       if (shouldSkip(node)) return;
       var text = node.textContent;
+      var lower = text.toLowerCase();
       for (var i = 0; i < terms.length; i++) {
         var term = terms[i];
-        if (used[term]) continue;
+        if (used[term] || lower.indexOf(needles[i]) === -1) continue;
         var m = termRe[i].exec(text);
         if (m) {
           used[term] = true;

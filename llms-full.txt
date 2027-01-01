@@ -8038,6 +8038,13 @@ before it was renamed "Study".
 
 #### January
 
+The Read page holds still while it loads.
+Read used to show its welcome card and all its setup controls, then move them
+as the passage arrived. It now opens laid out for the passage, with the setup controls folded
+behind Options from the start. The pass that marks glossary terms on the site's pages also does
+less work, so those pages respond sooner on a phone.
+§
+
 A wrong total in the root popup.
 On Read , opening a word's root listed up to five derived forms and gave the length
 of that list as the total. The root ʿ-l-m, which has 14, read "5 total". 215 roots have more than

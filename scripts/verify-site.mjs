@@ -2722,6 +2722,78 @@ if (runCheck("mobile") && !PAGE_FILTER && !LIVE) {
   await jctx.close();
 }
 
+// ── /read holds still while the passage arrives ─────────────────────
+if (runCheck("readshift") && !PAGE_FILTER && !LIVE) {
+  for (const [width, height] of [[390, 844], [1350, 940]]) {
+    for (const path of ["/read.html", "/read.html?s=1&a=1-7"]) {
+      const ctx = await newContext({ apiMode: "stub" });
+      await ctx.addInitScript(() => {
+        window.__cls = 0;
+        new PerformanceObserver((list) => {
+          for (const e of list.getEntries()) if (!e.hadRecentInput) window.__cls += e.value;
+        }).observe({ type: "layout-shift", buffered: true });
+      });
+      const page = await ctx.newPage();
+      await page.setViewportSize({ width, height });
+      await page.goto(`${BASE}${path}`, { waitUntil: "load" });
+      await page.waitForSelector("#verseContainer .verse", { timeout: 15000 }).catch(() => {});
+      await page.waitForTimeout(1500);
+      const cls = await page.evaluate(() => window.__cls);
+      const verses = await page.locator("#verseContainer .verse").count();
+      report(
+        "read-layout-shift",
+        "read.html",
+        verses > 0 && cls < 0.1,
+        `${path} at ${width}px: layout shift ${cls.toFixed(3)} (want <0.1), ${verses} verses`,
+      );
+      await ctx.close();
+    }
+  }
+}
+
+// The same, on a connection that stalls mid-document: the page must not
+// paint before the script that lays it out has run (link rel=expect).
+if (runCheck("readshift") && !PAGE_FILTER && !LIVE) {
+  const { createServer } = await import("node:http");
+  const html = readFileSync(join(ROOT, "read.html"), "utf8");
+  const cut = html.lastIndexOf("<script>", html.indexOf("maybeShowMethodStrip"));
+  const slow = createServer(async (req, res) => {
+    if (req.url === "/read.html") {
+      res.writeHead(200, { "content-type": "text/html; charset=utf-8" });
+      res.write(html.slice(0, cut));
+      setTimeout(() => res.end(html.slice(cut)), 1500);
+      return;
+    }
+    const up = await fetch(`${BASE}${req.url}`);
+    res.writeHead(up.status, { "content-type": up.headers.get("content-type") || "text/plain" });
+    res.end(Buffer.from(await up.arrayBuffer()));
+  });
+  await new Promise((ready) => slow.listen(0, "127.0.0.1", ready));
+  const ctx = await newContext({ apiMode: "stub" });
+  await ctx.addInitScript(() => {
+    window.__cls = 0;
+    new PerformanceObserver((list) => {
+      for (const e of list.getEntries()) if (!e.hadRecentInput) window.__cls += e.value;
+    }).observe({ type: "layout-shift", buffered: true });
+  });
+  const page = await ctx.newPage();
+  await page.setViewportSize({ width: 390, height: 844 });
+  await page.goto(`http://127.0.0.1:${slow.address().port}/read.html`, { waitUntil: "load" });
+  await page.waitForSelector("#verseContainer .verse", { timeout: 15000 }).catch(() => {});
+  await page.waitForTimeout(1500);
+  const cls = await page.evaluate(() => window.__cls);
+  const verses = await page.locator("#verseContainer .verse").count();
+  report(
+    "read-layout-shift",
+    "read.html",
+    verses > 0 && cls < 0.1,
+    `stalled mid-document at 390px: layout shift ${cls.toFixed(3)} (want <0.1), ${verses} verses`,
+  );
+  await ctx.close();
+  slow.closeAllConnections();
+  slow.close();
+}
+
 // ── Remaining audit items: load order, keeping data, Replay, home ────
 if (runCheck("finish") && !PAGE_FILTER && !LIVE) {
   // /read loads its study-only scripts after the page has finished, so
