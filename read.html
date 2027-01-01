@@ -34,6 +34,9 @@
          already load their equivalents this way.
          surahs.js stays blocking: the inline script below reads
          window.SURAHS during parse to build SURAH_DISPLAY_NAMES. -->
+    <!-- Hold the first paint until the Read layout below has been set
+         up; a slow parse could otherwise paint the page before it. -->
+    <link rel="expect" href="#readLaidOut" blocking="render" />
     <script src="assets/depth-boot.js"></script>
     <script src="assets/surahs.js"></script>
     <script src="assets/nav.js" defer></script>
@@ -486,6 +489,7 @@
         );
       })();
         </script>
+        <div id="readLaidOut" hidden></div>
         <div id="vocabPanel"></div>
         <div id="notesSection"></div>
         <div id="discoveryWorksheetSection"></div>
