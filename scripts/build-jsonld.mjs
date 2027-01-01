@@ -150,6 +150,9 @@ function sourceNode(s) {
   return node;
 }
 
+// The silent demos on how-to-use.html (recorded by scripts/demo-videos/).
+const DEMO_VIDEOS = JSON.parse(readFileSync(join(ROOT, "scripts/demo-videos/demos.json"), "utf8")).demos;
+
 function perPageNodes(file) {
   const nodes = [];
   if (file === "index.html") {
@@ -159,6 +162,21 @@ function perPageNodes(file) {
   }
   if (file === "datasets.html" || file === "export.html") nodes.push(...datasetNodes());
   if (file === "about.html") nodes.push(KHAN);
+  if (file === "how-to-use.html") {
+    nodes.push(
+      ...DEMO_VIDEOS.map(({ id, name, description, creditText, seconds }) => ({
+        "@type": "VideoObject",
+        "@id": `${SITE}/how-to-use#${id}`,
+        name,
+        description,
+        creditText,
+        thumbnailUrl: `${SITE}/assets/video/${id}-poster.jpg`,
+        contentUrl: `${SITE}/assets/video/${id}.mp4`,
+        uploadDate: "2027-01-01T00:00:00Z",
+        duration: `PT${seconds}S`,
+      })),
+    );
+  }
   if (file === "glossary.html") {
     nodes.push({
       "@type": "DefinedTermSet",

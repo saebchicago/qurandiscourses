@@ -5,6 +5,7 @@
 // page's own markup could match, nothing else; ambiguous folded forms
 // are deliberately absent — see the generator header.
 window.ROOT_REFS = {
+  "kh-s-r": { k: "xsr", a: "خ س ر", l: "kh-s-r", bw: "xsr" },
   "r-h-m": { k: "ruHm", a: "ر ح م", l: "r-ḥ-m", bw: "rHm" },
   "s-b-r": { k: "uSbr", a: "ص ب ر", l: "ṣ-b-r", bw: "Sbr" },
 };

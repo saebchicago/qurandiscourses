@@ -40,6 +40,7 @@ jobs:
         run: |
           node scripts/check-claims.mjs
           node scripts/check-videos.mjs
+          node scripts/check-demo-videos.mjs
           node scripts/check-exercises.mjs
           node scripts/check-data-nums.mjs
           node scripts/check-paths.mjs

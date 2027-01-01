@@ -1,0 +1,19 @@
+{
+  "_comment": "The silent, captioned screen recordings on how-to-use.html. They are not Watch videos (data/videos.json), which have a human voice. Read by scripts/build-jsonld.mjs and checked by scripts/check-demo-videos.mjs. seconds is the wide file's length.",
+  "demos": [
+    {
+      "id": "trace-a-root",
+      "name": "Trace a root to its sources",
+      "description": "Silent, captioned screen recording of the Roots page: one root's count, the source record behind it, the verses where it occurs, and why its rate by period is marked Nuanced.",
+      "creditText": "Root data: Quranic Arabic Corpus v0.4, Kais Dukes, University of Leeds (GNU GPL), corpus.quran.com. Makki and Madani: Tanzil text metadata, tanzil.net.",
+      "seconds": 35
+    },
+    {
+      "id": "check-a-figure",
+      "name": "Check where a figure comes from",
+      "description": "Silent, captioned screen recording of the Validation and Sources pages.",
+      "creditText": "Each quotation is cited on its card and belongs to its author. Corpus data: Quranic Arabic Corpus v0.4, Kais Dukes, University of Leeds (GNU GPL), corpus.quran.com.",
+      "seconds": 28
+    }
+  ]
+}

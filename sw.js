@@ -163,6 +163,10 @@ self.addEventListener("fetch", (event) => {
   // range requests working exactly as before.
   if (url.origin !== self.location.origin) return;
 
+  // Video is requested in byte ranges and is large: leave it to the
+  // browser, so playing one never puts it in the asset cache.
+  if (url.pathname.startsWith("/assets/video/") && url.pathname.endsWith(".mp4")) return;
+
   const isHtml =
     request.mode === "navigate" ||
     (request.headers.get("accept") || "").includes("text/html");
