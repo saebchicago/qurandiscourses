@@ -8,7 +8,10 @@
 // Needs Playwright (set QD_PLAYWRIGHT to its path if require() cannot find
 // it) and ffmpeg. Writes scripts/demo-videos/out/ (ignored): MP4, poster JPG
 // and WEBVTT of the on-screen captions. Copy the wide files to assets/video/
-// (<id>.mp4, <id>-poster.jpg, <id>.vtt). The tall cut is not committed.
+// (<id>.mp4, <id>-poster.jpg, <id>.vtt) and the tall files, which phones get,
+// as <id>-tall.mp4, <id>-tall-poster.jpg and <id>-tall.vtt. Durations go in
+// demos.json; node scripts/check-demo-videos.mjs checks the set. Exits 1 if
+// any tour fails.
 const { chromium } = require(process.env.QD_PLAYWRIGHT || "playwright");
 const { execFileSync } = require("child_process");
 const fs = require("fs");
@@ -17,7 +20,8 @@ const TOURS = require("./tours.cjs");
 
 const FPS = 30;
 const FORMATS = {
-  wide: { W: 1280, H: 720, SCALE: 1.5, out: "1920:1080", mobile: false },
+  // A narrow desktop viewport, so page text stays readable in the 720px player.
+  wide: { W: 854, H: 480, SCALE: 2.25, out: "1920:1080", mobile: false },
   tall: { W: 432, H: 768, SCALE: 2.5, out: "1080:1920", mobile: true },
 };
 const OUT = path.join(__dirname, "out");
@@ -25,20 +29,21 @@ const PTR =
   '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M4 2l15 9.2-6.6 1.5 3.9 7.3-2.9 1.5-3.8-7.3L4 19z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg>';
 
 function css(brand, f) {
-  const capSize = f.mobile ? 15 : 19;
+  const capSize = f.mobile ? 16 : 19;
   return `
 *,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}
-#tour-cap{position:fixed;left:50%;bottom:${f.mobile ? brand.tallCapBottom || 28 : brand.capBottom || 44}px;transform:translateX(-50%);z-index:2147483000;
-  width:max-content;max-width:${f.mobile ? 380 : 900}px;background:${brand.bg};color:${brand.fg};
-  font:600 ${capSize}px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:${f.mobile ? "10px 16px" : "13px 24px"};
+#tour-cap{position:fixed;left:50%;top:6px;transform:translateX(-50%);z-index:2147483000;
+  width:max-content;max-width:${f.mobile ? 396 : 800}px;box-sizing:border-box;background:${brand.bg};color:${brand.fg};
+  font:600 ${capSize}px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:${f.mobile ? "9px 14px" : "10px 22px"};
   border-radius:12px;box-shadow:0 8px 28px rgba(0,0,0,.28);text-align:center;display:none;pointer-events:none}
 #tour-ptr{position:fixed;left:0;top:0;z-index:2147483002;pointer-events:none;width:24px;height:24px;${f.mobile ? "display:none" : ""}}
 #tour-ring{position:fixed;z-index:2147483001;pointer-events:none;border:3px solid ${brand.ring};border-radius:50%;display:none}
 #tour-card{position:fixed;inset:0;z-index:2147483003;background:${brand.card};display:none;flex-direction:column;
   align-items:center;justify-content:center;text-align:center;padding:${f.mobile ? 28 : 60}px}
+#tour-cap.low{top:auto;bottom:${f.mobile ? brand.tallCapBottom : brand.capBottom}px}
 #tour-card .k{font:700 ${f.mobile ? 12 : 15}px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:${brand.accent}}
-#tour-card .t{font:600 ${f.mobile ? 30 : 54}px/1.15 Georgia,"Times New Roman",serif;color:${brand.ink};margin:22px 0 16px;max-width:900px}
-#tour-card .s{font:400 ${f.mobile ? 16 : 22}px/1.5 system-ui,sans-serif;color:${brand.sub};max-width:760px}
+#tour-card .t{overflow-wrap:anywhere;font:600 ${f.mobile ? 25 : 34}px/1.15 Georgia,"Times New Roman",serif;color:${brand.ink};margin:22px 0 16px;max-width:900px}
+#tour-card .s{font:400 ${f.mobile ? 16 : 18}px/1.5 system-ui,sans-serif;color:${brand.sub};max-width:720px;white-space:pre-line}
 #tour-card .r{width:64px;height:3px;background:${brand.accent};margin-top:30px;border-radius:2px}
 `;
 }
@@ -79,14 +84,24 @@ function makeTour(page, dir, f) {
     await setPtr();
   }
   let lastCap = "";
-  async function caption(text) {
+  let lastLow = false;
+  // Captions sit at the top, over the site header, unless the header is what
+  // the step points at: then pass low = true.
+  async function caption(text, low = false) {
     lastCap = text || "";
+    lastLow = low;
     cue(lastCap);
-    await page.evaluate((t) => {
+    await page.evaluate(([t, l]) => {
       const c = document.getElementById("tour-cap");
       c.textContent = t || "";
+      c.className = l ? "low" : "";
       c.style.display = t ? "block" : "none";
-    }, lastCap);
+    }, [lastCap, low]);
+  }
+  // Move without recording the scroll: a cut between two states of the page.
+  async function jump(y) {
+    await page.evaluate((v) => window.scrollTo(0, v), y);
+    await page.waitForTimeout(250);
   }
   async function card(kicker, title, sub, sec) {
     cue(title + (/[.?!]$/.test(title) ? " " : ". ") + sub);
@@ -160,7 +175,7 @@ function makeTour(page, dir, f) {
   async function reinstall(brand) {
     await page.waitForLoadState("domcontentloaded");
     await install(brand);
-    await caption(lastCap);
+    await caption(lastCap, lastLow);
   }
   async function click(sel, opts = {}) {
     const t = await moveTo(sel, opts);
@@ -175,6 +190,7 @@ function makeTour(page, dir, f) {
       await page.waitForLoadState("networkidle").catch(() => {});
       await reinstall(opts.nav);
     }
+    if (opts.then) await opts.then();
     await hold(opts.after ?? 0.6);
   }
   async function type(sel, text, opts = {}) {
@@ -186,13 +202,17 @@ function makeTour(page, dir, f) {
     await page.waitForTimeout(600);
     await hold(0.5);
   }
-  return { frames, cues, install, reinstall, caption, card, hold, scrollTo, scrollBy, moveTo, click, type, shot, page, mobile: f.mobile };
+  return { frames, cues, install, reinstall, jump, height: H, caption, card, hold, scrollTo, scrollBy, moveTo, click, type, shot, page, mobile: f.mobile };
 }
 
 (async () => {
   const [want = "all", fmt = "wide"] = process.argv.slice(2);
   fs.mkdirSync(OUT, { recursive: true });
   const browser = await chromium.launch();
+  if (want !== "all" && !TOURS[want]) {
+    console.log(`no tour named ${want}`);
+    process.exitCode = 1;
+  }
   for (const [id, tour] of Object.entries(TOURS)) {
     if (want !== "all" && want !== id) continue;
     for (const fname of fmt === "both" ? ["wide", "tall"] : [fmt]) {
@@ -225,7 +245,7 @@ function makeTour(page, dir, f) {
         await t.card(tour.name, tour.title, tour.sub, 2.6);
         await tour.run(t);
         await t.caption("");
-        await t.card(tour.name, tour.end[0], tour.end[1], 2.6);
+        await t.card(tour.name, tour.end[0], tour.end[1], 5);
         const total = t.frames.reduce((s, x) => s + x.dur, 0);
         const stamp = (sec) => new Date(Math.round(sec * 1000)).toISOString().slice(11, 23);
         const vtt = t.cues
@@ -242,6 +262,7 @@ function makeTour(page, dir, f) {
         execFileSync("ffmpeg", ["-y", "-loglevel", "error", "-i", t.frames[0].file, "-vf", `scale=${f.out}:flags=lanczos`, "-q:v", "3", path.join(OUT, `${id}-${fname}.jpg`)]);
         console.log(`${id}-${fname}: ${total.toFixed(1)}s, ${t.frames.length} frames, ${(fs.statSync(mp4).size / 1e6).toFixed(1)} MB`);
       } catch (e) {
+        process.exitCode = 1;
         await page.screenshot({ path: path.join(OUT, `FAIL-${id}-${fname}.png`) }).catch(() => {});
         console.log(`${id}-${fname}: FAILED ${String(e.message).split("\n")[0].slice(0, 160)}`);
       }

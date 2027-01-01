@@ -37,6 +37,7 @@
     />
     <link rel="stylesheet" href="assets/fonts.css" />
     <link rel="stylesheet" href="assets/style.css" />
+    <script src="assets/demo-video.js" defer></script>
     <script src="assets/depth-boot.js"></script>
     <script src="assets/nav.js"></script>
     <link
@@ -49,7 +50,7 @@
     <script src="/assets/ah-init.js"></script>
     <!-- JSONLD (build-jsonld.mjs) -->
     <script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/how-to-use","url":"https://divinediscourses.org/how-to-use","name":"How to use this site · Divine Discourses","description":"How to use Divine Discourses: four ways to start, depth levels, the method Dr. Khan taught, and what the labels mean.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2027-01-01"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"},{"@type":"ListItem","position":2,"name":"How to use this site","item":"https://divinediscourses.org/how-to-use"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT"},{"@type":"VideoObject","@id":"https://divinediscourses.org/how-to-use#check-a-figure","name":"Check where a figure comes from","description":"The Validation and Sources pages.","thumbnailUrl":"https://divinediscourses.org/assets/video/check-a-figure-poster.jpg","contentUrl":"https://divinediscourses.org/assets/video/check-a-figure.mp4","uploadDate":"2027-01-01","duration":"PT23S"}]}
+{"@context":"https://schema.org","@graph":[{"@type":"WebPage","@id":"https://divinediscourses.org/how-to-use","url":"https://divinediscourses.org/how-to-use","name":"How to use this site · Divine Discourses","description":"How to use Divine Discourses: four ways to start, depth levels, the method Dr. Khan taught, and what the labels mean.","inLanguage":"en","isPartOf":{"@id":"https://divinediscourses.org/#website"},"version":"1.8.0","dateModified":"2027-01-01"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://divinediscourses.org/"},{"@type":"ListItem","position":2,"name":"How to use this site","item":"https://divinediscourses.org/how-to-use"}]},{"@type":"WebSite","@id":"https://divinediscourses.org/#website","name":"Divine Discourses","url":"https://divinediscourses.org/","description":"A Qur'an study platform in the coherence-reading tradition: each surah read as one discourse, every claim labeled and traceable to its source.","inLanguage":"en","license":"https://opensource.org/licenses/MIT"},{"@type":"VideoObject","@id":"https://divinediscourses.org/how-to-use#trace-a-root","name":"Trace a root to its sources","description":"Silent, captioned screen recording of the Roots page: one root's count, the source record behind it, the verses where it occurs, and why its rate by period is marked Nuanced.","creditText":"Root data: Quranic Arabic Corpus v0.4, Kais Dukes, University of Leeds (GNU GPL), corpus.quran.com. Makki and Madani: Tanzil text metadata, tanzil.net.","thumbnailUrl":"https://divinediscourses.org/assets/video/trace-a-root-poster.jpg","contentUrl":"https://divinediscourses.org/assets/video/trace-a-root.mp4","uploadDate":"2027-01-01T00:00:00Z","duration":"PT35S"},{"@type":"VideoObject","@id":"https://divinediscourses.org/how-to-use#check-a-figure","name":"Check where a figure comes from","description":"Silent, captioned screen recording of the Validation and Sources pages.","creditText":"Each quotation is cited on its card and belongs to its author. Corpus data: Quranic Arabic Corpus v0.4, Kais Dukes, University of Leeds (GNU GPL), corpus.quran.com.","thumbnailUrl":"https://divinediscourses.org/assets/video/check-a-figure-poster.jpg","contentUrl":"https://divinediscourses.org/assets/video/check-a-figure.mp4","uploadDate":"2027-01-01T00:00:00Z","duration":"PT28S"}]}
     </script>
     <!-- /JSONLD -->
   </head>
@@ -157,6 +158,7 @@
           <ul>
             <li><a href="#four-ways-to-start">Four ways to start</a></li>
             <li><a href="#demos">See it done</a></li>
+            <li><a href="#trace-a-root-to-its-sources">Trace a root to its sources</a></li>
             <li><a href="#check-where-a-figure-comes-from">Check where a figure comes from</a></li>
             <li><a href="#three-depth-levels">Three depth levels</a></li>
             <li><a href="#the-method-dr-khan-taught">The method Dr. Khan taught</a></li>
@@ -236,28 +238,50 @@
 
         <h2 id="demos">See it done</h2>
         <p>
-          A short screen recording of this site. It is silent, with
-          captions on screen. Recorded January 2027.
+          Two short screen recordings of this site, recorded January 2027.
+          They are silent, with captions on screen. They are not the narrated
+          walkthroughs on the Watch page.
         </p>
         <div class="card" style="margin-bottom: 1rem">
+          <h3 id="trace-a-root-to-its-sources">Trace a root to its sources</h3>
+          <video data-demo="trace-a-root" controls preload="none" playsinline muted width="1920" height="1080"
+            aria-label="Trace a root to its sources: silent screen recording with on-screen captions"
+            style="display: block; width: 100%; max-width: 720px; height: auto; aspect-ratio: 16 / 9; border-radius: 8px; border: 1px solid var(--line)">
+            <source src="assets/video/trace-a-root.mp4" type="video/mp4" />
+            <track kind="captions" srclang="en" label="English (same as on screen)" src="assets/video/trace-a-root.vtt" />
+          </video>
+          <noscript><p><a href="assets/video/trace-a-root.mp4">Download the recording (MP4)</a></p></noscript>
+          <details>
+            <summary>What &ldquo;Trace a root to its sources&rdquo; shows</summary>
+            <ol>
+              <li>A title card names the video.</li>
+              <li>The Roots page is open from a link to one root, kh-s-r, with Study depth already selected. The root shows 65 occurrences (46 Makki, 19 Madani).</li>
+              <li>The green dot beside Occurrences is selected. A source record opens: Kais Dukes, The Quranic Arabic Corpus, version 0.4, University of Leeds, GNU GPL, with the date accessed and a link.</li>
+              <li>The verse references read 60 unique verses, and the first 50 are listed. &ldquo;Show all 60 verses&rdquo; is selected and the list grows to 60, ending at 103:2. The button stays on the page.</li>
+              <li>&ldquo;Rate by period&rdquo; is selected, showing how often the root occurs in each revelation period. The heading carries a ~ mark.</li>
+              <li>&ldquo;How this is computed&rdquo; is opened. It says periodization varies across scholarly chronologies, so the trend is Nuanced, not a settled chronology.</li>
+              <li>The end card gives divinediscourses.org/roots and credits the Quranic Arabic Corpus (corpus.quran.com) and Tanzil text metadata (tanzil.net).</li>
+            </ol>
+          </details>
+        </div>
+        <div class="card" style="margin-bottom: 1rem">
           <h3 id="check-where-a-figure-comes-from">Check where a figure comes from</h3>
-          <video controls preload="none" playsinline muted width="1920" height="1080"
-            poster="assets/video/check-a-figure-poster.jpg"
+          <video data-demo="check-a-figure" controls preload="none" playsinline muted width="1920" height="1080"
             aria-label="Check where a figure comes from: silent screen recording with on-screen captions"
             style="display: block; width: 100%; max-width: 720px; height: auto; aspect-ratio: 16 / 9; border-radius: 8px; border: 1px solid var(--line)">
             <source src="assets/video/check-a-figure.mp4" type="video/mp4" />
             <track kind="captions" srclang="en" label="English (same as on screen)" src="assets/video/check-a-figure.vtt" />
           </video>
+          <noscript><p><a href="assets/video/check-a-figure.mp4">Download the recording (MP4)</a></p></noscript>
           <details>
-            <summary>What this video shows</summary>
+            <summary>What &ldquo;Check where a figure comes from&rdquo; shows</summary>
             <ol>
-                <li>Check where a figure comes from. The Validation and Sources pages.</li>
-                <li>The Validation page records what was checked, and how.</li>
-                <li>Each card quotes a source, then sets its figure beside this site's.</li>
-                <li>A figure that differs is shown too.</li>
-                <li>The Sources page is under Verify.</li>
-                <li>Sources lists the texts, data and works the site draws on.</li>
-                <li>divinediscourses.org/validation. Each card says how to check it yourself.</li>
+              <li>A title card names the video.</li>
+              <li>The Validation page is shown, then its section of published figures. Each card quotes a source, cites it, and sets the stated figure beside this site's: <span data-num="totals.tokens">77,429</span> and 30,895 words are reproduced.</li>
+              <li>The third card quotes Kais Dukes's 2013 thesis: 77,430 words stated, <span data-num="totals.tokens">77,429</span> here, marked Differs.</li>
+              <li>The Sources page is opened from the Verify menu (on a phone, from Menu).</li>
+              <li>Its entries for the primary text (Tanzil) and for morphology (the Quranic Arabic Corpus and dictionaries) are shown.</li>
+              <li>The end card gives divinediscourses.org/validation, says each quotation is cited on its card and belongs to its author, and credits the Quranic Arabic Corpus (corpus.quran.com).</li>
             </ol>
           </details>
         </div>

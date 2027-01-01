@@ -219,6 +219,16 @@ transcribed from scans of the printed editions. `worklist.json` is
 generated from the Leeds corpus counts (GPL, above). Transcription rules:
 `docs/root-glosses.md`.
 
+## Demo videos (`assets/video/`)
+
+Silent screen recordings of this site, shown on how-to-use.html. Their
+frames show Arabic root letters, counts, charts and verse references
+derived from the Leeds Quranic Arabic Corpus v0.4 (GPL, above), Makki and
+Madani labels from the bundled Tanzil text metadata, site-authored page
+text, bibliographic entries, and the short cited quotations on
+validation.html (`data/replications.json`). They show no Qur'an verse
+text, translation or word gloss.
+
 ## Khan word-by-word glosses (`data/gloss/`)
 
 Files in `data/gloss/` carry per-word English glosses transcribed from

@@ -828,13 +828,16 @@ the external-evidence job.
    the two listed in §5).
 
 ### Re-record the silent demos (how-to-use.html)
-The four short demos under "See it done" are silent, captioned screen
-recordings of the live site. They are not entries in `data/videos.json`,
-which stays for narrated walkthroughs. When a screen they show changes,
-run `node scripts/demo-videos/rec.cjs <id> wide`, check the frames, and
-copy the MP4, poster and VTT into `assets/video/`. Never edit frames.
-Then update the caption list on how-to-use.html and, if a length
-changed, `DEMO_VIDEOS` in `scripts/build-jsonld.mjs`.
+The demos under "See it done" are silent, captioned screen recordings of
+the live site. They are listed in `scripts/demo-videos/demos.json`, not in
+`data/videos.json`, which stays for the Watch page's walkthroughs. No frame
+may show a translation or a word gloss (see `docs/RIGHTS-REGISTER.md`).
+When a screen they show changes, run
+`node scripts/demo-videos/rec.cjs <id> both`, check the frames, and copy
+the MP4, poster and VTT files into `assets/video/` (`<id>.*` for the wide
+cut, `<id>-tall.*` for the phone cut). Never edit frames. Then update the
+description list on how-to-use.html and the lengths in `demos.json`, and
+run `node scripts/check-demo-videos.mjs`.
 
 ### Regenerate the social-preview image (rare)
 `assets/og/site-og.png` (the og:image on every page, and on the share
