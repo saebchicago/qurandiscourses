@@ -6,8 +6,19 @@
   <id>https://divinediscourses.org/changelog</id>
   <link href="https://divinediscourses.org/changelog"/>
   <link rel="self" href="https://divinediscourses.org/feed.xml"/>
-  <updated>2026-12-01T00:00:00Z</updated>
+  <updated>2027-01-01T00:00:00Z</updated>
   <author><name>Divine Discourses project</name></author>
+  <entry>
+    <title>The Read page holds still while it loads</title>
+    <id>https://divinediscourses.org/changelog#2027-01-read-holds-still</id>
+    <link href="https://divinediscourses.org/changelog#2027-01-read-holds-still"/>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <content type="html">&lt;strong&gt;The Read page holds still while it loads.&lt;/strong&gt;
+              &lt;a href="/read"&gt;Read&lt;/a&gt; used to show its welcome card and all its setup controls, then move them
+              as the passage arrived. It now opens laid out for the passage, with the setup controls folded
+              behind Options from the start. The pass that marks glossary terms on the site's pages also does
+              less work, so those pages respond sooner on a phone.</content>
+  </entry>
   <entry>
     <title>A page for Dr. Khan's books</title>
     <id>https://divinediscourses.org/changelog#2026-12-works</id>
