@@ -17,4 +17,7 @@ __pycache__/
 *.pem
 *.key
 *.p12
+*.p8
+*.mobileprovision
+*.cer
 scripts/leeds-raw.txt
