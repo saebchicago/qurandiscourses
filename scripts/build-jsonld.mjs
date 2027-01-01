@@ -150,6 +150,14 @@ function sourceNode(s) {
   return node;
 }
 
+// The silent demos on how-to-use.html (recorded by scripts/demo-videos/).
+const DEMO_VIDEOS = [
+  ["read-a-surah", "Read a short surah", "Arabic, word glosses and parallel translations on one page.", 19],
+  ["trace-a-root", "Trace a word to its root", "From a verse to the root behind a word, and where else it appears.", 29],
+  ["outline-exercise", "Try the outline exercise", "Propose your own outline of al-'Asr, then compare.", 21],
+  ["check-a-figure", "Check where a figure comes from", "The Validation and Sources pages.", 23],
+];
+
 function perPageNodes(file) {
   const nodes = [];
   if (file === "index.html") {
@@ -159,6 +167,20 @@ function perPageNodes(file) {
   }
   if (file === "datasets.html" || file === "export.html") nodes.push(...datasetNodes());
   if (file === "about.html") nodes.push(KHAN);
+  if (file === "how-to-use.html") {
+    nodes.push(
+      ...DEMO_VIDEOS.map(([id, name, description, seconds]) => ({
+        "@type": "VideoObject",
+        "@id": `${SITE}/how-to-use#${id}`,
+        name,
+        description,
+        thumbnailUrl: `${SITE}/assets/video/${id}-poster.jpg`,
+        contentUrl: `${SITE}/assets/video/${id}.mp4`,
+        uploadDate: "2027-01-01",
+        duration: `PT${seconds}S`,
+      })),
+    );
+  }
   if (file === "glossary.html") {
     nodes.push({
       "@type": "DefinedTermSet",

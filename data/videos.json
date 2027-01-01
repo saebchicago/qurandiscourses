@@ -1,5 +1,5 @@
 {
- "_comment": "Video registry rendered by watch.html. Every video on this site is a real screen recording of the live site with a human voice, no generated footage, no stock music, and captions always (scripts/check-videos.mjs refuses to publish an entry without an on-disk WEBVTT file). To publish: record per the entry's scriptPath, encode H.264/AAC at ~1280x800 (<= ~25 MB per clip), commit the mp4 + .vtt captions + poster jpg under assets/video/, set status to 'published', run node scripts/check-videos.mjs. status is 'planned' or 'published'.",
+ "_comment": "Video registry rendered by watch.html. Every video in this registry (shown on watch.html) is a real screen recording of the live site with a human voice, no generated footage, no stock music, and captions always (scripts/check-videos.mjs refuses to publish an entry without an on-disk WEBVTT file). To publish: record per the entry's scriptPath, encode H.264/AAC at ~1280x800 (<= ~25 MB per clip), commit the mp4 + .vtt captions + poster jpg under assets/video/, set status to 'published', run node scripts/check-videos.mjs. status is 'planned' or 'published'.",
  "videos": [
   {
    "id": "trust-in-90s",

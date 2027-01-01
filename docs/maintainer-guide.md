@@ -827,6 +827,15 @@ the external-evidence job.
    break the CSP and the privacy copy on About (the only analytics are
    the two listed in §5).
 
+### Re-record the silent demos (how-to-use.html)
+The four short demos under "See it done" are silent, captioned screen
+recordings of the live site. They are not entries in `data/videos.json`,
+which stays for narrated walkthroughs. When a screen they show changes,
+run `node scripts/demo-videos/rec.cjs <id> wide`, check the frames, and
+copy the MP4, poster and VTT into `assets/video/`. Never edit frames.
+Then update the caption list on how-to-use.html and, if a length
+changed, `DEMO_VIDEOS` in `scripts/build-jsonld.mjs`.
+
 ### Regenerate the social-preview image (rare)
 `assets/og/site-og.png` (the og:image on every page, and on the share
 pages of the 1,642 roots) is captured from
