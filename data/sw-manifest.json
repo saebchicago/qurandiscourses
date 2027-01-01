@@ -1,6 +1,6 @@
 {
  "_generated": "scripts/build-sw-manifest.mjs — the service worker's precache list and content fingerprint. A hash diff here alongside an unchanged version is the reviewer's cue to consider a SW_VERSION bump (see docs/maintainer-guide.md).",
- "version": "v20",
+ "version": "v22",
  "hashes": {
   "assets/ah-init.js": "691e6b2d8ef86a25a720d737eda45c812b3968892503c2c4e7e8f50a48036040",
   "assets/app.js": "93c7ce343824d614229dc7aa3a32b5697dd7d43c006c12e647038179504e0d5b",
@@ -16,7 +16,7 @@
   "assets/featured.js": "38a04978a5bee00ff33108861d06333d87900fe78d7340abe063a668d018e4a1",
   "assets/feedback.js": "9d92e21027fb3c803fdee49c8bc380078a564a5c98d77d0e79ebc27706936377",
   "assets/fonts.css": "13292a826f5fd02c40de188a9b5343b99bc24c2b5c049b033a6b7ec1d871b825",
-  "assets/glossary.js": "3b929ce9d3a14fe396487fd7653ef562b697023c6ff013e59c673ade89df1a1e",
+  "assets/glossary.js": "8e2e5560943d01358c0f880164cac9800414439dc252fb7b464a69439fcf8c70",
   "assets/home-ledger.js": "6165d57e5713c0a582792f3485a74c17d9f29e2a0c6ea8fdc4f7d0f1759fbe90",
   "assets/home-trust.js": "788cd42c3199fe00f4988ea952e5589041a3b8e1b02ffb9b0eff805aa3700323",
   "assets/icons/icon-192.png": "66f73d0d0a25fb8ad617de193237f04943e128102dbdd169734ed5e3aac77e9c",
@@ -36,7 +36,7 @@
   "assets/path-ribbon.js": "809f571df08900ffa1470ea7c04c73769daaac8fb76732c59b402e7d3f9e95fe",
   "assets/picker.js": "e48c0c9a41e9d1a2732296a13b8c644c7eb55cefbf5ec47628f873e68a3c2e7c",
   "assets/read-picker.js": "2b5cd03ff4c4171df47a63fc43c3156faf240ae158b693f6a169c46ee4ef4976",
-  "assets/read-polish.js": "43b368fa185df095c1d4c777a341a817f1d0cb15c235528777e934d787615a6c",
+  "assets/read-polish.js": "daa71c18fc2e62d01e1fce2e1fbaae5462326459a26c4ef7d9977bd0ac1f5e42",
   "assets/refs.js": "64ba9ed4538cfbee5cef47e82d45062cef8e7fa251086e51293952ad0dc2c26a",
   "assets/root-meanings.js": "7bba502c51a974cfcf89c32d0960a05c85fbae7dccaabfe6d92efb02cd5af121",
   "assets/root-refs/paths.js": "30d412dd7764689e60178219b6b847a785c14852792f50130716560de0543aca",
@@ -97,7 +97,7 @@
   "index.html": "121f2ff5547a69a2f87c9c531d25f79ac288a8cc0ffc6164fc5f05decb4e0571",
   "navigate.html": "8bbd1f7ab9a5427a034009a0f06d1fde353e39d7e38c6be8415c1bcd44b3d42b",
   "paths.html": "e7d84ff8631918d45d02a726cd073bf461c45235a31650691ee2279315b9ea67",
-  "read.html": "ef5f5b112efea79f8133f32358b5bbf37ead1268636bcae94db07445a7db1555",
+  "read.html": "ed92bc9d96c367d5b8408e63e294db462107f2c1764b64557797341d40e54df3",
   "search.html": "ad213c5ddf8ec7460cdef0bceff37b10aa05e77a874252317024eb6a9a210a38"
  }
 }
