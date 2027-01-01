@@ -8,6 +8,12 @@
    "html": "\n              <strong>The Read page holds still while it loads.</strong>\n              <a href=\"/read\">Read</a> used to show its welcome card and all its setup controls, then move them\n              as the passage arrived. It now opens laid out for the passage, with the setup controls folded\n              behind Options from the start. The pass that marks glossary terms on the site's pages also does\n              less work, so those pages respond sooner on a phone.\n            "
   },
   {
+   "id": "2027-01-root-forms-total",
+   "year": "2027",
+   "month": "January",
+   "html": "\n              <strong>A wrong total in the root popup.</strong>\n              On <a href=\"/read\">Read</a>, opening a word's root listed up to five derived forms and gave the length\n              of that list as the total. The root ʿ-l-m, which has 14, read \"5 total\". 215 roots have more than\n              five. The popup now says how many of the total it shows.\n            "
+  },
+  {
    "id": "2026-12-works",
    "year": "2026",
    "month": "December",

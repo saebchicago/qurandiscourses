@@ -20,6 +20,16 @@
               less work, so those pages respond sooner on a phone.</content>
   </entry>
   <entry>
+    <title>A wrong total in the root popup</title>
+    <id>https://divinediscourses.org/changelog#2027-01-root-forms-total</id>
+    <link href="https://divinediscourses.org/changelog#2027-01-root-forms-total"/>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <content type="html">&lt;strong&gt;A wrong total in the root popup.&lt;/strong&gt;
+              On &lt;a href="/read"&gt;Read&lt;/a&gt;, opening a word's root listed up to five derived forms and gave the length
+              of that list as the total. The root ʿ-l-m, which has 14, read "5 total". 215 roots have more than
+              five. The popup now says how many of the total it shows.</content>
+  </entry>
+  <entry>
     <title>A page for Dr. Khan's books</title>
     <id>https://divinediscourses.org/changelog#2026-12-works</id>
     <link href="https://divinediscourses.org/changelog#2026-12-works"/>
