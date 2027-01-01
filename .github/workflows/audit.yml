@@ -69,6 +69,7 @@ jobs:
           node scripts/keyness.test.mjs
           node scripts/association-by-period.test.mjs
           node --test scripts/query.test.mjs
+          node --test scripts/roots-index.test.mjs
           node scripts/templates.test.mjs
           node --test scripts/concordance.test.mjs
           node --test scripts/ah-dataset-download.test.mjs

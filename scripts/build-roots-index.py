@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Build enhanced roots index with first/last occurrences and all derived forms."""
+"""Build enhanced roots index with first/last occurrences, the most frequent
+derived forms of each root, and the total number of derived forms."""
 
 import json
 import os
@@ -55,12 +56,17 @@ def main():
                 'occurrences': lemma_refs[:10]  # Limit to first 10 for performance
             })
 
+        # roots-summary lists only the top five lemmas; count them all here.
+        derived_total = sum(1 for key in lemma_occurrences
+                            if key.split(':', 1)[0] == root_buck)
+
         roots_index[root_info['rootLatin']] = {
             'arabic': root_info['rootArabic'],
             'frequency': root_info['totalCount'],
             'first_occurrence': occurrences[0] if occurrences else None,
             'last_occurrence': occurrences[-1] if occurrences else None,
-            'derived_forms': derived_forms
+            'derived_forms': derived_forms,
+            'derived_forms_total': derived_total
         }
 
     # Write output
