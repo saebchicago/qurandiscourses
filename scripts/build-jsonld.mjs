@@ -152,9 +152,6 @@ function sourceNode(s) {
 
 // The silent demos on how-to-use.html (recorded by scripts/demo-videos/).
 const DEMO_VIDEOS = [
-  ["read-a-surah", "Read a short surah", "Arabic, word glosses and parallel translations on one page.", 19],
-  ["trace-a-root", "Trace a word to its root", "From a verse to the root behind a word, and where else it appears.", 29],
-  ["outline-exercise", "Try the outline exercise", "Propose your own outline of al-'Asr, then compare.", 21],
   ["check-a-figure", "Check where a figure comes from", "The Validation and Sources pages.", 23],
 ];
 

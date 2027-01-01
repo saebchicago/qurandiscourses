@@ -219,15 +219,6 @@ transcribed from scans of the printed editions. `worklist.json` is
 generated from the Leeds corpus counts (GPL, above). Transcription rules:
 `docs/root-glosses.md`.
 
-## Demo videos (`assets/video/`)
-
-Screen recordings of this site, shown on how-to-use.html. Their frames
-include text the site otherwise does not bundle: surah 103 in the
-Saheeh International and Yusuf Ali translations and the Quran
-Foundation word-by-word meanings, both fetched at runtime on the live
-pages, and the al-'Asr outline from Khan (2013). Each remains under its
-own rights; see `docs/RIGHTS-REGISTER.md`.
-
 ## Khan word-by-word glosses (`data/gloss/`)
 
 Files in `data/gloss/` carry per-word English glosses transcribed from
