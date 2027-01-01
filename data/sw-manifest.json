@@ -1,6 +1,6 @@
 {
  "_generated": "scripts/build-sw-manifest.mjs — the service worker's precache list and content fingerprint. A hash diff here alongside an unchanged version is the reviewer's cue to consider a SW_VERSION bump (see docs/maintainer-guide.md).",
- "version": "v20",
+ "version": "v21",
  "hashes": {
   "assets/ah-init.js": "691e6b2d8ef86a25a720d737eda45c812b3968892503c2c4e7e8f50a48036040",
   "assets/app.js": "93c7ce343824d614229dc7aa3a32b5697dd7d43c006c12e647038179504e0d5b",
@@ -52,7 +52,7 @@
   "data/ask-routes.json": "667cfab1a977cb15d70adb43c3f9f06a0c910901be162f2d31ecf68d89c28c43",
   "data/calibration/report.json": "a02c57d5540640d46bd98da7883a826a32dd1ce677e385b73a5c5cb5db3a6fb9",
   "data/case-studies.json": "4ff5db5b2f4a0c63222beba80ffb2e9d96d2de54f24aa06fc37603e882bbd9a9",
-  "data/changelog.json": "5b095927b89b84f458df711d6630f24b2f303c0868cc8ef54190eeb95413f6dd",
+  "data/changelog.json": "4b8e216dbc16665b964477acae14b1c7fba967e2540d2b2591936bbe78399ad8",
   "data/chronology.json": "db3a30121b07c3a96326621adef0a2ea710e0eab84f68f8ffe1a20228b08abf7",
   "data/claims.json": "48577af717400bcdd6a3a5e31ace76a4a2a31bece26b2c91bf490012f224e2b8",
   "data/contributors.json": "d13308ad1a8291e2b8f974b9d19da9e284d692333fcc65f65037a72c23ebca5c",
@@ -71,17 +71,17 @@
   "data/name-mentions.json": "7583039eb03c10a48bed1b18f0b98fdce9dd7369e7692b4aa7c9633ddfec13a2",
   "data/names.json": "a5b42e8cbddb92d58a90968ba9a33212690582709353e3f7da16e5d1c01b3f50",
   "data/numbers.json": "da90637377a660f16cfc89d4cbbf6f14567d94c605a05d8d5fe5de45951cb0a3",
-  "data/page-dates.json": "71306f477bf93f346b23f6fb8168798028e37a960ef0630ba7eb50422fd117fa",
+  "data/page-dates.json": "14616ff722feaad92eab9f72d5fd81e950a05489656cb745ffae6286feac459b",
   "data/paths.json": "af7d32fa490ddfd3179fe324b304dffde623cbf646aa03479e8f158512fca9a6",
   "data/related.json": "673a8a391da079ea1c9f4097e0a9e34485d88e3a19dac29bdf4403ab0be0a57a",
   "data/replications.json": "774212ea23301a6e0922267a3c9f87716469fcd95180c01e224af2c62ae3bf3e",
   "data/reviewers.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
   "data/rhetorical-features.json": "dcc8dce6b1a78254f9aa2ca7e45fd5340bf750cf9acea6b4dcd9deed19b63605",
   "data/rhyme-summary.json": "334f788d840074824b16734d5da6fef2f56c5bf109976be04a3f52a18d78b69d",
-  "data/roots-index.json": "ede890265ea2ab92cf2355f546e261d341a40a66b66f33b10ad70528a216bbdd",
+  "data/roots-index.json": "1f9b0cbdee4addaca6bbe4ba54e0dbb912c79ba4e3250dfbbbc19d0af30edbcb",
   "data/roots-list.json": "477cff50fa62cb1067125ba01b1a8ffc223b09b55daf4cb1d8d983c2ea2f8af3",
   "data/roots-summary.json": "c75bb05f6429f11483e470fce9579407cbbf6622e058846273a27afd8f6a5dc4",
-  "data/search-index.json": "3301a9d17ed992d30a61999154ee3d85e1a660eca8dea962fa6f39d39dd2b5a0",
+  "data/search-index.json": "f1d8c438e8e0bd540ccbc6bbd9a2d9547610f004815d1d243c9530b9470e3b1e",
   "data/sources.json": "97cf08029a928bab4cd4e9264107c7d4bef0d57800176f5ed33d51e1fcfef6de",
   "data/structure-tests.json": "0993bdd2e10cb073478b9cd544ec2d9e3f1afe3e11a80e6531a48ed008667193",
   "data/surah-meta.json": "43953395d8d95f30e004007030a5398a406a630ef28441cdc1a64a6a4ca83cfc",
@@ -97,7 +97,7 @@
   "index.html": "121f2ff5547a69a2f87c9c531d25f79ac288a8cc0ffc6164fc5f05decb4e0571",
   "navigate.html": "8bbd1f7ab9a5427a034009a0f06d1fde353e39d7e38c6be8415c1bcd44b3d42b",
   "paths.html": "e7d84ff8631918d45d02a726cd073bf461c45235a31650691ee2279315b9ea67",
-  "read.html": "ef5f5b112efea79f8133f32358b5bbf37ead1268636bcae94db07445a7db1555",
+  "read.html": "5ac4d02a3dd135e3ad3b167e4ada684f46594ccc6cbf89934a836ea9b1b653a8",
   "search.html": "ad213c5ddf8ec7460cdef0bceff37b10aa05e77a874252317024eb6a9a210a38"
  }
 }
